@@ -1,0 +1,3 @@
+term "ワイン" { avoid: ["葡萄酒", "ぶどう酒"] }
+term "書斎" { avoid: ["書さい", "執務室"] }
+limit sentence_length { max: 80, in_dialogue: 120 }

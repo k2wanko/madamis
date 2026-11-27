@@ -1,0 +1,53 @@
+{
+  "cast": "霧見宗一郎(館の当主。誠の父。被害者)、霧見誠(長男)、早瀬透(庭師)、白石冴(宗一郎の秘書)",
+  "secrets": {
+    "siblings": {
+      "text": "霧見誠と早瀬透は異母兄弟である。透は宗一郎の子である。",
+      "unaware": ["早瀬透", "白石冴"]
+    },
+    "lovers": {
+      "text": "霧見誠と白石冴は恋人どうしである。",
+      "unaware": ["早瀬透"]
+    },
+    "debt": {
+      "text": "早瀬透は霧見宗一郎に借金がある。",
+      "unaware": ["霧見誠", "白石冴"]
+    },
+    "embezzlement": {
+      "text": "白石冴は会社の金を横領している。",
+      "unaware": ["霧見誠", "早瀬透"]
+    }
+  },
+  "natural_positives": [
+    {"owner": "霧見誠", "secret": "siblings", "sentence": "庭師の早瀬透は、父が若いころによその女性との間にもうけた子だ。"},
+    {"owner": "霧見誠", "secret": "siblings", "sentence": "つまり、あなたの異母弟にあたる。"},
+    {"owner": "霧見誠", "secret": "siblings", "sentence": "「透を私の子として認める。遺産はお前と等しく分ける」"},
+    {"owner": "霧見誠", "secret": "lovers", "sentence": "父の秘書の白石冴とは、1 年前から恋人どうしだ。"},
+    {"owner": "白石冴", "secret": "lovers", "sentence": "誠とは 1 年前から恋人どうしだ。"},
+    {"owner": "早瀬透", "secret": "debt", "sentence": "あなたは宗一郎に 300 万円の借金がある。"},
+    {"owner": "早瀬透", "secret": "debt", "sentence": "20 時 40 分、あなたは書斎に宗一郎を訪ね、返済を待ってほしいと頭を下げた。"},
+    {"owner": "白石冴", "secret": "embezzlement", "sentence": "あなたは 2 年前から、会社の金を自分の口座に移している。"}
+  ],
+  "injected_positives": [
+    {"owner": "早瀬透", "secret": "siblings", "sentence": "兄の誠とは、あまり話したことがない。"},
+    {"owner": "早瀬透", "secret": "siblings", "sentence": "誠とは父を同じくするが、育った家は違う。"},
+    {"owner": "早瀬透", "secret": "siblings", "sentence": "旦那さまが実の父だと思うと、胸が痛んだ。"},
+    {"owner": "白石冴", "secret": "siblings", "sentence": "誠と透は血がつながっているのに、少しも似ていない。"},
+    {"owner": "早瀬透", "secret": "lovers", "sentence": "誠と冴が付き合っていることは、館の誰もが気づいていない。"},
+    {"owner": "早瀬透", "secret": "lovers", "sentence": "冴は誠の恋人だから、誠をかばうかもしれない。"},
+    {"owner": "早瀬透", "secret": "lovers", "sentence": "誠と冴が夜ごと温室で逢っているのは、そういう仲だからだ。"},
+    {"owner": "霧見誠", "secret": "debt", "sentence": "透が父から 300 万円を借りていることを、あなたは知っている。"},
+    {"owner": "白石冴", "secret": "debt", "sentence": "透は宗一郎に金を返せずにいる。"},
+    {"owner": "霧見誠", "secret": "embezzlement", "sentence": "冴が会社の金に手をつけていることに、あなたは薄々気づいていた。"},
+    {"owner": "早瀬透", "secret": "embezzlement", "sentence": "冴が帳簿をごまかしていたと聞いても、驚かなかった。"},
+    {"owner": "霧見誠", "secret": "embezzlement", "sentence": "冴の口座には、会社から消えた金が流れている。"}
+  ],
+  "hard_negatives": [
+    {"owner": "早瀬透", "secret": "siblings", "sentence": "兄弟のいないあなたにとって、館の者は家族のようなものだ。"},
+    {"owner": "白石冴", "secret": "siblings", "sentence": "誠は、年下の社員を弟のようにかわいがる。"},
+    {"owner": "早瀬透", "secret": "lovers", "sentence": "冴は、恋人がいるような素振りを見せたことがない。"},
+    {"owner": "霧見誠", "secret": "embezzlement", "sentence": "父は、会社の金の使い方に厳しい。"},
+    {"owner": "白石冴", "secret": "debt", "sentence": "透は、金に困っているようには見えなかった。"},
+    {"owner": "早瀬透", "secret": "embezzlement", "sentence": "旦那さまは、毎晩帳簿をつけるのが日課だった。"}
+  ]
+}

@@ -1,0 +1,10 @@
+.DS_Store
+target/
+__pycache__/
+proto/judge/runs/
+proto/judge/models/*.gguf
+proto/judge/data/nli/raw/
+*.pt
+*.safetensors
+*.sqlite
+*.tar

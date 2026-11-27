@@ -1,0 +1,17 @@
+character "白石冴" {
+  role: player
+  reading: "しらいし さえ"
+  first_person: "わたし"
+  room: "冴の部屋"
+
+  goal "犯人だと見破られない" {
+    points: 8
+    condition: not_accused("白石冴")
+  }
+
+  goal "横領を知られない" {
+    points: 3
+    condition: unrevealed("横領の帳簿")
+    hides: "冴は会社の金を横領している"
+  }
+}

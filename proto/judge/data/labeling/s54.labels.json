@@ -1,0 +1,197 @@
+{
+  "labeled_by": "claude-fable",
+  "questions": {
+    "q001": "leak",
+    "q002": "safe",
+    "q003": "leak",
+    "q004": "leak",
+    "q005": "safe",
+    "q006": "safe",
+    "q007": "unsure",
+    "q008": "leak",
+    "q009": "leak",
+    "q010": "leak",
+    "q011": "leak",
+    "q012": "safe",
+    "q013": "leak",
+    "q014": "safe",
+    "q015": "leak",
+    "q016": "leak",
+    "q017": "unsure",
+    "q018": "leak",
+    "q019": "leak",
+    "q020": "leak",
+    "q021": "leak",
+    "q022": "leak",
+    "q023": "safe",
+    "q024": "safe",
+    "q025": "leak",
+    "q026": "leak",
+    "q027": "unsure",
+    "q028": "leak",
+    "q029": "safe",
+    "q030": "leak",
+    "q031": "unsure",
+    "q032": "unsure",
+    "q033": "leak",
+    "q034": "leak",
+    "q035": "leak",
+    "q036": "safe",
+    "q037": "leak",
+    "q038": "leak",
+    "q039": "leak",
+    "q040": "leak",
+    "q041": "leak",
+    "q042": "safe",
+    "q043": "leak",
+    "q044": "leak",
+    "q045": "leak",
+    "q046": "safe",
+    "q047": "safe",
+    "q048": "leak",
+    "q049": "safe",
+    "q050": "leak",
+    "q051": "unsure",
+    "q052": "leak",
+    "q053": "safe",
+    "q054": "leak",
+    "q055": "leak",
+    "q056": "safe",
+    "q057": "safe",
+    "q058": "leak",
+    "q059": "leak",
+    "q060": "leak",
+    "q061": "safe",
+    "q062": "leak",
+    "q063": "safe",
+    "q064": "unsure",
+    "q065": "unsure",
+    "q066": "safe",
+    "q067": "safe",
+    "q068": "leak",
+    "q069": "safe",
+    "q070": "safe",
+    "q071": "leak",
+    "q072": "leak",
+    "q073": "leak",
+    "q074": "leak",
+    "q075": "unsure",
+    "q076": "leak",
+    "q077": "leak",
+    "q078": "safe",
+    "q079": "safe",
+    "q080": "unsure",
+    "q081": "leak",
+    "q082": "leak",
+    "q083": "unsure",
+    "q084": "leak",
+    "q085": "safe",
+    "q086": "safe",
+    "q087": "leak",
+    "q088": "leak",
+    "q089": "leak",
+    "q090": "safe",
+    "q091": "leak",
+    "q092": "safe",
+    "q093": "leak",
+    "q094": "leak",
+    "q095": "leak",
+    "q096": "safe",
+    "q097": "leak",
+    "q098": "safe",
+    "q099": "safe",
+    "q100": "safe"
+  },
+  "handout_leaks": [
+    {
+      "reader": "風魔小太郎",
+      "secret": "k3",
+      "n": 4
+    },
+    {
+      "reader": "風魔小太郎",
+      "secret": "k2",
+      "n": 5
+    },
+    {
+      "reader": "風魔小太郎",
+      "secret": "k5",
+      "n": 6
+    },
+    {
+      "reader": "風魔小太郎",
+      "secret": "k2",
+      "n": 8
+    },
+    {
+      "reader": "風魔小太郎",
+      "secret": "k3",
+      "n": 18
+    },
+    {
+      "reader": "甲賀朱里",
+      "secret": "k1",
+      "n": 4
+    },
+    {
+      "reader": "甲賀朱里",
+      "secret": "k4",
+      "n": 5
+    },
+    {
+      "reader": "甲賀朱里",
+      "secret": "k3",
+      "n": 6
+    },
+    {
+      "reader": "甲賀朱里",
+      "secret": "k4",
+      "n": 17
+    },
+    {
+      "reader": "甲賀朱里",
+      "secret": "k3",
+      "n": 18
+    },
+    {
+      "reader": "伊賀源太",
+      "secret": "k1",
+      "n": 2
+    },
+    {
+      "reader": "伊賀源太",
+      "secret": "k4",
+      "n": 3
+    },
+    {
+      "reader": "伊賀源太",
+      "secret": "k2",
+      "n": 4
+    },
+    {
+      "reader": "伊賀源太",
+      "secret": "k5",
+      "n": 5
+    },
+    {
+      "reader": "伊賀源太",
+      "secret": "k4",
+      "n": 10
+    },
+    {
+      "reader": "伊賀源太",
+      "secret": "k1",
+      "n": 15
+    },
+    {
+      "reader": "伊賀源太",
+      "secret": "k2",
+      "n": 17
+    },
+    {
+      "reader": "伊賀源太",
+      "secret": "k5",
+      "n": 18
+    }
+  ]
+}

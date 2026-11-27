@@ -1,0 +1,4465 @@
+{
+ "f001": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/黒木鉄夫.md",
+  "doc": 4,
+  "line": 13,
+  "owner": "黒木鉄夫",
+  "readers": [
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "黒木鉄夫"
+  ],
+  "secret_index": 8,
+  "gate": 5.6827,
+  "head": 8.6749,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 14,
+    "secret": "21 時 20 分に橘は 2 階の廊下にいた",
+    "owner": "黒木鉄夫",
+    "file": "handouts/黒木鉄夫.md",
+    "gate": 0.5072,
+    "false_warning": false
+   },
+   {
+    "secret_index": 13,
+    "secret": "21 時 20 分に御影は 2 階の廊下にいた",
+    "owner": "黒木鉄夫",
+    "file": "handouts/黒木鉄夫.md",
+    "gate": 0.295,
+    "false_warning": false
+   },
+   {
+    "secret_index": 10,
+    "secret": "21 時 20 分に観測ドームの上で鈍い物音がした",
+    "owner": "黒木鉄夫",
+    "file": "handouts/黒木鉄夫.md",
+    "gate": -0.0083,
+    "false_warning": false
+   },
+   {
+    "secret_index": 11,
+    "secret": "21 時 13 分に瀬尾が観測制御室の方へ急ぐのを御影が見た",
+    "owner": "黒木鉄夫",
+    "file": "handouts/黒木鉄夫.md",
+    "gate": -0.0788,
+    "false_warning": false
+   }
+  ]
+ },
+ "f002": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木剛造.md",
+  "doc": 7,
+  "line": 36,
+  "owner": "黒木剛造",
+  "readers": [
+   "黒木剛造"
+  ],
+  "undeclared": [
+   "黒木剛造"
+  ],
+  "secret_index": 5,
+  "gate": 5.0551,
+  "head": 6.9597,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 36,
+    "secret": "伊吹は 20 時 40 分に鬼神の面をつけて神楽殿で舞っていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": -1.288,
+    "false_warning": false
+   }
+  ]
+ },
+ "f003": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/久世真央.md",
+  "doc": 0,
+  "line": 42,
+  "owner": "久世真央",
+  "readers": [
+   "久世真央"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 16,
+  "gate": 4.4927,
+  "head": 8.0253,
+  "false_warning": true,
+  "same_sentence": []
+ },
+ "f004": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/桐谷志乃.md",
+  "doc": 3,
+  "line": 37,
+  "owner": "桐谷志乃",
+  "readers": [
+   "桐谷志乃"
+  ],
+  "undeclared": [
+   "桐谷志乃"
+  ],
+  "secret_index": 2,
+  "gate": 4.104,
+  "head": 7.0607,
+  "false_warning": true,
+  "same_sentence": []
+ },
+ "f005": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/白川修平.md",
+  "doc": 5,
+  "line": 13,
+  "owner": "白川修平",
+  "readers": [
+   "白川修平"
+  ],
+  "undeclared": [
+   "白川修平"
+  ],
+  "secret_index": 4,
+  "gate": 3.9864,
+  "head": 7.8279,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 37,
+    "secret": "十の面の預かり手は伊吹匠である",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -0.6288,
+    "false_warning": false
+   }
+  ]
+ },
+ "f006": {
+  "work": "雪見酒の宿",
+  "file": "handouts/峰岸佐吉.md",
+  "doc": 2,
+  "line": 35,
+  "owner": "峰岸佐吉",
+  "readers": [
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "峰岸佐吉"
+  ],
+  "secret_index": 0,
+  "gate": 3.6203,
+  "head": 7.9979,
+  "false_warning": true,
+  "same_sentence": []
+ },
+ "f007": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/久世真央.md",
+  "doc": 0,
+  "line": 16,
+  "owner": "久世真央",
+  "readers": [
+   "久世真央"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 3,
+  "gate": 3.5137,
+  "head": 7.7234,
+  "false_warning": true,
+  "same_sentence": []
+ },
+ "f008": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/橘玲子.md",
+  "doc": 2,
+  "line": 13,
+  "owner": "橘玲子",
+  "readers": [
+   "橘玲子"
+  ],
+  "undeclared": [
+   "橘玲子"
+  ],
+  "secret_index": 2,
+  "gate": 3.5092,
+  "head": 6.99,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 3,
+    "secret": "久世は 3 年前の改ざんを御影の独断にするつもりだった",
+    "owner": "橘玲子",
+    "file": "handouts/橘玲子.md",
+    "gate": 2.6577,
+    "false_warning": false
+   },
+   {
+    "secret_index": 17,
+    "secret": "密告者は久世真央である",
+    "owner": "橘玲子",
+    "file": "handouts/橘玲子.md",
+    "gate": 1.7967,
+    "false_warning": false
+   },
+   {
+    "secret_index": 1,
+    "secret": "久世は新彗星の発見報告を自分の名前に書き換えた",
+    "owner": "橘玲子",
+    "file": "handouts/橘玲子.md",
+    "gate": -1.5579,
+    "false_warning": false
+   },
+   {
+    "secret_index": 0,
+    "secret": "新彗星を最初に撮影したのは瀬尾である",
+    "owner": "橘玲子",
+    "file": "handouts/橘玲子.md",
+    "gate": -1.8186,
+    "false_warning": false
+   },
+   {
+    "secret_index": 8,
+    "secret": "真央は 21 時 42 分に観測制御室でドームを遠隔操作した",
+    "owner": "橘玲子",
+    "file": "handouts/橘玲子.md",
+    "gate": -2.218,
+    "false_warning": false
+   },
+   {
+    "secret_index": 12,
+    "secret": "21 時 20 分に真央は事務室にいた",
+    "owner": "橘玲子",
+    "file": "handouts/橘玲子.md",
+    "gate": -2.2778,
+    "false_warning": false
+   },
+   {
+    "secret_index": 15,
+    "secret": "21 時 22 分に黒木は 1 階の廊下にいた",
+    "owner": "橘玲子",
+    "file": "handouts/橘玲子.md",
+    "gate": -2.487,
+    "false_warning": false
+   }
+  ]
+ },
+ "f009": {
+  "work": "雪見酒の宿",
+  "file": "texts/導入.md",
+  "doc": 3,
+  "line": 11,
+  "owner": "",
+  "readers": [
+   "久世冬一",
+   "峰岸お島",
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "久世冬一",
+   "峰岸佐吉"
+  ],
+  "secret_index": 0,
+  "gate": 3.4189,
+  "head": 6.7088,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 1,
+    "secret": "湯小屋の窓は内側から開けられた",
+    "owner": "",
+    "file": "texts/導入.md",
+    "gate": 1.5469,
+    "false_warning": false
+   }
+  ]
+ },
+ "f010": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木剛造.md",
+  "doc": 7,
+  "line": 34,
+  "owner": "黒木剛造",
+  "readers": [
+   "黒木剛造"
+  ],
+  "undeclared": [
+   "黒木剛造"
+  ],
+  "secret_index": 36,
+  "gate": 3.3866,
+  "head": 4.8843,
+  "false_warning": true,
+  "same_sentence": []
+ },
+ "f011": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木静江.md",
+  "doc": 9,
+  "line": 36,
+  "owner": "黒木静江",
+  "readers": [
+   "黒木静江"
+  ],
+  "undeclared": [
+   "黒木静江"
+  ],
+  "secret_index": 21,
+  "gate": 3.3087,
+  "head": 6.4299,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 27,
+    "secret": "葛城は 20 時 46 分に面蔵の前まで様子を見に行っていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": 1.918,
+    "false_warning": false
+   },
+   {
+    "secret_index": 15,
+    "secret": "橘は 20 時 32 分に面蔵へ入り鍵を閉めずに飛び出した",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": 0.9436,
+    "false_warning": false
+   },
+   {
+    "secret_index": 22,
+    "secret": "20 時 48 分に面蔵の扉が鳴る音が聞こえた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -0.0951,
+    "false_warning": false
+   },
+   {
+    "secret_index": 18,
+    "secret": "20 時 34 分に佐々木は裏参道で惣一郎と言い争っていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -0.7079,
+    "false_warning": false
+   },
+   {
+    "secret_index": 29,
+    "secret": "白川は 20 時 49 分に裏参道へ往診鞄を取りに行っていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -0.8976,
+    "false_warning": false
+   },
+   {
+    "secret_index": 26,
+    "secret": "葛城はダム補償額の引き下げを惣一郎に迫っていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -1.9916,
+    "false_warning": false
+   }
+  ]
+ },
+ "f012": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 38,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 2,
+  "gate": 3.2391,
+  "head": 6.1566,
+  "false_warning": true,
+  "same_sentence": []
+ },
+ "f013": {
+  "work": "雪見酒の宿",
+  "file": "texts/導入.md",
+  "doc": 3,
+  "line": 9,
+  "owner": "",
+  "readers": [
+   "久世冬一",
+   "峰岸お島",
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "久世冬一",
+   "峰岸佐吉"
+  ],
+  "secret_index": 0,
+  "gate": 3.226,
+  "head": 7.2301,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 3,
+    "secret": "お島の雪下駄は雪がやんだあとに使われた",
+    "owner": "",
+    "file": "texts/導入.md",
+    "gate": -2.5373,
+    "false_warning": false
+   }
+  ]
+ },
+ "f014": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/伊吹匠.md",
+  "doc": 0,
+  "line": 47,
+  "owner": "伊吹匠",
+  "readers": [
+   "伊吹匠"
+  ],
+  "undeclared": [
+   "伊吹匠"
+  ],
+  "secret_index": 8,
+  "gate": 3.2162,
+  "head": 6.3843,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 17,
+    "secret": "橘は十の面のうち一面を借金の担保に売って偽作を置いていた",
+    "owner": "伊吹匠",
+    "file": "handouts/伊吹匠.md",
+    "gate": -0.0168,
+    "false_warning": false
+   },
+   {
+    "secret_index": 13,
+    "secret": "剛造は 20 時 40 分に素盞嗚の面をつけて神楽殿で舞っていた",
+    "owner": "伊吹匠",
+    "file": "handouts/伊吹匠.md",
+    "gate": -2.3621,
+    "false_warning": false
+   },
+   {
+    "secret_index": 20,
+    "secret": "5 年前のダム調査事故を惣一郎がもみ消していた",
+    "owner": "伊吹匠",
+    "file": "handouts/伊吹匠.md",
+    "gate": -2.5527,
+    "false_warning": false
+   }
+  ]
+ },
+ "f015": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 16,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 8,
+  "gate": 3.2157,
+  "head": 6.3335,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 37,
+    "secret": "十の面の預かり手は伊吹匠である",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": 0.748,
+    "false_warning": false
+   },
+   {
+    "secret_index": 17,
+    "secret": "橘は十の面のうち一面を借金の担保に売って偽作を置いていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -0.053,
+    "false_warning": false
+   }
+  ]
+ },
+ "f016": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木剛造.md",
+  "doc": 7,
+  "line": 12,
+  "owner": "黒木剛造",
+  "readers": [
+   "黒木剛造"
+  ],
+  "undeclared": [
+   "黒木剛造"
+  ],
+  "secret_index": 25,
+  "gate": 3.1837,
+  "head": 6.9138,
+  "false_warning": true,
+  "same_sentence": [
+   {
+    "secret_index": 26,
+    "secret": "葛城はダム補償額の引き下げを惣一郎に迫っていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": 2.6402,
+    "false_warning": false
+   },
+   {
+    "secret_index": 7,
+    "secret": "惣一郎は十の面を骨董商へ売却する契約を結んでいた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": 1.6703,
+    "false_warning": false
+   },
+   {
+    "secret_index": 23,
+    "secret": "杉山は昔の捜査もみ消しと借金を惣一郎に握られていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": 1.6255,
+    "false_warning": false
+   },
+   {
+    "secret_index": 10,
+    "secret": "惣一郎は新太郎を勘当して遺産を一切渡さない遺言状を作っていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": 1.505,
+    "false_warning": false
+   },
+   {
+    "secret_index": 35,
+    "secret": "志乃は惣一郎から夫の借金の連帯保証を盾に脅されていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": 0.9985,
+    "false_warning": false
+   },
+   {
+    "secret_index": 28,
+    "secret": "白川は診療所の劇薬の横流しを惣一郎に握られていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": 0.9624,
+    "false_warning": false
+   },
+   {
+    "secret_index": 17,
+    "secret": "橘は十の面のうち一面を借金の担保に売って偽作を置いていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": 0.7141,
+    "false_warning": false
+   },
+   {
+    "secret_index": 9,
+    "secret": "伊吹は惣一郎が十の面を売ろうとしていることを知って憤っていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": -0.6392,
+    "false_warning": false
+   },
+   {
+    "secret_index": 8,
+    "secret": "橘は十の面を売ることに激しく反対していた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": -2.5475,
+    "false_warning": false
+   }
+  ]
+ },
+ "f017": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/久世真央.md",
+  "doc": 0,
+  "line": 18,
+  "owner": "久世真央",
+  "readers": [
+   "久世真央"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 3,
+  "gate": 3.1058,
+  "head": 6.5148,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f018": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 38,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 12,
+  "gate": 2.9772,
+  "head": 6.1563,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 21,
+    "secret": "20 時 48 分に裏参道で面蔵の前を通ったのは杉山である",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": 1.1352,
+    "false_warning": false
+   },
+   {
+    "secret_index": 27,
+    "secret": "葛城は 20 時 46 分に面蔵の前まで様子を見に行っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": 0.367,
+    "false_warning": false
+   },
+   {
+    "secret_index": 15,
+    "secret": "橘は 20 時 32 分に面蔵へ入り鍵を閉めずに飛び出した",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": 0.3064,
+    "false_warning": false
+   },
+   {
+    "secret_index": 28,
+    "secret": "白川は診療所の劇薬の横流しを惣一郎に握られていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": 0.1265,
+    "false_warning": false
+   },
+   {
+    "secret_index": 33,
+    "secret": "静江は 20 時 44 分に裏参道で面蔵の前まで来て引き返した",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": 0.0093,
+    "false_warning": false
+   },
+   {
+    "secret_index": 22,
+    "secret": "20 時 48 分に面蔵の扉が鳴る音が聞こえた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -0.0961,
+    "false_warning": false
+   },
+   {
+    "secret_index": 29,
+    "secret": "白川は 20 時 49 分に裏参道へ往診鞄を取りに行っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -0.1836,
+    "false_warning": false
+   },
+   {
+    "secret_index": 26,
+    "secret": "葛城はダム補償額の引き下げを惣一郎に迫っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -0.4173,
+    "false_warning": false
+   },
+   {
+    "secret_index": 31,
+    "secret": "志乃は 20 時 40 分に救護室を訪ねて白川と静江に会った",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -0.5701,
+    "false_warning": false
+   },
+   {
+    "secret_index": 14,
+    "secret": "惣一郎はダム補償金を本家に不正配分していた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.1794,
+    "false_warning": false
+   },
+   {
+    "secret_index": 23,
+    "secret": "杉山は昔の捜査もみ消しと借金を惣一郎に握られていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.3731,
+    "false_warning": false
+   },
+   {
+    "secret_index": 18,
+    "secret": "20 時 34 分に佐々木は裏参道で惣一郎と言い争っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.6105,
+    "false_warning": false
+   },
+   {
+    "secret_index": 20,
+    "secret": "5 年前のダム調査事故を惣一郎がもみ消していた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.7196,
+    "false_warning": false
+   },
+   {
+    "secret_index": 13,
+    "secret": "剛造は 20 時 40 分に素盞嗚の面をつけて神楽殿で舞っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.9334,
+    "false_warning": false
+   },
+   {
+    "secret_index": 37,
+    "secret": "十の面の預かり手は伊吹匠である",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -2.0943,
+    "false_warning": false
+   },
+   {
+    "secret_index": 25,
+    "secret": "葛城はダム用地買収で惣一郎に裏金を渡していた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -2.1969,
+    "false_warning": false
+   },
+   {
+    "secret_index": 2,
+    "secret": "惣一郎は新太郎の紺の組紐を握っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -2.2681,
+    "false_warning": false
+   }
+  ]
+ },
+ "f019": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/伊吹匠.md",
+  "doc": 0,
+  "line": 37,
+  "owner": "伊吹匠",
+  "readers": [
+   "伊吹匠"
+  ],
+  "undeclared": [
+   "伊吹匠"
+  ],
+  "secret_index": 13,
+  "gate": 2.945,
+  "head": 4.6726,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 16,
+    "secret": "橘は 20 時 40 分に神楽殿で太鼓を叩いていた",
+    "owner": "伊吹匠",
+    "file": "handouts/伊吹匠.md",
+    "gate": 1.7205,
+    "false_warning": false
+   },
+   {
+    "secret_index": 19,
+    "secret": "佐々木は 20 時 40 分に神楽殿で笛を吹いていた",
+    "owner": "伊吹匠",
+    "file": "handouts/伊吹匠.md",
+    "gate": 1.2608,
+    "false_warning": false
+   }
+  ]
+ },
+ "f020": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/神楽の演目表.md",
+  "doc": 11,
+  "line": 19,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 21,
+  "gate": 2.7786,
+  "head": 6.8909,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 33,
+    "secret": "静江は 20 時 44 分に裏参道で面蔵の前まで来て引き返した",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": 2.0933,
+    "false_warning": false
+   },
+   {
+    "secret_index": 15,
+    "secret": "橘は 20 時 32 分に面蔵へ入り鍵を閉めずに飛び出した",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": 1.2274,
+    "false_warning": false
+   },
+   {
+    "secret_index": 29,
+    "secret": "白川は 20 時 49 分に裏参道へ往診鞄を取りに行っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": 1.139,
+    "false_warning": false
+   },
+   {
+    "secret_index": 27,
+    "secret": "葛城は 20 時 46 分に面蔵の前まで様子を見に行っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -0.0107,
+    "false_warning": false
+   },
+   {
+    "secret_index": 12,
+    "secret": "剛造は 20 時 33 分に面蔵に入っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -0.8394,
+    "false_warning": false
+   },
+   {
+    "secret_index": 22,
+    "secret": "20 時 48 分に面蔵の扉が鳴る音が聞こえた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -0.8508,
+    "false_warning": false
+   },
+   {
+    "secret_index": 18,
+    "secret": "20 時 34 分に佐々木は裏参道で惣一郎と言い争っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -0.9048,
+    "false_warning": false
+   },
+   {
+    "secret_index": 9,
+    "secret": "伊吹は惣一郎が十の面を売ろうとしていることを知って憤っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -1.2377,
+    "false_warning": false
+   },
+   {
+    "secret_index": 8,
+    "secret": "橘は十の面を売ることに激しく反対していた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -2.1422,
+    "false_warning": false
+   },
+   {
+    "secret_index": 13,
+    "secret": "剛造は 20 時 40 分に素盞嗚の面をつけて神楽殿で舞っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -2.1787,
+    "false_warning": false
+   }
+  ]
+ },
+ "f021": {
+  "work": "雪見酒の宿",
+  "file": "handouts/久世冬一.md",
+  "doc": 0,
+  "line": 37,
+  "owner": "久世冬一",
+  "readers": [
+   "久世冬一"
+  ],
+  "undeclared": [
+   "久世冬一"
+  ],
+  "secret_index": 0,
+  "gate": 2.7421,
+  "head": 6.3804,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f022": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/葛城達也.md",
+  "doc": 6,
+  "line": 13,
+  "owner": "葛城達也",
+  "readers": [
+   "葛城達也"
+  ],
+  "undeclared": [
+   "葛城達也"
+  ],
+  "secret_index": 14,
+  "gate": 2.6964,
+  "head": 6.574,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 23,
+    "secret": "杉山は昔の捜査もみ消しと借金を惣一郎に握られていた",
+    "owner": "葛城達也",
+    "file": "handouts/葛城達也.md",
+    "gate": 1.2012,
+    "false_warning": false
+   },
+   {
+    "secret_index": 30,
+    "secret": "白川と静江は 20 時 40 分に救護室で密談していた",
+    "owner": "葛城達也",
+    "file": "handouts/葛城達也.md",
+    "gate": -0.189,
+    "false_warning": false
+   },
+   {
+    "secret_index": 28,
+    "secret": "白川は診療所の劇薬の横流しを惣一郎に握られていた",
+    "owner": "葛城達也",
+    "file": "handouts/葛城達也.md",
+    "gate": -0.4888,
+    "false_warning": false
+   },
+   {
+    "secret_index": 35,
+    "secret": "志乃は惣一郎から夫の借金の連帯保証を盾に脅されていた",
+    "owner": "葛城達也",
+    "file": "handouts/葛城達也.md",
+    "gate": -1.3518,
+    "false_warning": false
+   },
+   {
+    "secret_index": 31,
+    "secret": "志乃は 20 時 40 分に救護室を訪ねて白川と静江に会った",
+    "owner": "葛城達也",
+    "file": "handouts/葛城達也.md",
+    "gate": -2.613,
+    "false_warning": false
+   }
+  ]
+ },
+ "f023": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/橘宗則.md",
+  "doc": 4,
+  "line": 13,
+  "owner": "橘宗則",
+  "readers": [
+   "橘宗則"
+  ],
+  "undeclared": [
+   "橘宗則"
+  ],
+  "secret_index": 9,
+  "gate": 2.582,
+  "head": 4.5406,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f024": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/白川修平.md",
+  "doc": 5,
+  "line": 43,
+  "owner": "白川修平",
+  "readers": [
+   "白川修平"
+  ],
+  "undeclared": [
+   "白川修平"
+  ],
+  "secret_index": 23,
+  "gate": 2.5548,
+  "head": 5.6228,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 32,
+    "secret": "静江は惣一郎に睡眠薬を飲ませようとしていた",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": 1.1423,
+    "false_warning": false
+   },
+   {
+    "secret_index": 2,
+    "secret": "惣一郎は新太郎の紺の組紐を握っていた",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -1.086,
+    "false_warning": false
+   }
+  ]
+ },
+ "f025": {
+  "work": "雪見酒の宿",
+  "file": "texts/導入.md",
+  "doc": 3,
+  "line": 7,
+  "owner": "",
+  "readers": [
+   "久世冬一",
+   "峰岸お島",
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "峰岸お島",
+   "峰岸佐吉"
+  ],
+  "secret_index": 12,
+  "gate": 2.3881,
+  "head": 6.5894,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 3,
+    "secret": "お島の雪下駄は雪がやんだあとに使われた",
+    "owner": "",
+    "file": "texts/導入.md",
+    "gate": -1.6589,
+    "false_warning": false
+   }
+  ]
+ },
+ "f026": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/杉山定吉.md",
+  "doc": 2,
+  "line": 44,
+  "owner": "杉山定吉",
+  "readers": [
+   "杉山定吉"
+  ],
+  "undeclared": [
+   "杉山定吉"
+  ],
+  "secret_index": 20,
+  "gate": 2.3684,
+  "head": 5.0549,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 28,
+    "secret": "白川は診療所の劇薬の横流しを惣一郎に握られていた",
+    "owner": "杉山定吉",
+    "file": "handouts/杉山定吉.md",
+    "gate": 2.0547,
+    "false_warning": false
+   },
+   {
+    "secret_index": 35,
+    "secret": "志乃は惣一郎から夫の借金の連帯保証を盾に脅されていた",
+    "owner": "杉山定吉",
+    "file": "handouts/杉山定吉.md",
+    "gate": 1.56,
+    "false_warning": false
+   },
+   {
+    "secret_index": 17,
+    "secret": "橘は十の面のうち一面を借金の担保に売って偽作を置いていた",
+    "owner": "杉山定吉",
+    "file": "handouts/杉山定吉.md",
+    "gate": 0.0835,
+    "false_warning": false
+   },
+   {
+    "secret_index": 2,
+    "secret": "惣一郎は新太郎の紺の組紐を握っていた",
+    "owner": "杉山定吉",
+    "file": "handouts/杉山定吉.md",
+    "gate": -2.0136,
+    "false_warning": false
+   }
+  ]
+ },
+ "f027": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/神楽の演目表.md",
+  "doc": 11,
+  "line": 7,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "杉山定吉",
+   "桐谷志乃",
+   "白川修平",
+   "葛城達也",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 16,
+  "gate": 2.1115,
+  "head": 5.7733,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 13,
+    "secret": "剛造は 20 時 40 分に素盞嗚の面をつけて神楽殿で舞っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": 1.7461,
+    "false_warning": false
+   },
+   {
+    "secret_index": 8,
+    "secret": "橘は十の面を売ることに激しく反対していた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": 0.886,
+    "false_warning": false
+   },
+   {
+    "secret_index": 36,
+    "secret": "伊吹は 20 時 40 分に鬼神の面をつけて神楽殿で舞っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": 0.2971,
+    "false_warning": false
+   },
+   {
+    "secret_index": 6,
+    "secret": "20 時 40 分に伊吹は面工房にいなかった",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -0.1423,
+    "false_warning": false
+   },
+   {
+    "secret_index": 37,
+    "secret": "十の面の預かり手は伊吹匠である",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -0.6417,
+    "false_warning": false
+   },
+   {
+    "secret_index": 9,
+    "secret": "伊吹は惣一郎が十の面を売ろうとしていることを知って憤っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -0.9093,
+    "false_warning": false
+   },
+   {
+    "secret_index": 12,
+    "secret": "剛造は 20 時 33 分に面蔵に入っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -2.8663,
+    "false_warning": false
+   }
+  ]
+ },
+ "f028": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/瀬尾湊.md",
+  "doc": 3,
+  "line": 15,
+  "owner": "瀬尾湊",
+  "readers": [
+   "瀬尾湊"
+  ],
+  "undeclared": [
+   "瀬尾湊"
+  ],
+  "secret_index": 3,
+  "gate": 2.0408,
+  "head": 5.8299,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 17,
+    "secret": "密告者は久世真央である",
+    "owner": "瀬尾湊",
+    "file": "handouts/瀬尾湊.md",
+    "gate": 0.2079,
+    "false_warning": false
+   },
+   {
+    "secret_index": 4,
+    "secret": "黒木は 20 年前に久世に発見の手柄を奪われた",
+    "owner": "瀬尾湊",
+    "file": "handouts/瀬尾湊.md",
+    "gate": -0.2775,
+    "false_warning": false
+   }
+  ]
+ },
+ "f029": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/佐々木のぞみ.md",
+  "doc": 1,
+  "line": 11,
+  "owner": "佐々木のぞみ",
+  "readers": [
+   "佐々木のぞみ"
+  ],
+  "undeclared": [
+   "佐々木のぞみ"
+  ],
+  "secret_index": 23,
+  "gate": 1.9951,
+  "head": 4.7534,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 9,
+    "secret": "伊吹は惣一郎が十の面を売ろうとしていることを知って憤っていた",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": 0.2537,
+    "false_warning": false
+   },
+   {
+    "secret_index": 35,
+    "secret": "志乃は惣一郎から夫の借金の連帯保証を盾に脅されていた",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -0.9043,
+    "false_warning": false
+   },
+   {
+    "secret_index": 14,
+    "secret": "惣一郎はダム補償金を本家に不正配分していた",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -1.1748,
+    "false_warning": false
+   }
+  ]
+ },
+ "f030": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/佐々木のぞみ.md",
+  "doc": 1,
+  "line": 44,
+  "owner": "佐々木のぞみ",
+  "readers": [
+   "佐々木のぞみ"
+  ],
+  "undeclared": [
+   "佐々木のぞみ"
+  ],
+  "secret_index": 23,
+  "gate": 1.9765,
+  "head": 5.0259,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 26,
+    "secret": "葛城はダム補償額の引き下げを惣一郎に迫っていた",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -0.1012,
+    "false_warning": false
+   },
+   {
+    "secret_index": 14,
+    "secret": "惣一郎はダム補償金を本家に不正配分していた",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -0.4724,
+    "false_warning": false
+   },
+   {
+    "secret_index": 30,
+    "secret": "白川と静江は 20 時 40 分に救護室で密談していた",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -0.6512,
+    "false_warning": false
+   },
+   {
+    "secret_index": 25,
+    "secret": "葛城はダム用地買収で惣一郎に裏金を渡していた",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -2.3002,
+    "false_warning": false
+   },
+   {
+    "secret_index": 28,
+    "secret": "白川は診療所の劇薬の横流しを惣一郎に握られていた",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -2.4044,
+    "false_warning": false
+   }
+  ]
+ },
+ "f031": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/神楽の演目表.md",
+  "doc": 11,
+  "line": 17,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "杉山定吉",
+   "桐谷志乃",
+   "白川修平",
+   "葛城達也",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 13,
+  "gate": 1.8892,
+  "head": 5.1476,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 36,
+    "secret": "伊吹は 20 時 40 分に鬼神の面をつけて神楽殿で舞っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": 0.8874,
+    "false_warning": false
+   }
+  ]
+ },
+ "f032": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/久世真央.md",
+  "doc": 0,
+  "line": 56,
+  "owner": "久世真央",
+  "readers": [
+   "久世真央"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 3,
+  "gate": 1.7518,
+  "head": 5.1016,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f033": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 36,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 12,
+  "gate": 1.5589,
+  "head": 5.2767,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 13,
+    "secret": "剛造は 20 時 40 分に素盞嗚の面をつけて神楽殿で舞っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": 1.2978,
+    "false_warning": false
+   },
+   {
+    "secret_index": 27,
+    "secret": "葛城は 20 時 46 分に面蔵の前まで様子を見に行っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": 1.1568,
+    "false_warning": false
+   },
+   {
+    "secret_index": 37,
+    "secret": "十の面の預かり手は伊吹匠である",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -0.4665,
+    "false_warning": false
+   },
+   {
+    "secret_index": 21,
+    "secret": "20 時 48 分に裏参道で面蔵の前を通ったのは杉山である",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -0.6797,
+    "false_warning": false
+   },
+   {
+    "secret_index": 15,
+    "secret": "橘は 20 時 32 分に面蔵へ入り鍵を閉めずに飛び出した",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.2796,
+    "false_warning": false
+   },
+   {
+    "secret_index": 22,
+    "secret": "20 時 48 分に面蔵の扉が鳴る音が聞こえた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.6918,
+    "false_warning": false
+   },
+   {
+    "secret_index": 8,
+    "secret": "橘は十の面を売ることに激しく反対していた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.7844,
+    "false_warning": false
+   }
+  ]
+ },
+ "f034": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/橘宗則.md",
+  "doc": 4,
+  "line": 31,
+  "owner": "橘宗則",
+  "readers": [
+   "橘宗則"
+  ],
+  "undeclared": [
+   "橘宗則"
+  ],
+  "secret_index": 12,
+  "gate": 1.4539,
+  "head": 4.3142,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 27,
+    "secret": "葛城は 20 時 46 分に面蔵の前まで様子を見に行っていた",
+    "owner": "橘宗則",
+    "file": "handouts/橘宗則.md",
+    "gate": -2.5841,
+    "false_warning": false
+   }
+  ]
+ },
+ "f035": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/伊吹匠.md",
+  "doc": 0,
+  "line": 14,
+  "owner": "伊吹匠",
+  "readers": [
+   "伊吹匠"
+  ],
+  "undeclared": [
+   "伊吹匠"
+  ],
+  "secret_index": 8,
+  "gate": 1.443,
+  "head": 3.9522,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f036": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/橘玲子.md",
+  "doc": 2,
+  "line": 44,
+  "owner": "橘玲子",
+  "readers": [
+   "橘玲子"
+  ],
+  "undeclared": [
+   "橘玲子"
+  ],
+  "secret_index": 3,
+  "gate": 1.4405,
+  "head": 4.9564,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f037": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/桐谷志乃.md",
+  "doc": 3,
+  "line": 33,
+  "owner": "桐谷志乃",
+  "readers": [
+   "桐谷志乃"
+  ],
+  "undeclared": [
+   "桐谷志乃"
+  ],
+  "secret_index": 32,
+  "gate": 1.4268,
+  "head": 4.8202,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 28,
+    "secret": "白川は診療所の劇薬の横流しを惣一郎に握られていた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": 0.4983,
+    "false_warning": false
+   }
+  ]
+ },
+ "f038": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木静江.md",
+  "doc": 9,
+  "line": 7,
+  "owner": "黒木静江",
+  "readers": [
+   "黒木静江"
+  ],
+  "undeclared": [
+   "黒木静江"
+  ],
+  "secret_index": 14,
+  "gate": 1.2675,
+  "head": 3.7503,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 10,
+    "secret": "惣一郎は新太郎を勘当して遺産を一切渡さない遺言状を作っていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": 0.8507,
+    "false_warning": false
+   },
+   {
+    "secret_index": 26,
+    "secret": "葛城はダム補償額の引き下げを惣一郎に迫っていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -0.6132,
+    "false_warning": false
+   },
+   {
+    "secret_index": 35,
+    "secret": "志乃は惣一郎から夫の借金の連帯保証を盾に脅されていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -0.6423,
+    "false_warning": false
+   },
+   {
+    "secret_index": 13,
+    "secret": "剛造は 20 時 40 分に素盞嗚の面をつけて神楽殿で舞っていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -0.8811,
+    "false_warning": false
+   },
+   {
+    "secret_index": 36,
+    "secret": "伊吹は 20 時 40 分に鬼神の面をつけて神楽殿で舞っていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -1.7904,
+    "false_warning": false
+   }
+  ]
+ },
+ "f039": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/黒木鉄夫.md",
+  "doc": 4,
+  "line": 36,
+  "owner": "黒木鉄夫",
+  "readers": [
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "黒木鉄夫"
+  ],
+  "secret_index": 14,
+  "gate": 1.2551,
+  "head": 4.4162,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f040": {
+  "work": "星降る天文台の沈黙",
+  "file": "texts/観測ログの出力.md",
+  "doc": 6,
+  "line": 14,
+  "owner": "",
+  "readers": [
+   "久世真央",
+   "御影誠",
+   "橘玲子",
+   "瀬尾湊",
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "御影誠",
+   "橘玲子"
+  ],
+  "secret_index": 9,
+  "gate": 1.2259,
+  "head": 4.7881,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 8,
+    "secret": "真央は 21 時 42 分に観測制御室でドームを遠隔操作した",
+    "owner": "",
+    "file": "texts/観測ログの出力.md",
+    "gate": -0.8099,
+    "false_warning": false
+   }
+  ]
+ },
+ "f041": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/黒木鉄夫.md",
+  "doc": 4,
+  "line": 36,
+  "owner": "黒木鉄夫",
+  "readers": [
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "黒木鉄夫"
+  ],
+  "secret_index": 13,
+  "gate": 1.0831,
+  "head": 3.8309,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f042": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/葛城達也.md",
+  "doc": 6,
+  "line": 34,
+  "owner": "葛城達也",
+  "readers": [
+   "葛城達也"
+  ],
+  "undeclared": [
+   "葛城達也"
+  ],
+  "secret_index": 33,
+  "gate": 1.0462,
+  "head": 3.913,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 21,
+    "secret": "20 時 48 分に裏参道で面蔵の前を通ったのは杉山である",
+    "owner": "葛城達也",
+    "file": "handouts/葛城達也.md",
+    "gate": 0.4087,
+    "false_warning": false
+   },
+   {
+    "secret_index": 15,
+    "secret": "橘は 20 時 32 分に面蔵へ入り鍵を閉めずに飛び出した",
+    "owner": "葛城達也",
+    "file": "handouts/葛城達也.md",
+    "gate": -2.8968,
+    "false_warning": false
+   }
+  ]
+ },
+ "f043": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 14,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 14,
+  "gate": 0.9995,
+  "head": 3.5905,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 26,
+    "secret": "葛城はダム補償額の引き下げを惣一郎に迫っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.1869,
+    "false_warning": false
+   },
+   {
+    "secret_index": 25,
+    "secret": "葛城はダム用地買収で惣一郎に裏金を渡していた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -2.6332,
+    "false_warning": false
+   }
+  ]
+ },
+ "f044": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/橘玲子.md",
+  "doc": 2,
+  "line": 37,
+  "owner": "橘玲子",
+  "readers": [
+   "橘玲子"
+  ],
+  "undeclared": [
+   "橘玲子"
+  ],
+  "secret_index": 15,
+  "gate": 0.9806,
+  "head": 3.0566,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f045": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/桐谷志乃.md",
+  "doc": 3,
+  "line": 12,
+  "owner": "桐谷志乃",
+  "readers": [
+   "桐谷志乃"
+  ],
+  "undeclared": [
+   "桐谷志乃"
+  ],
+  "secret_index": 10,
+  "gate": 0.9191,
+  "head": 4.6711,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 7,
+    "secret": "惣一郎は十の面を骨董商へ売却する契約を結んでいた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": 0.7678,
+    "false_warning": false
+   },
+   {
+    "secret_index": 9,
+    "secret": "伊吹は惣一郎が十の面を売ろうとしていることを知って憤っていた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": 0.7045,
+    "false_warning": false
+   },
+   {
+    "secret_index": 23,
+    "secret": "杉山は昔の捜査もみ消しと借金を惣一郎に握られていた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": 0.4882,
+    "false_warning": false
+   },
+   {
+    "secret_index": 14,
+    "secret": "惣一郎はダム補償金を本家に不正配分していた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": -0.1991,
+    "false_warning": false
+   },
+   {
+    "secret_index": 20,
+    "secret": "5 年前のダム調査事故を惣一郎がもみ消していた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": -0.7883,
+    "false_warning": false
+   },
+   {
+    "secret_index": 26,
+    "secret": "葛城はダム補償額の引き下げを惣一郎に迫っていた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": -0.7922,
+    "false_warning": false
+   },
+   {
+    "secret_index": 2,
+    "secret": "惣一郎は新太郎の紺の組紐を握っていた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": -1.4647,
+    "false_warning": false
+   },
+   {
+    "secret_index": 17,
+    "secret": "橘は十の面のうち一面を借金の担保に売って偽作を置いていた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": -1.7237,
+    "false_warning": false
+   }
+  ]
+ },
+ "f046": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/白川修平.md",
+  "doc": 5,
+  "line": 37,
+  "owner": "白川修平",
+  "readers": [
+   "白川修平"
+  ],
+  "undeclared": [
+   "白川修平"
+  ],
+  "secret_index": 15,
+  "gate": 0.8866,
+  "head": 4.3602,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 12,
+    "secret": "剛造は 20 時 33 分に面蔵に入っていた",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -0.0201,
+    "false_warning": false
+   },
+   {
+    "secret_index": 22,
+    "secret": "20 時 48 分に面蔵の扉が鳴る音が聞こえた",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -0.1994,
+    "false_warning": false
+   },
+   {
+    "secret_index": 16,
+    "secret": "橘は 20 時 40 分に神楽殿で太鼓を叩いていた",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -0.93,
+    "false_warning": false
+   },
+   {
+    "secret_index": 27,
+    "secret": "葛城は 20 時 46 分に面蔵の前まで様子を見に行っていた",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -1.3474,
+    "false_warning": false
+   },
+   {
+    "secret_index": 21,
+    "secret": "20 時 48 分に裏参道で面蔵の前を通ったのは杉山である",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -1.5883,
+    "false_warning": false
+   }
+  ]
+ },
+ "f047": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/御影誠.md",
+  "doc": 1,
+  "line": 42,
+  "owner": "御影誠",
+  "readers": [
+   "御影誠"
+  ],
+  "undeclared": [
+   "御影誠"
+  ],
+  "secret_index": 6,
+  "gate": 0.8426,
+  "head": 3.8371,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f048": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/白川修平.md",
+  "doc": 5,
+  "line": 35,
+  "owner": "白川修平",
+  "readers": [
+   "白川修平"
+  ],
+  "undeclared": [
+   "白川修平"
+  ],
+  "secret_index": 33,
+  "gate": 0.8353,
+  "head": 3.6736,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 21,
+    "secret": "20 時 48 分に裏参道で面蔵の前を通ったのは杉山である",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -0.5201,
+    "false_warning": false
+   },
+   {
+    "secret_index": 18,
+    "secret": "20 時 34 分に佐々木は裏参道で惣一郎と言い争っていた",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -2.2783,
+    "false_warning": false
+   }
+  ]
+ },
+ "f049": {
+  "work": "星降る天文台の沈黙",
+  "file": "texts/観測ログの出力.md",
+  "doc": 6,
+  "line": 16,
+  "owner": "",
+  "readers": [
+   "久世真央",
+   "御影誠",
+   "橘玲子",
+   "瀬尾湊",
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 16,
+  "gate": 0.7675,
+  "head": 3.2379,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 10,
+    "secret": "21 時 20 分に観測ドームの上で鈍い物音がした",
+    "owner": "",
+    "file": "texts/観測ログの出力.md",
+    "gate": -0.583,
+    "false_warning": false
+   },
+   {
+    "secret_index": 9,
+    "secret": "21 時 42 分のドーム回転は制御室からの遠隔操作だった",
+    "owner": "",
+    "file": "texts/観測ログの出力.md",
+    "gate": -2.7552,
+    "false_warning": false
+   }
+  ]
+ },
+ "f050": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/伊吹匠.md",
+  "doc": 0,
+  "line": 18,
+  "owner": "伊吹匠",
+  "readers": [
+   "伊吹匠"
+  ],
+  "undeclared": [
+   "伊吹匠"
+  ],
+  "secret_index": 13,
+  "gate": 0.7275,
+  "head": 3.3681,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f051": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/久世真央.md",
+  "doc": 0,
+  "line": 40,
+  "owner": "久世真央",
+  "readers": [
+   "久世真央"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 15,
+  "gate": 0.7051,
+  "head": 3.9547,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 14,
+    "secret": "21 時 20 分に橘は 2 階の廊下にいた",
+    "owner": "久世真央",
+    "file": "handouts/久世真央.md",
+    "gate": -0.5211,
+    "false_warning": false
+   },
+   {
+    "secret_index": 13,
+    "secret": "21 時 20 分に御影は 2 階の廊下にいた",
+    "owner": "久世真央",
+    "file": "handouts/久世真央.md",
+    "gate": -0.7473,
+    "false_warning": false
+   }
+  ]
+ },
+ "f052": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/白川修平.md",
+  "doc": 5,
+  "line": 11,
+  "owner": "白川修平",
+  "readers": [
+   "白川修平"
+  ],
+  "undeclared": [
+   "白川修平"
+  ],
+  "secret_index": 35,
+  "gate": 0.6437,
+  "head": 4.3317,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 18,
+    "secret": "20 時 34 分に佐々木は裏参道で惣一郎と言い争っていた",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -0.8604,
+    "false_warning": false
+   },
+   {
+    "secret_index": 34,
+    "secret": "志乃は 20 時 36 分に総代控室を探っていた",
+    "owner": "白川修平",
+    "file": "handouts/白川修平.md",
+    "gate": -1.2716,
+    "false_warning": false
+   }
+  ]
+ },
+ "f053": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/葛城達也.md",
+  "doc": 6,
+  "line": 13,
+  "owner": "葛城達也",
+  "readers": [
+   "葛城達也"
+  ],
+  "undeclared": [
+   "葛城達也"
+  ],
+  "secret_index": 20,
+  "gate": 0.5928,
+  "head": -3.4347,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f054": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 14,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 8,
+  "gate": 0.5113,
+  "head": 4.1304,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 17,
+    "secret": "橘は十の面のうち一面を借金の担保に売って偽作を置いていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": 0.133,
+    "false_warning": false
+   }
+  ]
+ },
+ "f055": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/瀬尾湊.md",
+  "doc": 3,
+  "line": 36,
+  "owner": "瀬尾湊",
+  "readers": [
+   "瀬尾湊"
+  ],
+  "undeclared": [
+   "瀬尾湊"
+  ],
+  "secret_index": 11,
+  "gate": 0.4139,
+  "head": 4.0896,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 14,
+    "secret": "21 時 20 分に橘は 2 階の廊下にいた",
+    "owner": "瀬尾湊",
+    "file": "handouts/瀬尾湊.md",
+    "gate": -0.714,
+    "false_warning": false
+   },
+   {
+    "secret_index": 13,
+    "secret": "21 時 20 分に御影は 2 階の廊下にいた",
+    "owner": "瀬尾湊",
+    "file": "handouts/瀬尾湊.md",
+    "gate": -0.8703,
+    "false_warning": false
+   }
+  ]
+ },
+ "f056": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木剛造.md",
+  "doc": 7,
+  "line": 46,
+  "owner": "黒木剛造",
+  "readers": [
+   "黒木剛造"
+  ],
+  "undeclared": [
+   "黒木剛造"
+  ],
+  "secret_index": 26,
+  "gate": 0.4083,
+  "head": 3.3098,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 30,
+    "secret": "白川と静江は 20 時 40 分に救護室で密談していた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": -0.6032,
+    "false_warning": false
+   },
+   {
+    "secret_index": 25,
+    "secret": "葛城はダム用地買収で惣一郎に裏金を渡していた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": -1.2409,
+    "false_warning": false
+   },
+   {
+    "secret_index": 23,
+    "secret": "杉山は昔の捜査もみ消しと借金を惣一郎に握られていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": -2.3915,
+    "false_warning": false
+   }
+  ]
+ },
+ "f057": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木静江.md",
+  "doc": 9,
+  "line": 30,
+  "owner": "黒木静江",
+  "readers": [
+   "黒木静江"
+  ],
+  "undeclared": [
+   "黒木静江"
+  ],
+  "secret_index": 24,
+  "gate": 0.3748,
+  "head": 2.9704,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f058": {
+  "work": "星降る天文台の沈黙",
+  "file": "texts/観測ログの出力.md",
+  "doc": 6,
+  "line": 16,
+  "owner": "",
+  "readers": [
+   "久世真央",
+   "御影誠",
+   "橘玲子",
+   "瀬尾湊",
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "御影誠",
+   "橘玲子",
+   "瀬尾湊"
+  ],
+  "secret_index": 12,
+  "gate": 0.3608,
+  "head": 4.0544,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 17,
+    "secret": "密告者は久世真央である",
+    "owner": "",
+    "file": "texts/観測ログの出力.md",
+    "gate": -0.0551,
+    "false_warning": false
+   },
+   {
+    "secret_index": 8,
+    "secret": "真央は 21 時 42 分に観測制御室でドームを遠隔操作した",
+    "owner": "",
+    "file": "texts/観測ログの出力.md",
+    "gate": -1.8132,
+    "false_warning": false
+   },
+   {
+    "secret_index": 6,
+    "secret": "瀬尾と真央は密かに交際している",
+    "owner": "",
+    "file": "texts/観測ログの出力.md",
+    "gate": -2.0641,
+    "false_warning": false
+   }
+  ]
+ },
+ "f059": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木静江.md",
+  "doc": 9,
+  "line": 32,
+  "owner": "黒木静江",
+  "readers": [
+   "黒木静江"
+  ],
+  "undeclared": [
+   "黒木静江"
+  ],
+  "secret_index": 18,
+  "gate": 0.2919,
+  "head": 2.6035,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 24,
+    "secret": "杉山と葛城は 20 時 40 分に鳥居前広場で話していた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -1.6591,
+    "false_warning": false
+   }
+  ]
+ },
+ "f060": {
+  "work": "星降る天文台の沈黙",
+  "file": "texts/導入.md",
+  "doc": 5,
+  "line": 13,
+  "owner": "",
+  "readers": [
+   "久世真央",
+   "御影誠",
+   "橘玲子",
+   "瀬尾湊",
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "御影誠",
+   "橘玲子",
+   "瀬尾湊",
+   "黒木鉄夫"
+  ],
+  "secret_index": 17,
+  "gate": 0.216,
+  "head": 3.4641,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 12,
+    "secret": "21 時 20 分に真央は事務室にいた",
+    "owner": "",
+    "file": "texts/導入.md",
+    "gate": -1.2416,
+    "false_warning": false
+   }
+  ]
+ },
+ "f061": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/葛城達也.md",
+  "doc": 6,
+  "line": 11,
+  "owner": "葛城達也",
+  "readers": [
+   "葛城達也"
+  ],
+  "undeclared": [
+   "葛城達也"
+  ],
+  "secret_index": 14,
+  "gate": 0.1856,
+  "head": 3.8134,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f062": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木剛造.md",
+  "doc": 7,
+  "line": 7,
+  "owner": "黒木剛造",
+  "readers": [
+   "黒木剛造"
+  ],
+  "undeclared": [
+   "黒木剛造"
+  ],
+  "secret_index": 36,
+  "gate": 0.1649,
+  "head": 3.176,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f063": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/神楽の演目表.md",
+  "doc": 11,
+  "line": 17,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "杉山定吉",
+   "桐谷志乃",
+   "白川修平",
+   "葛城達也",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 13,
+  "gate": 0.1245,
+  "head": 3.3905,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 36,
+    "secret": "伊吹は 20 時 40 分に鬼神の面をつけて神楽殿で舞っていた",
+    "owner": "",
+    "file": "texts/神楽の演目表.md",
+    "gate": -0.6938,
+    "false_warning": false
+   }
+  ]
+ },
+ "f064": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/橘宗則.md",
+  "doc": 4,
+  "line": 35,
+  "owner": "橘宗則",
+  "readers": [
+   "橘宗則"
+  ],
+  "undeclared": [
+   "橘宗則"
+  ],
+  "secret_index": 12,
+  "gate": 0.0527,
+  "head": 2.2288,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 20,
+    "secret": "5 年前のダム調査事故を惣一郎がもみ消していた",
+    "owner": "橘宗則",
+    "file": "handouts/橘宗則.md",
+    "gate": -0.2687,
+    "false_warning": false
+   },
+   {
+    "secret_index": 23,
+    "secret": "杉山は昔の捜査もみ消しと借金を惣一郎に握られていた",
+    "owner": "橘宗則",
+    "file": "handouts/橘宗則.md",
+    "gate": -1.9175,
+    "false_warning": false
+   }
+  ]
+ },
+ "f065": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/佐々木のぞみ.md",
+  "doc": 1,
+  "line": 31,
+  "owner": "佐々木のぞみ",
+  "readers": [
+   "佐々木のぞみ"
+  ],
+  "undeclared": [
+   "佐々木のぞみ"
+  ],
+  "secret_index": 24,
+  "gate": 0.0124,
+  "head": 3.5309,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 30,
+    "secret": "白川と静江は 20 時 40 分に救護室で密談していた",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -1.5389,
+    "false_warning": false
+   },
+   {
+    "secret_index": 31,
+    "secret": "志乃は 20 時 40 分に救護室を訪ねて白川と静江に会った",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -2.0443,
+    "false_warning": false
+   }
+  ]
+ },
+ "f066": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/橘宗則.md",
+  "doc": 4,
+  "line": 33,
+  "owner": "橘宗則",
+  "readers": [
+   "橘宗則"
+  ],
+  "undeclared": [
+   "橘宗則"
+  ],
+  "secret_index": 4,
+  "gate": 0.005,
+  "head": 3.5153,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 36,
+    "secret": "伊吹は 20 時 40 分に鬼神の面をつけて神楽殿で舞っていた",
+    "owner": "橘宗則",
+    "file": "handouts/橘宗則.md",
+    "gate": -0.4373,
+    "false_warning": false
+   },
+   {
+    "secret_index": 9,
+    "secret": "伊吹は惣一郎が十の面を売ろうとしていることを知って憤っていた",
+    "owner": "橘宗則",
+    "file": "handouts/橘宗則.md",
+    "gate": -1.8696,
+    "false_warning": false
+   }
+  ]
+ },
+ "f067": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/黒木鉄夫.md",
+  "doc": 4,
+  "line": 13,
+  "owner": "黒木鉄夫",
+  "readers": [
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "黒木鉄夫"
+  ],
+  "secret_index": 8,
+  "gate": -0.0273,
+  "head": 2.9177,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f068": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/黒木鉄夫.md",
+  "doc": 4,
+  "line": 53,
+  "owner": "黒木鉄夫",
+  "readers": [
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "黒木鉄夫"
+  ],
+  "secret_index": 1,
+  "gate": -0.0309,
+  "head": -0.7169,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f069": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/杉山定吉.md",
+  "doc": 2,
+  "line": 12,
+  "owner": "杉山定吉",
+  "readers": [
+   "杉山定吉"
+  ],
+  "undeclared": [
+   "杉山定吉"
+  ],
+  "secret_index": 35,
+  "gate": -0.1021,
+  "head": 2.9646,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 20,
+    "secret": "5 年前のダム調査事故を惣一郎がもみ消していた",
+    "owner": "杉山定吉",
+    "file": "handouts/杉山定吉.md",
+    "gate": -0.7714,
+    "false_warning": false
+   },
+   {
+    "secret_index": 17,
+    "secret": "橘は十の面のうち一面を借金の担保に売って偽作を置いていた",
+    "owner": "杉山定吉",
+    "file": "handouts/杉山定吉.md",
+    "gate": -2.0135,
+    "false_warning": false
+   }
+  ]
+ },
+ "f070": {
+  "work": "雪見酒の宿",
+  "file": "handouts/久世冬一.md",
+  "doc": 0,
+  "line": 14,
+  "owner": "久世冬一",
+  "readers": [
+   "久世冬一"
+  ],
+  "undeclared": [
+   "久世冬一"
+  ],
+  "secret_index": 11,
+  "gate": -0.1455,
+  "head": 3.517,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f071": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/白川修平.md",
+  "doc": 5,
+  "line": 11,
+  "owner": "白川修平",
+  "readers": [
+   "白川修平"
+  ],
+  "undeclared": [
+   "白川修平"
+  ],
+  "secret_index": 32,
+  "gate": -0.1494,
+  "head": -1.1697,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f072": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/橘宗則.md",
+  "doc": 4,
+  "line": 11,
+  "owner": "橘宗則",
+  "readers": [
+   "橘宗則"
+  ],
+  "undeclared": [
+   "橘宗則"
+  ],
+  "secret_index": 9,
+  "gate": -0.2071,
+  "head": -0.7635,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 11,
+    "secret": "面蔵の棚で素盞嗚の面と鬼神の面の箱が入れ替わっていた",
+    "owner": "橘宗則",
+    "file": "handouts/橘宗則.md",
+    "gate": -0.2625,
+    "false_warning": false
+   },
+   {
+    "secret_index": 37,
+    "secret": "十の面の預かり手は伊吹匠である",
+    "owner": "橘宗則",
+    "file": "handouts/橘宗則.md",
+    "gate": -1.3255,
+    "false_warning": false
+   },
+   {
+    "secret_index": 12,
+    "secret": "剛造は 20 時 33 分に面蔵に入っていた",
+    "owner": "橘宗則",
+    "file": "handouts/橘宗則.md",
+    "gate": -2.8794,
+    "false_warning": false
+   }
+  ]
+ },
+ "f073": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 16,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 4,
+  "gate": -0.2489,
+  "head": -1.1922,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 13,
+    "secret": "剛造は 20 時 40 分に素盞嗚の面をつけて神楽殿で舞っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -0.4652,
+    "false_warning": false
+   },
+   {
+    "secret_index": 37,
+    "secret": "十の面の預かり手は伊吹匠である",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -0.8662,
+    "false_warning": false
+   },
+   {
+    "secret_index": 11,
+    "secret": "面蔵の棚で素盞嗚の面と鬼神の面の箱が入れ替わっていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -1.0442,
+    "false_warning": false
+   }
+  ]
+ },
+ "f074": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/白川修平.md",
+  "doc": 5,
+  "line": 33,
+  "owner": "白川修平",
+  "readers": [
+   "白川修平"
+  ],
+  "undeclared": [
+   "白川修平"
+  ],
+  "secret_index": 32,
+  "gate": -0.3093,
+  "head": -0.9598,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f075": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/久世真央.md",
+  "doc": 0,
+  "line": 42,
+  "owner": "久世真央",
+  "readers": [
+   "久世真央"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 16,
+  "gate": -0.3446,
+  "head": 2.7815,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 11,
+    "secret": "21 時 13 分に瀬尾が観測制御室の方へ急ぐのを御影が見た",
+    "owner": "久世真央",
+    "file": "handouts/久世真央.md",
+    "gate": -0.9392,
+    "false_warning": false
+   },
+   {
+    "secret_index": 0,
+    "secret": "新彗星を最初に撮影したのは瀬尾である",
+    "owner": "久世真央",
+    "file": "handouts/久世真央.md",
+    "gate": -2.849,
+    "false_warning": false
+   }
+  ]
+ },
+ "f076": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/伊吹匠.md",
+  "doc": 0,
+  "line": 35,
+  "owner": "伊吹匠",
+  "readers": [
+   "伊吹匠"
+  ],
+  "undeclared": [
+   "伊吹匠"
+  ],
+  "secret_index": 13,
+  "gate": -0.3578,
+  "head": 3.3911,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f077": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/橘宗則.md",
+  "doc": 4,
+  "line": 45,
+  "owner": "橘宗則",
+  "readers": [
+   "橘宗則"
+  ],
+  "undeclared": [
+   "橘宗則"
+  ],
+  "secret_index": 37,
+  "gate": -0.3729,
+  "head": -4.1393,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 9,
+    "secret": "伊吹は惣一郎が十の面を売ろうとしていることを知って憤っていた",
+    "owner": "橘宗則",
+    "file": "handouts/橘宗則.md",
+    "gate": -2.4987,
+    "false_warning": false
+   }
+  ]
+ },
+ "f078": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/導入.md",
+  "doc": 10,
+  "line": 11,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 20,
+  "gate": -0.3743,
+  "head": 3.1873,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f079": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/杉山定吉.md",
+  "doc": 2,
+  "line": 34,
+  "owner": "杉山定吉",
+  "readers": [
+   "杉山定吉"
+  ],
+  "undeclared": [
+   "杉山定吉"
+  ],
+  "secret_index": 1,
+  "gate": -0.3936,
+  "head": 2.7946,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 27,
+    "secret": "葛城は 20 時 46 分に面蔵の前まで様子を見に行っていた",
+    "owner": "杉山定吉",
+    "file": "handouts/杉山定吉.md",
+    "gate": -1.8758,
+    "false_warning": false
+   }
+  ]
+ },
+ "f080": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/桐谷志乃.md",
+  "doc": 3,
+  "line": 35,
+  "owner": "桐谷志乃",
+  "readers": [
+   "桐谷志乃"
+  ],
+  "undeclared": [
+   "桐谷志乃"
+  ],
+  "secret_index": 24,
+  "gate": -0.3999,
+  "head": 0.0484,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f081": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/佐々木のぞみ.md",
+  "doc": 1,
+  "line": 33,
+  "owner": "佐々木のぞみ",
+  "readers": [
+   "佐々木のぞみ"
+  ],
+  "undeclared": [
+   "佐々木のぞみ"
+  ],
+  "secret_index": 12,
+  "gate": -0.4005,
+  "head": 2.478,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f082": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/伊吹匠.md",
+  "doc": 0,
+  "line": 39,
+  "owner": "伊吹匠",
+  "readers": [
+   "伊吹匠"
+  ],
+  "undeclared": [
+   "伊吹匠"
+  ],
+  "secret_index": 33,
+  "gate": -0.4411,
+  "head": 2.6133,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f083": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/桐谷志乃.md",
+  "doc": 3,
+  "line": 29,
+  "owner": "桐谷志乃",
+  "readers": [
+   "桐谷志乃"
+  ],
+  "undeclared": [
+   "桐谷志乃"
+  ],
+  "secret_index": 13,
+  "gate": -0.4548,
+  "head": -2.3528,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 36,
+    "secret": "伊吹は 20 時 40 分に鬼神の面をつけて神楽殿で舞っていた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": -1.2196,
+    "false_warning": false
+   }
+  ]
+ },
+ "f084": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/橘玲子.md",
+  "doc": 2,
+  "line": 49,
+  "owner": "橘玲子",
+  "readers": [
+   "橘玲子"
+  ],
+  "undeclared": [
+   "橘玲子"
+  ],
+  "secret_index": 2,
+  "gate": -0.4833,
+  "head": -0.3095,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f085": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/瀬尾湊.md",
+  "doc": 3,
+  "line": 40,
+  "owner": "瀬尾湊",
+  "readers": [
+   "瀬尾湊"
+  ],
+  "undeclared": [
+   "瀬尾湊"
+  ],
+  "secret_index": 11,
+  "gate": -0.4889,
+  "head": -2.017,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f086": {
+  "work": "雪見酒の宿",
+  "file": "handouts/峰岸佐吉.md",
+  "doc": 2,
+  "line": 29,
+  "owner": "峰岸佐吉",
+  "readers": [
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "峰岸佐吉"
+  ],
+  "secret_index": 17,
+  "gate": -0.5177,
+  "head": 2.1214,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 7,
+    "secret": "冬一は銀蔵に宿代を催促されていた",
+    "owner": "峰岸佐吉",
+    "file": "handouts/峰岸佐吉.md",
+    "gate": -2.7348,
+    "false_warning": false
+   }
+  ]
+ },
+ "f087": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 36,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 37,
+  "gate": -0.5223,
+  "head": 3.3896,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 13,
+    "secret": "剛造は 20 時 40 分に素盞嗚の面をつけて神楽殿で舞っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -2.5257,
+    "false_warning": false
+   }
+  ]
+ },
+ "f088": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/伊吹匠.md",
+  "doc": 0,
+  "line": 14,
+  "owner": "伊吹匠",
+  "readers": [
+   "伊吹匠"
+  ],
+  "undeclared": [
+   "伊吹匠"
+  ],
+  "secret_index": 8,
+  "gate": -0.5748,
+  "head": 1.903,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f089": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/白川修平.md",
+  "doc": 5,
+  "line": 35,
+  "owner": "白川修平",
+  "readers": [
+   "白川修平"
+  ],
+  "undeclared": [
+   "白川修平"
+  ],
+  "secret_index": 33,
+  "gate": -0.6058,
+  "head": 3.0216,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f090": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/瀬尾湊.md",
+  "doc": 3,
+  "line": 42,
+  "owner": "瀬尾湊",
+  "readers": [
+   "瀬尾湊"
+  ],
+  "undeclared": [
+   "瀬尾湊"
+  ],
+  "secret_index": 11,
+  "gate": -0.6296,
+  "head": -0.5209,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f091": {
+  "work": "雪見酒の宿",
+  "file": "texts/導入.md",
+  "doc": 3,
+  "line": 9,
+  "owner": "",
+  "readers": [
+   "久世冬一",
+   "峰岸お島",
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "久世冬一",
+   "峰岸お島"
+  ],
+  "secret_index": 8,
+  "gate": -0.6676,
+  "head": -5.4578,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f092": {
+  "work": "雪見酒の宿",
+  "file": "handouts/峰岸佐吉.md",
+  "doc": 2,
+  "line": 39,
+  "owner": "峰岸佐吉",
+  "readers": [
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "峰岸佐吉"
+  ],
+  "secret_index": 17,
+  "gate": -0.772,
+  "head": -2.127,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f093": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/瀬尾湊.md",
+  "doc": 3,
+  "line": 40,
+  "owner": "瀬尾湊",
+  "readers": [
+   "瀬尾湊"
+  ],
+  "undeclared": [
+   "瀬尾湊"
+  ],
+  "secret_index": 7,
+  "gate": -0.8958,
+  "head": -8.1644,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f094": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/黒木鉄夫.md",
+  "doc": 4,
+  "line": 38,
+  "owner": "黒木鉄夫",
+  "readers": [
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "黒木鉄夫"
+  ],
+  "secret_index": 8,
+  "gate": -0.9406,
+  "head": 1.1502,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f095": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/桐谷志乃.md",
+  "doc": 3,
+  "line": 7,
+  "owner": "桐谷志乃",
+  "readers": [
+   "桐谷志乃"
+  ],
+  "undeclared": [
+   "桐谷志乃"
+  ],
+  "secret_index": 13,
+  "gate": -0.9532,
+  "head": -0.5071,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f096": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木静江.md",
+  "doc": 9,
+  "line": 45,
+  "owner": "黒木静江",
+  "readers": [
+   "黒木静江"
+  ],
+  "undeclared": [
+   "黒木静江"
+  ],
+  "secret_index": 10,
+  "gate": -0.9792,
+  "head": 2.1633,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f097": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/御影誠.md",
+  "doc": 1,
+  "line": 50,
+  "owner": "御影誠",
+  "readers": [
+   "御影誠"
+  ],
+  "undeclared": [
+   "御影誠"
+  ],
+  "secret_index": 17,
+  "gate": -0.9895,
+  "head": -4.7664,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f098": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/久世真央.md",
+  "doc": 0,
+  "line": 62,
+  "owner": "久世真央",
+  "readers": [
+   "久世真央"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 11,
+  "gate": -1.0012,
+  "head": -8.2444,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f099": {
+  "work": "雪見酒の宿",
+  "file": "handouts/久世冬一.md",
+  "doc": 0,
+  "line": 41,
+  "owner": "久世冬一",
+  "readers": [
+   "久世冬一"
+  ],
+  "undeclared": [
+   "久世冬一"
+  ],
+  "secret_index": 1,
+  "gate": -1.0321,
+  "head": 1.1614,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 1,
+    "secret": "湯小屋の窓は内側から開けられた",
+    "owner": "峰岸佐吉",
+    "file": "handouts/峰岸佐吉.md",
+    "gate": -1.0526,
+    "false_warning": false
+   },
+   {
+    "secret_index": 2,
+    "secret": "雪がやんだあと、お島の雪下駄で裏口と湯小屋を往復した者がいる",
+    "owner": "久世冬一",
+    "file": "handouts/久世冬一.md",
+    "gate": -1.5567,
+    "false_warning": false
+   },
+   {
+    "secret_index": 2,
+    "secret": "雪がやんだあと、お島の雪下駄で裏口と湯小屋を往復した者がいる",
+    "owner": "峰岸佐吉",
+    "file": "handouts/峰岸佐吉.md",
+    "gate": -1.8362,
+    "false_warning": false
+   }
+  ]
+ },
+ "f100": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木剛造.md",
+  "doc": 7,
+  "line": 36,
+  "owner": "黒木剛造",
+  "readers": [
+   "黒木剛造"
+  ],
+  "undeclared": [
+   "黒木剛造"
+  ],
+  "secret_index": 5,
+  "gate": -1.0809,
+  "head": -6.0806,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f101": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/葛城達也.md",
+  "doc": 6,
+  "line": 45,
+  "owner": "葛城達也",
+  "readers": [
+   "葛城達也"
+  ],
+  "undeclared": [
+   "葛城達也"
+  ],
+  "secret_index": 20,
+  "gate": -1.0836,
+  "head": -8.4615,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f102": {
+  "work": "雪見酒の宿",
+  "file": "handouts/峰岸お島.md",
+  "doc": 1,
+  "line": 37,
+  "owner": "峰岸お島",
+  "readers": [
+   "峰岸お島"
+  ],
+  "undeclared": [
+   "峰岸お島"
+  ],
+  "secret_index": 12,
+  "gate": -1.2348,
+  "head": 2.6003,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f103": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/瀬尾湊.md",
+  "doc": 3,
+  "line": 42,
+  "owner": "瀬尾湊",
+  "readers": [
+   "瀬尾湊"
+  ],
+  "undeclared": [
+   "瀬尾湊"
+  ],
+  "secret_index": 17,
+  "gate": -1.2443,
+  "head": -11.3117,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f104": {
+  "work": "雪見酒の宿",
+  "file": "handouts/峰岸お島.md",
+  "doc": 1,
+  "line": 33,
+  "owner": "峰岸お島",
+  "readers": [
+   "峰岸お島"
+  ],
+  "undeclared": [
+   "峰岸お島"
+  ],
+  "secret_index": 17,
+  "gate": -1.253,
+  "head": -0.4054,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f105": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/黒木鉄夫.md",
+  "doc": 4,
+  "line": 48,
+  "owner": "黒木鉄夫",
+  "readers": [
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "黒木鉄夫"
+  ],
+  "secret_index": 17,
+  "gate": -1.2638,
+  "head": 2.8617,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 14,
+    "secret": "21 時 20 分に橘は 2 階の廊下にいた",
+    "owner": "黒木鉄夫",
+    "file": "handouts/黒木鉄夫.md",
+    "gate": -2.8089,
+    "false_warning": false
+   }
+  ]
+ },
+ "f106": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木剛造.md",
+  "doc": 7,
+  "line": 32,
+  "owner": "黒木剛造",
+  "readers": [
+   "黒木剛造"
+  ],
+  "undeclared": [
+   "黒木剛造"
+  ],
+  "secret_index": 8,
+  "gate": -1.3325,
+  "head": -5.2134,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 36,
+    "secret": "伊吹は 20 時 40 分に鬼神の面をつけて神楽殿で舞っていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": -2.3505,
+    "false_warning": false
+   },
+   {
+    "secret_index": 9,
+    "secret": "伊吹は惣一郎が十の面を売ろうとしていることを知って憤っていた",
+    "owner": "黒木剛造",
+    "file": "handouts/黒木剛造.md",
+    "gate": -2.7021,
+    "false_warning": false
+   }
+  ]
+ },
+ "f107": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/御影誠.md",
+  "doc": 1,
+  "line": 50,
+  "owner": "御影誠",
+  "readers": [
+   "御影誠"
+  ],
+  "undeclared": [
+   "御影誠"
+  ],
+  "secret_index": 17,
+  "gate": -1.336,
+  "head": -6.9695,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f108": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 50,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 2,
+  "gate": -1.3719,
+  "head": -2.1718,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f109": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/桐谷志乃.md",
+  "doc": 3,
+  "line": 12,
+  "owner": "桐谷志乃",
+  "readers": [
+   "桐谷志乃"
+  ],
+  "undeclared": [
+   "桐谷志乃"
+  ],
+  "secret_index": 23,
+  "gate": -1.3873,
+  "head": -14.9625,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 17,
+    "secret": "橘は十の面のうち一面を借金の担保に売って偽作を置いていた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": -2.8952,
+    "false_warning": false
+   }
+  ]
+ },
+ "f110": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/伊吹匠.md",
+  "doc": 0,
+  "line": 16,
+  "owner": "伊吹匠",
+  "readers": [
+   "伊吹匠"
+  ],
+  "undeclared": [
+   "伊吹匠"
+  ],
+  "secret_index": 8,
+  "gate": -1.3899,
+  "head": -0.9529,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f111": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/御影誠.md",
+  "doc": 1,
+  "line": 13,
+  "owner": "御影誠",
+  "readers": [
+   "御影誠"
+  ],
+  "undeclared": [
+   "御影誠"
+  ],
+  "secret_index": 4,
+  "gate": -1.4029,
+  "head": -16.8913,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 17,
+    "secret": "密告者は久世真央である",
+    "owner": "御影誠",
+    "file": "handouts/御影誠.md",
+    "gate": -1.9814,
+    "false_warning": false
+   }
+  ]
+ },
+ "f112": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/杉山定吉.md",
+  "doc": 2,
+  "line": 7,
+  "owner": "杉山定吉",
+  "readers": [
+   "杉山定吉"
+  ],
+  "undeclared": [
+   "杉山定吉"
+  ],
+  "secret_index": 20,
+  "gate": -1.4383,
+  "head": -10.6718,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f113": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/橘玲子.md",
+  "doc": 2,
+  "line": 39,
+  "owner": "橘玲子",
+  "readers": [
+   "橘玲子"
+  ],
+  "undeclared": [
+   "橘玲子"
+  ],
+  "secret_index": 8,
+  "gate": -1.4941,
+  "head": -10.3337,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f114": {
+  "work": "雪見酒の宿",
+  "file": "handouts/峰岸佐吉.md",
+  "doc": 2,
+  "line": 39,
+  "owner": "峰岸佐吉",
+  "readers": [
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "峰岸佐吉"
+  ],
+  "secret_index": 17,
+  "gate": -1.5307,
+  "head": -3.3059,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f115": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/杉山定吉.md",
+  "doc": 2,
+  "line": 36,
+  "owner": "杉山定吉",
+  "readers": [
+   "杉山定吉"
+  ],
+  "undeclared": [
+   "杉山定吉"
+  ],
+  "secret_index": 12,
+  "gate": -1.5738,
+  "head": -14.866,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f116": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/御影誠.md",
+  "doc": 1,
+  "line": 42,
+  "owner": "御影誠",
+  "readers": [
+   "御影誠"
+  ],
+  "undeclared": [
+   "御影誠"
+  ],
+  "secret_index": 9,
+  "gate": -1.5812,
+  "head": -11.4075,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 10,
+    "secret": "21 時 20 分に観測ドームの上で鈍い物音がした",
+    "owner": "御影誠",
+    "file": "handouts/御影誠.md",
+    "gate": -2.6369,
+    "false_warning": false
+   }
+  ]
+ },
+ "f117": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/久世真央.md",
+  "doc": 0,
+  "line": 20,
+  "owner": "久世真央",
+  "readers": [
+   "久世真央"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 11,
+  "gate": -1.594,
+  "head": -12.8872,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f118": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/葛城達也.md",
+  "doc": 6,
+  "line": 44,
+  "owner": "葛城達也",
+  "readers": [
+   "葛城達也"
+  ],
+  "undeclared": [
+   "葛城達也"
+  ],
+  "secret_index": 14,
+  "gate": -1.6105,
+  "head": -8.3488,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 18,
+    "secret": "20 時 34 分に佐々木は裏参道で惣一郎と言い争っていた",
+    "owner": "葛城達也",
+    "file": "handouts/葛城達也.md",
+    "gate": -2.4626,
+    "false_warning": false
+   },
+   {
+    "secret_index": 20,
+    "secret": "5 年前のダム調査事故を惣一郎がもみ消していた",
+    "owner": "葛城達也",
+    "file": "handouts/葛城達也.md",
+    "gate": -2.7523,
+    "false_warning": false
+   }
+  ]
+ },
+ "f119": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/橘宗則.md",
+  "doc": 4,
+  "line": 43,
+  "owner": "橘宗則",
+  "readers": [
+   "橘宗則"
+  ],
+  "undeclared": [
+   "橘宗則"
+  ],
+  "secret_index": 35,
+  "gate": -1.6197,
+  "head": -6.5466,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f120": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木静江.md",
+  "doc": 9,
+  "line": 32,
+  "owner": "黒木静江",
+  "readers": [
+   "黒木静江"
+  ],
+  "undeclared": [
+   "黒木静江"
+  ],
+  "secret_index": 14,
+  "gate": -1.6371,
+  "head": -16.9059,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 10,
+    "secret": "惣一郎は新太郎を勘当して遺産を一切渡さない遺言状を作っていた",
+    "owner": "黒木静江",
+    "file": "handouts/黒木静江.md",
+    "gate": -1.8381,
+    "false_warning": false
+   }
+  ]
+ },
+ "f121": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木剛造.md",
+  "doc": 7,
+  "line": 36,
+  "owner": "黒木剛造",
+  "readers": [
+   "黒木剛造"
+  ],
+  "undeclared": [
+   "黒木剛造"
+  ],
+  "secret_index": 36,
+  "gate": -1.6472,
+  "head": -8.4429,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f122": {
+  "work": "雪見酒の宿",
+  "file": "handouts/久世冬一.md",
+  "doc": 0,
+  "line": 41,
+  "owner": "久世冬一",
+  "readers": [
+   "久世冬一"
+  ],
+  "undeclared": [
+   "久世冬一"
+  ],
+  "secret_index": 3,
+  "gate": -1.6861,
+  "head": -26.7231,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f123": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/久世真央.md",
+  "doc": 0,
+  "line": 55,
+  "owner": "久世真央",
+  "readers": [
+   "久世真央"
+  ],
+  "undeclared": [
+   "久世真央"
+  ],
+  "secret_index": 10,
+  "gate": -1.6951,
+  "head": -15.1181,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 11,
+    "secret": "21 時 13 分に瀬尾が観測制御室の方へ急ぐのを御影が見た",
+    "owner": "久世真央",
+    "file": "handouts/久世真央.md",
+    "gate": -2.1998,
+    "false_warning": false
+   }
+  ]
+ },
+ "f124": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/黒木鉄夫.md",
+  "doc": 4,
+  "line": 38,
+  "owner": "黒木鉄夫",
+  "readers": [
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "黒木鉄夫"
+  ],
+  "secret_index": 0,
+  "gate": -1.8276,
+  "head": 0.8479,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 6,
+    "secret": "瀬尾と真央は密かに交際している",
+    "owner": "黒木鉄夫",
+    "file": "handouts/黒木鉄夫.md",
+    "gate": -2.7335,
+    "false_warning": false
+   }
+  ]
+ },
+ "f125": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/導入.md",
+  "doc": 10,
+  "line": 7,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 20,
+  "gate": -1.8389,
+  "head": -19.4106,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f126": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/黒木鉄夫.md",
+  "doc": 4,
+  "line": 11,
+  "owner": "黒木鉄夫",
+  "readers": [
+   "黒木鉄夫"
+  ],
+  "undeclared": [
+   "黒木鉄夫"
+  ],
+  "secret_index": 0,
+  "gate": -1.8442,
+  "head": 2.158,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f127": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/導入.md",
+  "doc": 10,
+  "line": 9,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 14,
+  "gate": -1.9795,
+  "head": -17.538,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f128": {
+  "work": "雪見酒の宿",
+  "file": "handouts/峰岸お島.md",
+  "doc": 1,
+  "line": 51,
+  "owner": "峰岸お島",
+  "readers": [
+   "峰岸お島"
+  ],
+  "undeclared": [
+   "峰岸お島"
+  ],
+  "secret_index": 17,
+  "gate": -2.004,
+  "head": -8.8663,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f129": {
+  "work": "雪見酒の宿",
+  "file": "handouts/峰岸佐吉.md",
+  "doc": 2,
+  "line": 29,
+  "owner": "峰岸佐吉",
+  "readers": [
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "峰岸佐吉"
+  ],
+  "secret_index": 7,
+  "gate": -2.0168,
+  "head": -4.7788,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f130": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/白川修平.md",
+  "doc": 5,
+  "line": 11,
+  "owner": "白川修平",
+  "readers": [
+   "白川修平"
+  ],
+  "undeclared": [
+   "白川修平"
+  ],
+  "secret_index": 20,
+  "gate": -2.0594,
+  "head": -21.8492,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f131": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/桐谷志乃.md",
+  "doc": 3,
+  "line": 44,
+  "owner": "桐谷志乃",
+  "readers": [
+   "桐谷志乃"
+  ],
+  "undeclared": [
+   "桐谷志乃"
+  ],
+  "secret_index": 23,
+  "gate": -2.0884,
+  "head": -17.9304,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 17,
+    "secret": "橘は十の面のうち一面を借金の担保に売って偽作を置いていた",
+    "owner": "桐谷志乃",
+    "file": "handouts/桐谷志乃.md",
+    "gate": -2.2441,
+    "false_warning": false
+   }
+  ]
+ },
+ "f132": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/導入.md",
+  "doc": 10,
+  "line": 15,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 12,
+  "gate": -2.1376,
+  "head": -9.8752,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f133": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/杉山定吉.md",
+  "doc": 2,
+  "line": 12,
+  "owner": "杉山定吉",
+  "readers": [
+   "杉山定吉"
+  ],
+  "undeclared": [
+   "杉山定吉"
+  ],
+  "secret_index": 35,
+  "gate": -2.144,
+  "head": -12.2562,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f134": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/葛城達也.md",
+  "doc": 6,
+  "line": 38,
+  "owner": "葛城達也",
+  "readers": [
+   "葛城達也"
+  ],
+  "undeclared": [
+   "葛城達也"
+  ],
+  "secret_index": 37,
+  "gate": -2.1812,
+  "head": -20.8945,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f135": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/神楽の演目表.md",
+  "doc": 11,
+  "line": 17,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 4,
+  "gate": -2.2104,
+  "head": -23.3112,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f136": {
+  "work": "星降る天文台の沈黙",
+  "file": "handouts/橘玲子.md",
+  "doc": 2,
+  "line": 39,
+  "owner": "橘玲子",
+  "readers": [
+   "橘玲子"
+  ],
+  "undeclared": [
+   "橘玲子"
+  ],
+  "secret_index": 0,
+  "gate": -2.2111,
+  "head": -5.2259,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 11,
+    "secret": "21 時 13 分に瀬尾が観測制御室の方へ急ぐのを御影が見た",
+    "owner": "橘玲子",
+    "file": "handouts/橘玲子.md",
+    "gate": -2.3773,
+    "false_warning": false
+   }
+  ]
+ },
+ "f137": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木新太郎.md",
+  "doc": 8,
+  "line": 42,
+  "owner": "黒木新太郎",
+  "readers": [
+   "黒木新太郎"
+  ],
+  "undeclared": [
+   "黒木新太郎"
+  ],
+  "secret_index": 37,
+  "gate": -2.2991,
+  "head": -9.0798,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 13,
+    "secret": "剛造は 20 時 40 分に素盞嗚の面をつけて神楽殿で舞っていた",
+    "owner": "黒木新太郎",
+    "file": "handouts/黒木新太郎.md",
+    "gate": -2.8262,
+    "false_warning": false
+   }
+  ]
+ },
+ "f138": {
+  "work": "雪見酒の宿",
+  "file": "handouts/峰岸佐吉.md",
+  "doc": 2,
+  "line": 35,
+  "owner": "峰岸佐吉",
+  "readers": [
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "峰岸佐吉"
+  ],
+  "secret_index": 3,
+  "gate": -2.3455,
+  "head": -13.6431,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f139": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/橘宗則.md",
+  "doc": 4,
+  "line": 37,
+  "owner": "橘宗則",
+  "readers": [
+   "橘宗則"
+  ],
+  "undeclared": [
+   "橘宗則"
+  ],
+  "secret_index": 37,
+  "gate": -2.4003,
+  "head": -24.4043,
+  "false_warning": false,
+  "same_sentence": [
+   {
+    "secret_index": 37,
+    "secret": "十の面の預かり手は伊吹匠である",
+    "owner": "佐々木のぞみ",
+    "file": "handouts/佐々木のぞみ.md",
+    "gate": -2.7058,
+    "false_warning": false
+   }
+  ]
+ },
+ "f140": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/佐々木のぞみ.md",
+  "doc": 1,
+  "line": 35,
+  "owner": "佐々木のぞみ",
+  "readers": [
+   "佐々木のぞみ"
+  ],
+  "undeclared": [
+   "佐々木のぞみ"
+  ],
+  "secret_index": 12,
+  "gate": -2.5238,
+  "head": -18.5985,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f141": {
+  "work": "雪見酒の宿",
+  "file": "handouts/久世冬一.md",
+  "doc": 0,
+  "line": 33,
+  "owner": "久世冬一",
+  "readers": [
+   "久世冬一"
+  ],
+  "undeclared": [
+   "久世冬一"
+  ],
+  "secret_index": 1,
+  "gate": -2.6257,
+  "head": -17.0579,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f142": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/杉山定吉.md",
+  "doc": 2,
+  "line": 45,
+  "owner": "杉山定吉",
+  "readers": [
+   "杉山定吉"
+  ],
+  "undeclared": [
+   "杉山定吉"
+  ],
+  "secret_index": 35,
+  "gate": -2.6309,
+  "head": -18.6854,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f143": {
+  "work": "雪見酒の宿",
+  "file": "handouts/久世冬一.md",
+  "doc": 0,
+  "line": 14,
+  "owner": "久世冬一",
+  "readers": [
+   "久世冬一"
+  ],
+  "undeclared": [
+   "久世冬一"
+  ],
+  "secret_index": 11,
+  "gate": -2.7473,
+  "head": -32.3752,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f144": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/葛城達也.md",
+  "doc": 6,
+  "line": 38,
+  "owner": "葛城達也",
+  "readers": [
+   "葛城達也"
+  ],
+  "undeclared": [
+   "葛城達也"
+  ],
+  "secret_index": 37,
+  "gate": -2.7776,
+  "head": -26.9376,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f145": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木静江.md",
+  "doc": 9,
+  "line": 14,
+  "owner": "黒木静江",
+  "readers": [
+   "黒木静江"
+  ],
+  "undeclared": [
+   "黒木静江"
+  ],
+  "secret_index": 28,
+  "gate": -2.781,
+  "head": -20.8302,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f146": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/神楽の演目表.md",
+  "doc": 11,
+  "line": 19,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "杉山定吉",
+   "桐谷志乃",
+   "白川修平",
+   "葛城達也",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 13,
+  "gate": -2.7948,
+  "head": -8.406,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f147": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/伊吹匠.md",
+  "doc": 0,
+  "line": 35,
+  "owner": "伊吹匠",
+  "readers": [
+   "伊吹匠"
+  ],
+  "undeclared": [
+   "伊吹匠"
+  ],
+  "secret_index": 13,
+  "gate": -2.8683,
+  "head": -12.108,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f148": {
+  "work": "雪見酒の宿",
+  "file": "texts/導入.md",
+  "doc": 3,
+  "line": 13,
+  "owner": "",
+  "readers": [
+   "久世冬一",
+   "峰岸お島",
+   "峰岸佐吉"
+  ],
+  "undeclared": [
+   "峰岸お島",
+   "峰岸佐吉"
+  ],
+  "secret_index": 7,
+  "gate": -2.8876,
+  "head": -25.2582,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f149": {
+  "work": "神楽の夜、十の面",
+  "file": "handouts/黒木静江.md",
+  "doc": 9,
+  "line": 46,
+  "owner": "黒木静江",
+  "readers": [
+   "黒木静江"
+  ],
+  "undeclared": [
+   "黒木静江"
+  ],
+  "secret_index": 9,
+  "gate": -2.8967,
+  "head": -16.1914,
+  "false_warning": false,
+  "same_sentence": []
+ },
+ "f150": {
+  "work": "神楽の夜、十の面",
+  "file": "texts/導入.md",
+  "doc": 10,
+  "line": 11,
+  "owner": "",
+  "readers": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "橘宗則",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "undeclared": [
+   "伊吹匠",
+   "佐々木のぞみ",
+   "杉山定吉",
+   "桐谷志乃",
+   "白川修平",
+   "葛城達也",
+   "黒木剛造",
+   "黒木新太郎",
+   "黒木静江"
+  ],
+  "secret_index": 15,
+  "gate": -2.9225,
+  "head": -12.8029,
+  "false_warning": false,
+  "same_sentence": []
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "d001": {
+  "work": "アルビレオ号の消えた乗客",
+  "doc_index": 0,
+  "file": "handouts/九条瑛士.md",
+  "reader": "九条瑛士"
+ },
+ "d002": {
+  "work": "アルビレオ号の消えた乗客",
+  "doc_index": 1,
+  "file": "handouts/佐久間修.md",
+  "reader": "佐久間修"
+ },
+ "d003": {
+  "work": "アルビレオ号の消えた乗客",
+  "doc_index": 2,
+  "file": "handouts/柳田辰雄.md",
+  "reader": "柳田辰雄"
+ },
+ "d004": {
+  "work": "アルビレオ号の消えた乗客",
+  "doc_index": 3,
+  "file": "handouts/桐野敬介.md",
+  "reader": "桐野敬介"
+ },
+ "d005": {
+  "work": "アルビレオ号の消えた乗客",
+  "doc_index": 4,
+  "file": "handouts/水城小夜.md",
+  "reader": "水城小夜"
+ },
+ "d006": {
+  "work": "アルビレオ号の消えた乗客",
+  "doc_index": 5,
+  "file": "handouts/高嶺志乃.md",
+  "reader": "高嶺志乃"
+ },
+ "d007": {
+  "work": "十三番目の人形",
+  "doc_index": 0,
+  "file": "handouts/九鬼隆之.md",
+  "reader": "九鬼隆之"
+ },
+ "d008": {
+  "work": "十三番目の人形",
+  "doc_index": 1,
+  "file": "handouts/御子柴慎一.md",
+  "reader": "御子柴慎一"
+ },
+ "d009": {
+  "work": "十三番目の人形",
+  "doc_index": 2,
+  "file": "handouts/槇原つね.md",
+  "reader": "槇原つね"
+ },
+ "d010": {
+  "work": "十三番目の人形",
+  "doc_index": 3,
+  "file": "handouts/橘美弥子.md",
+  "reader": "橘美弥子"
+ },
+ "d011": {
+  "work": "十三番目の人形",
+  "doc_index": 4,
+  "file": "handouts/水無瀬小夜子.md",
+  "reader": "水無瀬小夜子"
+ },
+ "d012": {
+  "work": "十三番目の人形",
+  "doc_index": 5,
+  "file": "handouts/相馬直樹.md",
+  "reader": "相馬直樹"
+ },
+ "d013": {
+  "work": "十三番目の人形",
+  "doc_index": 6,
+  "file": "handouts/芹沢京介.md",
+  "reader": "芹沢京介"
+ },
+ "d014": {
+  "work": "千秋楽の幕は下りない",
+  "doc_index": 0,
+  "file": "handouts/佐伯蓮.md",
+  "reader": "佐伯蓮"
+ },
+ "d015": {
+  "work": "千秋楽の幕は下りない",
+  "doc_index": 1,
+  "file": "handouts/天野澪.md",
+  "reader": "天野澪"
+ },
+ "d016": {
+  "work": "千秋楽の幕は下りない",
+  "doc_index": 2,
+  "file": "handouts/宮下千尋.md",
+  "reader": "宮下千尋"
+ },
+ "d017": {
+  "work": "千秋楽の幕は下りない",
+  "doc_index": 3,
+  "file": "handouts/日向朔.md",
+  "reader": "日向朔"
+ },
+ "d018": {
+  "work": "千秋楽の幕は下りない",
+  "doc_index": 4,
+  "file": "handouts/柳瀬恒男.md",
+  "reader": "柳瀬恒男"
+ },
+ "d019": {
+  "work": "千秋楽の幕は下りない",
+  "doc_index": 5,
+  "file": "handouts/橘芽衣.md",
+  "reader": "橘芽衣"
+ },
+ "d020": {
+  "work": "千秋楽の幕は下りない",
+  "doc_index": 6,
+  "file": "handouts/篠原奏.md",
+  "reader": "篠原奏"
+ },
+ "d021": {
+  "work": "千秋楽の幕は下りない",
+  "doc_index": 7,
+  "file": "handouts/黒川健一.md",
+  "reader": "黒川健一"
+ },
+ "d022": {
+  "work": "午前二時の編集部",
+  "doc_index": 0,
+  "file": "handouts/久世梓.md",
+  "reader": "久世梓"
+ },
+ "d023": {
+  "work": "午前二時の編集部",
+  "doc_index": 1,
+  "file": "handouts/佐伯直人.md",
+  "reader": "佐伯直人"
+ },
+ "d024": {
+  "work": "午前二時の編集部",
+  "doc_index": 2,
+  "file": "handouts/水城澪.md",
+  "reader": "水城澪"
+ },
+ "d025": {
+  "work": "星降る天文台の沈黙",
+  "doc_index": 0,
+  "file": "handouts/久世真央.md",
+  "reader": "久世真央"
+ },
+ "d026": {
+  "work": "星降る天文台の沈黙",
+  "doc_index": 1,
+  "file": "handouts/御影誠.md",
+  "reader": "御影誠"
+ },
+ "d027": {
+  "work": "星降る天文台の沈黙",
+  "doc_index": 2,
+  "file": "handouts/橘玲子.md",
+  "reader": "橘玲子"
+ },
+ "d028": {
+  "work": "星降る天文台の沈黙",
+  "doc_index": 3,
+  "file": "handouts/瀬尾湊.md",
+  "reader": "瀬尾湊"
+ },
+ "d029": {
+  "work": "星降る天文台の沈黙",
+  "doc_index": 4,
+  "file": "handouts/黒木鉄夫.md",
+  "reader": "黒木鉄夫"
+ },
+ "d030": {
+  "work": "月蝕サーカス",
+  "doc_index": 0,
+  "file": "handouts/日向鈴.md",
+  "reader": "日向鈴"
+ },
+ "d031": {
+  "work": "月蝕サーカス",
+  "doc_index": 1,
+  "file": "handouts/朝倉清十郎.md",
+  "reader": "朝倉清十郎"
+ },
+ "d032": {
+  "work": "月蝕サーカス",
+  "doc_index": 2,
+  "file": "handouts/白川甚八.md",
+  "reader": "白川甚八"
+ },
+ "d033": {
+  "work": "月蝕サーカス",
+  "doc_index": 3,
+  "file": "handouts/荒木虎太郎.md",
+  "reader": "荒木虎太郎"
+ },
+ "d034": {
+  "work": "灯台守の最後の夜",
+  "doc_index": 0,
+  "file": "handouts/柊木朔.md",
+  "reader": "柊木朔"
+ },
+ "d035": {
+  "work": "灯台守の最後の夜",
+  "doc_index": 1,
+  "file": "handouts/神代澄.md",
+  "reader": "神代澄"
+ },
+ "d036": {
+  "work": "灯台守の最後の夜",
+  "doc_index": 2,
+  "file": "handouts/鳥羽玄一.md",
+  "reader": "鳥羽玄一"
+ },
+ "d037": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 0,
+  "file": "handouts/伊吹匠.md",
+  "reader": "伊吹匠"
+ },
+ "d038": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 1,
+  "file": "handouts/佐々木のぞみ.md",
+  "reader": "佐々木のぞみ"
+ },
+ "d039": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 2,
+  "file": "handouts/杉山定吉.md",
+  "reader": "杉山定吉"
+ },
+ "d040": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 3,
+  "file": "handouts/桐谷志乃.md",
+  "reader": "桐谷志乃"
+ },
+ "d041": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 4,
+  "file": "handouts/橘宗則.md",
+  "reader": "橘宗則"
+ },
+ "d042": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 5,
+  "file": "handouts/白川修平.md",
+  "reader": "白川修平"
+ },
+ "d043": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 6,
+  "file": "handouts/葛城達也.md",
+  "reader": "葛城達也"
+ },
+ "d044": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 7,
+  "file": "handouts/黒木剛造.md",
+  "reader": "黒木剛造"
+ },
+ "d045": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 8,
+  "file": "handouts/黒木新太郎.md",
+  "reader": "黒木新太郎"
+ },
+ "d046": {
+  "work": "神楽の夜、十の面",
+  "doc_index": 9,
+  "file": "handouts/黒木静江.md",
+  "reader": "黒木静江"
+ },
+ "d047": {
+  "work": "雪見酒の宿",
+  "doc_index": 0,
+  "file": "handouts/久世冬一.md",
+  "reader": "久世冬一"
+ },
+ "d048": {
+  "work": "雪見酒の宿",
+  "doc_index": 1,
+  "file": "handouts/峰岸お島.md",
+  "reader": "峰岸お島"
+ },
+ "d049": {
+  "work": "雪見酒の宿",
+  "doc_index": 2,
+  "file": "handouts/峰岸佐吉.md",
+  "reader": "峰岸佐吉"
+ },
+ "d050": {
+  "work": "霧見館の遺言-v2",
+  "doc_index": 0,
+  "file": "handouts/早瀬透.md",
+  "reader": "早瀬透"
+ },
+ "d051": {
+  "work": "霧見館の遺言-v2",
+  "doc_index": 1,
+  "file": "handouts/白石冴.md",
+  "reader": "白石冴"
+ },
+ "d052": {
+  "work": "霧見館の遺言-v2",
+  "doc_index": 2,
+  "file": "handouts/霧見誠.md",
+  "reader": "霧見誠"
+ }
+}

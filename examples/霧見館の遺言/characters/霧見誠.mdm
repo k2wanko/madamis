@@ -1,0 +1,24 @@
+character "霧見誠" {
+  role: player
+  reading: "きりみ まこと"
+  first_person: "私"
+  room: "誠の部屋"
+
+  goal "犯人を当てる" {
+    points: 5
+    condition: accuse_culprit
+  }
+
+  goal "冴が犯人ではないと確かめる" {
+    points: 3
+    condition: innocent("白石冴")
+    achievable: false
+    hides: "誠と冴は恋人"
+    until: revealed("横領の帳簿") from phase(3)
+  }
+
+  goal "遺言書の下書きを人目に触れさせない" {
+    points: 2
+    condition: unrevealed("遺言書の下書き")
+  }
+}

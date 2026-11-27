@@ -1,0 +1,36 @@
+floor "1階" {
+  cell: 1m
+  room "S" = "書斎"
+  room "D" = "食堂"
+  room "K" = "厨房"
+  room "H" = "1階の廊下"
+  room "G" = "温室"
+  room "U" = "階段室"
+  room "T" = "使用人室"
+  door "1" = "書斎の扉"
+  door "2" = "食堂の扉"
+  door "3" = "配膳口"
+  door "4" = "厨房の扉"
+  door "5" = "玄関"
+  door "6" = "温室の扉"
+  door "7" = "使用人室の扉"
+  door "8" = "階段室の扉"
+  stairs "<" = "階段" { to: "2階" }
+}
+
+floor "2階" {
+  cell: 1m
+  room "M" = "誠の部屋"
+  room "E" = "冴の部屋"
+  room "B" = "宗一郎の寝室"
+  room "L" = "2階の廊下"
+  door "1" = "誠の部屋の扉"
+  door "2" = "冴の部屋の扉"
+  door "3" = "寝室の扉"
+  stairs ">" = "階段" { to: "1階" }
+}
+
+place "物置" {
+  outdoor: true
+  travel: from "玄関" 2min
+}

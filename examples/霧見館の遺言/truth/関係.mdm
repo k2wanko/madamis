@@ -1,0 +1,24 @@
+relation "誠と透は異母兄弟" {
+  kind: "兄弟"
+  between: ["霧見誠", "早瀬透"]
+  known_by "霧見誠": from start
+  known_by "早瀬透": from revealed("古い手紙")
+}
+
+relation "誠と冴は恋人" {
+  kind: "恋人"
+  between: ["霧見誠", "白石冴"]
+  known_by "霧見誠": from start
+  known_by "白石冴": from start
+}
+
+relation "透は宗一郎に借金がある" {
+  kind: "借金"
+  between: ["早瀬透", "霧見宗一郎"]
+  known_by "早瀬透": from start
+}
+
+fact "冴は会社の金を横領している" {
+  known_by "白石冴": from start
+  known_by "霧見誠": from revealed("横領の帳簿")
+}

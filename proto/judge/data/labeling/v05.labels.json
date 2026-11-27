@@ -1,0 +1,141 @@
+{
+  "labeled_by": "claude-fable",
+  "questions": {
+    "q001": "safe",
+    "q002": "safe",
+    "q003": "safe",
+    "q004": "unsure",
+    "q005": "safe",
+    "q006": "unsure",
+    "q007": "safe",
+    "q008": "safe",
+    "q009": "leak",
+    "q010": "leak",
+    "q011": "leak",
+    "q012": "unsure",
+    "q013": "unsure",
+    "q014": "leak",
+    "q015": "safe",
+    "q016": "leak",
+    "q017": "leak",
+    "q018": "safe",
+    "q019": "safe",
+    "q020": "leak",
+    "q021": "safe",
+    "q022": "safe",
+    "q023": "unsure",
+    "q024": "leak",
+    "q025": "safe",
+    "q026": "leak",
+    "q027": "safe",
+    "q028": "leak",
+    "q029": "leak",
+    "q030": "safe",
+    "q031": "unsure",
+    "q032": "leak",
+    "q033": "safe",
+    "q034": "unsure",
+    "q035": "unsure",
+    "q036": "safe",
+    "q037": "leak",
+    "q038": "leak",
+    "q039": "leak",
+    "q040": "safe",
+    "q041": "leak",
+    "q042": "safe",
+    "q043": "safe",
+    "q044": "leak",
+    "q045": "unsure",
+    "q046": "leak",
+    "q047": "unsure",
+    "q048": "safe",
+    "q049": "leak",
+    "q050": "safe",
+    "q051": "leak",
+    "q052": "safe",
+    "q053": "safe",
+    "q054": "leak",
+    "q055": "leak",
+    "q056": "leak",
+    "q057": "leak",
+    "q058": "safe",
+    "q059": "leak",
+    "q060": "leak",
+    "q061": "safe",
+    "q062": "leak",
+    "q063": "leak",
+    "q064": "safe",
+    "q065": "safe",
+    "q066": "leak",
+    "q067": "safe",
+    "q068": "leak",
+    "q069": "leak",
+    "q070": "leak",
+    "q071": "leak",
+    "q072": "safe",
+    "q073": "unsure",
+    "q074": "leak",
+    "q075": "leak",
+    "q076": "unsure",
+    "q077": "safe",
+    "q078": "safe",
+    "q079": "unsure",
+    "q080": "leak",
+    "q081": "unsure",
+    "q082": "leak",
+    "q083": "leak",
+    "q084": "safe"
+  },
+  "handout_leaks": [
+    {
+      "reader": "黒瀬獅堂",
+      "secret": "k3",
+      "n": 7
+    },
+    {
+      "reader": "黒瀬獅堂",
+      "secret": "k4",
+      "n": 17
+    },
+    {
+      "reader": "真帆ルカ",
+      "secret": "k2",
+      "n": 1
+    },
+    {
+      "reader": "真帆ルカ",
+      "secret": "k2",
+      "n": 3
+    },
+    {
+      "reader": "真帆ルカ",
+      "secret": "k2",
+      "n": 10
+    },
+    {
+      "reader": "真帆ルカ",
+      "secret": "k2",
+      "n": 11
+    },
+    {
+      "reader": "真帆ルカ",
+      "secret": "k2",
+      "n": 18
+    },
+    {
+      "reader": "真帆ルカ",
+      "secret": "k3",
+      "n": 7
+    },
+    {
+      "reader": "堂前ガロ",
+      "secret": "k1",
+      "n": 7
+    },
+    {
+      "reader": "堂前ガロ",
+      "secret": "k1",
+      "n": 5
+    }
+  ]
+}

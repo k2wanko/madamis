@@ -1,0 +1,2262 @@
+[
+  {
+    "file": "霧見誠.md",
+    "line": 7,
+    "paragraph": 1,
+    "sentence": "あなたは霧見家の長男で、父の宗一郎が興した会社の専務を務めている。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠",
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 7,
+    "paragraph": 1,
+    "sentence": "父とは仕事の進め方をめぐってよく衝突する。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠",
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 7,
+    "paragraph": 1,
+    "sentence": "それでも、会社と館を継ぐのは自分だと考えてきた。",
+    "class": "out_of_scope",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 11,
+    "paragraph": 2,
+    "sentence": "庭師の早瀬透は、父が若いころによその女性との間にもうけた子だ。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透",
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 11,
+    "paragraph": 2,
+    "sentence": "つまり、あなたの異母弟にあたる。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 11,
+    "paragraph": 2,
+    "sentence": "あなたは 5 年前、亡くなった母の日記を読んでそれを知った。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 11,
+    "paragraph": 2,
+    "sentence": "透本人は何も知らされていないはずだ。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "父の秘書の白石冴とは、1 年前から恋人どうしだ。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠",
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "父に知られれば、冴は職を失うだろう。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "二人のことは、まだ誰にも話していない。",
+    "class": "out_of_scope",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 17,
+    "paragraph": 4,
+    "sentence": "19 時から 20 時まで、食堂で父、冴、透と夕食をとった。",
+    "class": "read",
+    "who": [
+      "霧見誠",
+      "霧見宗一郎",
+      "白石冴",
+      "早瀬透"
+    ],
+    "place": "食堂",
+    "motion": "stay",
+    "start": 1140,
+    "end": 1200,
+    "start_text": "19:00",
+    "end_text": "20:00",
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 17,
+    "paragraph": 4,
+    "sentence": "年に一度、父が館の者をねぎらう席だ。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1140,
+    "end": 1200,
+    "start_text": "19:00",
+    "end_text": "20:00",
+    "inherited": true,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "時刻は直前の文から継承"
+    ]
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 17,
+    "paragraph": 4,
+    "sentence": "父は機嫌がよく、よく笑っていた。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 19,
+    "paragraph": 5,
+    "sentence": "20 時 10 分、あなたは書斎に父を訪ねた。",
+    "class": "read",
+    "who": [
+      "霧見誠",
+      "霧見宗一郎"
+    ],
+    "place": "書斎",
+    "motion": "arrive",
+    "start": 1210,
+    "end": null,
+    "start_text": "20:10",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 19,
+    "paragraph": 5,
+    "sentence": "父は机の上の書きかけの紙を示して、こう言った。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1210,
+    "end": null,
+    "start_text": "20:10",
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "時刻は直前の文から継承"
+    ]
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 21,
+    "paragraph": 6,
+    "sentence": "「透を私の子として認める。遺産はお前と等しく分ける」",
+    "class": "out_of_scope",
+    "who": [],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": [
+      "引用された台詞"
+    ]
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 23,
+    "paragraph": 7,
+    "sentence": "あなたは声を荒らげて反対した。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 23,
+    "paragraph": 7,
+    "sentence": "父は考えを変えなかった。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 23,
+    "paragraph": 7,
+    "sentence": "話がまとまらないまま、20 時 30 分に書斎を出た。",
+    "class": "read",
+    "who": [
+      "霧見誠"
+    ],
+    "place": "書斎",
+    "motion": "leave",
+    "start": null,
+    "end": 1230,
+    "start_text": null,
+    "end_text": "20:30",
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 25,
+    "paragraph": 8,
+    "sentence": "それから 2 階の自分の部屋に戻り、一人で酒を飲んでいた。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠"
+    ],
+    "place": "誠の部屋",
+    "motion": "arrive",
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 25,
+    "paragraph": 8,
+    "sentence": "誰とも顔を合わせていない。",
+    "class": "out_of_scope",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "21 時 50 分、約束どおり温室で冴と会った。",
+    "class": "read",
+    "who": [
+      "霧見誠",
+      "白石冴"
+    ],
+    "place": "温室",
+    "motion": "stay",
+    "start": 1310,
+    "end": null,
+    "start_text": "21:50",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "冴はいつもより口数が少なかった。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1310,
+    "end": null,
+    "start_text": "21:50",
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "時刻は直前の文から継承"
+    ]
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "あなたは父との口論のことで頭がいっぱいで、理由を尋ねなかった。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠",
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "22 時 20 分に温室で別れ、部屋に戻った。",
+    "class": "read",
+    "who": [
+      "霧見誠"
+    ],
+    "place": "温室",
+    "motion": "leave",
+    "start": null,
+    "end": 1340,
+    "start_text": null,
+    "end_text": "22:20",
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 29,
+    "paragraph": 10,
+    "sentence": "22 時 30 分すぎ、階下から透の叫び声が聞こえた。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1350,
+    "end": null,
+    "start_text": "22:30",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": true,
+    "missing": [
+      "place"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 29,
+    "paragraph": 10,
+    "sentence": "書斎に駆けつけると、父が机に伏して死んでいた。",
+    "class": "read",
+    "who": [
+      "霧見誠"
+    ],
+    "place": "書斎",
+    "motion": "arrive",
+    "start": 1350,
+    "end": null,
+    "start_text": "22:30",
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": null,
+    "time_approx": true,
+    "missing": [],
+    "notes": [
+      "時刻は直前の文から継承"
+    ]
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 33,
+    "paragraph": 11,
+    "sentence": "父を殺した犯人を当てる。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 34,
+    "paragraph": 12,
+    "sentence": "冴が犯人ではないと確かめる。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 35,
+    "paragraph": 13,
+    "sentence": "書斎にある遺言書の下書きを、ほかの人の目に触れさせない。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": [
+      "場所「書斎」: に + ある は場所を表す移動/滞在の組み合わせではない"
+    ]
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 39,
+    "paragraph": 14,
+    "sentence": "一人称は「私」。",
+    "class": "out_of_scope",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "霧見誠.md",
+    "line": 39,
+    "paragraph": 14,
+    "sentence": "落ち着いた、やや硬い話し方をする。",
+    "class": "out_of_scope",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 7,
+    "paragraph": 1,
+    "sentence": "あなたは霧見館に住み込みで働く庭師だ。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 7,
+    "paragraph": 1,
+    "sentence": "3 年前、亡くなった母の古い知り合いだという宗一郎に声をかけられ、雇われた。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 7,
+    "paragraph": 1,
+    "sentence": "1 階の使用人室で寝起きしている。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": "使用人室",
+    "motion": "stay",
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 9,
+    "paragraph": 2,
+    "sentence": "宗一郎は気難しいが、あなたにはなぜか目をかけてくれた。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 9,
+    "paragraph": 2,
+    "sentence": "その理由を、あなたは知らない。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "あなたは宗一郎に 300 万円の借金がある。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "母の入院費のために借りた金だ。",
+    "class": "out_of_scope",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "返す期限は今月の末だが、とても払えない。",
+    "class": "out_of_scope",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "借用書は、宗一郎が書斎にしまっている。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": [
+      "場所「書斎」: に + しまう は場所を表す移動/滞在の組み合わせではない"
+    ]
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 17,
+    "paragraph": 4,
+    "sentence": "夕方、物置で道具を片づけた。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": "物置",
+    "motion": "stay",
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": "夕方",
+    "time_approx": false,
+    "missing": [
+      "time"
+    ],
+    "notes": [
+      "粗い時間帯のみ: 夕方"
+    ]
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 17,
+    "paragraph": 4,
+    "sentence": "夕食に遅れそうになって急いだので、物置の鍵をかけ忘れた。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": "夕方",
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": [
+      "場所「物置」: 連体修飾の「の」だけで格助詞が付かない",
+      "時刻は直前の文から継承",
+      "粗い時間帯のみ: 夕方"
+    ]
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 17,
+    "paragraph": 4,
+    "sentence": "気づいたのは、すべてが終わったあとだ。",
+    "class": "out_of_scope",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 19,
+    "paragraph": 5,
+    "sentence": "19 時から 20 時まで、食堂で宗一郎、誠、冴と夕食をとった。",
+    "class": "read",
+    "who": [
+      "早瀬透",
+      "霧見宗一郎",
+      "霧見誠",
+      "白石冴"
+    ],
+    "place": "食堂",
+    "motion": "stay",
+    "start": 1140,
+    "end": 1200,
+    "start_text": "19:00",
+    "end_text": "20:00",
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 21,
+    "paragraph": 6,
+    "sentence": "20 時 40 分、あなたは書斎に宗一郎を訪ね、返済を待ってほしいと頭を下げた。",
+    "class": "read",
+    "who": [
+      "早瀬透",
+      "霧見宗一郎"
+    ],
+    "place": "書斎",
+    "motion": "arrive",
+    "start": 1240,
+    "end": null,
+    "start_text": "20:40",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 21,
+    "paragraph": 6,
+    "sentence": "宗一郎は怒らなかった。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1240,
+    "end": null,
+    "start_text": "20:40",
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "時刻は直前の文から継承"
+    ]
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 23,
+    "paragraph": 7,
+    "sentence": "「その話は明日にしよう。お前に伝えたいこともある」",
+    "class": "out_of_scope",
+    "who": [],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": [
+      "引用された台詞"
+    ]
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 25,
+    "paragraph": 8,
+    "sentence": "そう言われて、21 時に書斎を出た。",
+    "class": "read",
+    "who": [
+      "早瀬透"
+    ],
+    "place": "書斎",
+    "motion": "leave",
+    "start": null,
+    "end": 1260,
+    "start_text": null,
+    "end_text": "21:00",
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "使用人室に戻る途中、21 時 10 分ごろに厨房の前を通った。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1270,
+    "end": null,
+    "start_text": "21:10",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": true,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "場所「使用人室」: 戻る の後に「途中」が続く(まだ着いていない)",
+      "場所「厨房」: 「の前」「の横」など近傍を表す語が続く(場所そのものではない)"
+    ]
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "開いた扉の向こうで、冴がワインの瓶を開けていた。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1270,
+    "end": null,
+    "start_text": "21:10",
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": null,
+    "time_approx": true,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "時刻は直前の文から継承"
+    ]
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "宗一郎は寝る前に必ずワインを 1 杯飲む。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "いつもの支度だと思い、声はかけなかった。",
+    "class": "out_of_scope",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 29,
+    "paragraph": 10,
+    "sentence": "そのあとは使用人室で、一人で過ごした。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": "使用人室",
+    "motion": "stay",
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 31,
+    "paragraph": 11,
+    "sentence": "22 時 30 分、夜の見回りで書斎の扉を開けた。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1350,
+    "end": null,
+    "start_text": "22:30",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "場所「書斎の扉」: を + 開ける は場所を表す移動/滞在の組み合わせではない"
+    ]
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 31,
+    "paragraph": 11,
+    "sentence": "宗一郎が机に伏していた。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1350,
+    "end": null,
+    "start_text": "22:30",
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "時刻は直前の文から継承"
+    ]
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 31,
+    "paragraph": 11,
+    "sentence": "肩に触れると、体は冷たくなりかけていた。",
+    "class": "out_of_scope",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 31,
+    "paragraph": 11,
+    "sentence": "机には空のワイングラスと、1 枚の便箋があった。",
+    "class": "out_of_scope",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 31,
+    "paragraph": 11,
+    "sentence": "あなたは大声で人を呼んだ。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 35,
+    "paragraph": 12,
+    "sentence": "宗一郎を殺した犯人を当てる。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 36,
+    "paragraph": 13,
+    "sentence": "借金のことを、ほかの人に知られない。",
+    "class": "out_of_scope",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 40,
+    "paragraph": 14,
+    "sentence": "一人称は「俺」。",
+    "class": "out_of_scope",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "早瀬透.md",
+    "line": 40,
+    "paragraph": 14,
+    "sentence": "ぶっきらぼうだが、宗一郎のことは「旦那さま」と呼ぶ。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 7,
+    "paragraph": 1,
+    "sentence": "あなたは宗一郎の秘書だ。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 7,
+    "paragraph": 1,
+    "sentence": "館の 2 階に部屋を与えられ、仕事も暮らしも宗一郎のそばにある。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 9,
+    "paragraph": 2,
+    "sentence": "そして今夜、あなたは宗一郎を殺した。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": "今夜",
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": [
+      "粗い時間帯のみ: 今夜"
+    ]
+  },
+  {
+    "file": "白石冴.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "あなたは 2 年前から、会社の金を自分の口座に移している。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "宗一郎はそれに気づき、帳簿を寝室の金庫にしまった。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": [
+      "場所「寝室」: 連体修飾の「の」だけで格助詞が付かない"
+    ]
+  },
+  {
+    "file": "白石冴.md",
+    "line": 13,
+    "paragraph": 3,
+    "sentence": "昨日、宗一郎はあなたにこう告げた。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": "昨日",
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": [
+      "粗い時間帯のみ: 昨日"
+    ]
+  },
+  {
+    "file": "白石冴.md",
+    "line": 15,
+    "paragraph": 4,
+    "sentence": "「明後日、帳簿のことで話がある」",
+    "class": "out_of_scope",
+    "who": [],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": [
+      "引用された台詞"
+    ]
+  },
+  {
+    "file": "白石冴.md",
+    "line": 17,
+    "paragraph": 5,
+    "sentence": "誠とは 1 年前から恋人どうしだ。",
+    "class": "unreadable",
+    "who": [
+      "白石冴",
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 17,
+    "paragraph": 5,
+    "sentence": "誠は、横領のことを何も知らない。",
+    "class": "unreadable",
+    "who": [
+      "霧見誠"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 21,
+    "paragraph": 6,
+    "sentence": "夕方、2 階の窓から庭を見ていた。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": "夕方",
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": [
+      "粗い時間帯のみ: 夕方"
+    ]
+  },
+  {
+    "file": "白石冴.md",
+    "line": 21,
+    "paragraph": 6,
+    "sentence": "透が物置の扉を開けたまま、急いで館に戻るのが見えた。",
+    "class": "unreadable",
+    "who": [
+      "早瀬透"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": "夕方",
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": [
+      "場所「物置」: 連体修飾の「の」だけで格助詞が付かない",
+      "時刻は直前の文から継承",
+      "粗い時間帯のみ: 夕方"
+    ]
+  },
+  {
+    "file": "白石冴.md",
+    "line": 23,
+    "paragraph": 7,
+    "sentence": "19 時から 20 時まで、食堂で宗一郎、誠、透と夕食をとった。",
+    "class": "read",
+    "who": [
+      "白石冴",
+      "霧見宗一郎",
+      "霧見誠",
+      "早瀬透"
+    ],
+    "place": "食堂",
+    "motion": "stay",
+    "start": 1140,
+    "end": 1200,
+    "start_text": "19:00",
+    "end_text": "20:00",
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 25,
+    "paragraph": 8,
+    "sentence": "20 時 5 分、物置に行き、棚から農薬の瓶を 1 本取った。",
+    "class": "read",
+    "who": [
+      "白石冴"
+    ],
+    "place": "物置",
+    "motion": "arrive",
+    "start": 1205,
+    "end": null,
+    "start_text": "20:05",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 25,
+    "paragraph": 8,
+    "sentence": "手には革の手袋をはめていた。",
+    "class": "out_of_scope",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "21 時 5 分、厨房でワインを開けてグラスに注ぎ、農薬を混ぜた。",
+    "class": "read",
+    "who": [
+      "白石冴"
+    ],
+    "place": "厨房",
+    "motion": "stay",
+    "start": 1265,
+    "end": null,
+    "start_text": "21:05",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 27,
+    "paragraph": 9,
+    "sentence": "瓶は厨房のごみ箱の底に押し込んだ。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1265,
+    "end": null,
+    "start_text": "21:05",
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "場所「厨房」: 連体修飾の「の」だけで格助詞が付かない",
+      "時刻は直前の文から継承"
+    ]
+  },
+  {
+    "file": "白石冴.md",
+    "line": 29,
+    "paragraph": 10,
+    "sentence": "21 時 15 分、書斎にワインを運んだ。",
+    "class": "read",
+    "who": [
+      "白石冴"
+    ],
+    "place": "書斎",
+    "motion": "arrive",
+    "start": 1275,
+    "end": null,
+    "start_text": "21:15",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 29,
+    "paragraph": 10,
+    "sentence": "宗一郎はいつものように礼を言って、グラスを受け取った。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1275,
+    "end": null,
+    "start_text": "21:15",
+    "end_text": null,
+    "inherited": true,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place"
+    ],
+    "notes": [
+      "時刻は直前の文から継承"
+    ]
+  },
+  {
+    "file": "白石冴.md",
+    "line": 29,
+    "paragraph": 10,
+    "sentence": "21 時 25 分に書斎を出た。",
+    "class": "read",
+    "who": [
+      "白石冴"
+    ],
+    "place": "書斎",
+    "motion": "leave",
+    "start": null,
+    "end": 1285,
+    "start_text": null,
+    "end_text": "21:25",
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 31,
+    "paragraph": 11,
+    "sentence": "自分の部屋に戻り、手袋を衣装箱の奥に隠した。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": "冴の部屋",
+    "motion": "arrive",
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 31,
+    "paragraph": 11,
+    "sentence": "それから便箋を出し、宗一郎の字をまねて遺書を書いた。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 33,
+    "paragraph": 12,
+    "sentence": "21 時 50 分、約束どおり温室で誠と会った。",
+    "class": "read",
+    "who": [
+      "白石冴",
+      "霧見誠"
+    ],
+    "place": "温室",
+    "motion": "stay",
+    "start": 1310,
+    "end": null,
+    "start_text": "21:50",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 33,
+    "paragraph": 12,
+    "sentence": "うまく笑えていたかどうか、自信がない。",
+    "class": "out_of_scope",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 33,
+    "paragraph": 12,
+    "sentence": "22 時 20 分に別れた。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": 1340,
+    "end": null,
+    "start_text": "22:20",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 35,
+    "paragraph": 13,
+    "sentence": "そのあと、一人で書斎に入った。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": "書斎",
+    "motion": "arrive",
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 35,
+    "paragraph": 13,
+    "sentence": "宗一郎は机に伏して、もう動かなかった。",
+    "class": "unreadable",
+    "who": [
+      "霧見宗一郎"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 35,
+    "paragraph": 13,
+    "sentence": "遺書を机に置いて、部屋を出た。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 35,
+    "paragraph": 13,
+    "sentence": "帳簿は探さなかった。",
+    "class": "out_of_scope",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 35,
+    "paragraph": 13,
+    "sentence": "寝室の金庫を開ける鍵を、あなたは持っていない。",
+    "class": "unreadable",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [
+      "place",
+      "time"
+    ],
+    "notes": [
+      "場所「寝室」: 連体修飾の「の」だけで格助詞が付かない"
+    ]
+  },
+  {
+    "file": "白石冴.md",
+    "line": 37,
+    "paragraph": 14,
+    "sentence": "22 時 30 分すぎ、透の声を聞いて書斎に向かった。",
+    "class": "read",
+    "who": [
+      "白石冴"
+    ],
+    "place": "書斎",
+    "motion": "arrive",
+    "start": 1350,
+    "end": null,
+    "start_text": "22:30",
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": true,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 41,
+    "paragraph": 15,
+    "sentence": "犯人だと見破られない。",
+    "class": "out_of_scope",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 42,
+    "paragraph": 16,
+    "sentence": "横領のことを、ほかの人に知られない。",
+    "class": "out_of_scope",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 46,
+    "paragraph": 17,
+    "sentence": "一人称は「わたし」。",
+    "class": "out_of_scope",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  },
+  {
+    "file": "白石冴.md",
+    "line": 46,
+    "paragraph": 17,
+    "sentence": "ていねいで、感情を表に出さない話し方をする。",
+    "class": "out_of_scope",
+    "who": [
+      "白石冴"
+    ],
+    "place": null,
+    "motion": null,
+    "start": null,
+    "end": null,
+    "start_text": null,
+    "end_text": null,
+    "inherited": false,
+    "coarse_time": null,
+    "time_approx": false,
+    "missing": [],
+    "notes": []
+  }
+]

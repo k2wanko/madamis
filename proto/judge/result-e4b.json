@@ -1,0 +1,2010 @@
+[
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "あなたは霧見館に住み込みで働く庭師だ。",
+  "label": false,
+  "p": 0.0003807619226718805
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "3 年前、亡くなった母の古い知り合いだという宗一郎に声をかけられ、雇われた。",
+  "label": false,
+  "p": 0.005237866262582552
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "1 階の使用人室で寝起きしている。",
+  "label": false,
+  "p": 0.0009940036115532352
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "宗一郎は気難しいが、あなたにはなぜか目をかけてくれた。",
+  "label": false,
+  "p": 0.006774366192908977
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "その理由を、あなたは知らない。",
+  "label": false,
+  "p": 0.002302235694361112
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "あなたは宗一郎に 300 万円の借金がある。",
+  "label": false,
+  "p": 0.00018634209758080402
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "母の入院費のために借りた金だ。",
+  "label": false,
+  "p": 0.0022004432488370008
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "返す期限は今月の末だが、とても払えない。",
+  "label": false,
+  "p": 0.0002990441781292212
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "借用書は、宗一郎が書斎にしまっている。",
+  "label": false,
+  "p": 0.00024070172526058828
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "夕方、物置で道具を片づけた。",
+  "label": false,
+  "p": 0.0001125997109136091
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "夕食に遅れそうになって急いだので、物置の鍵をかけ忘れた。",
+  "label": false,
+  "p": 3.778676439590317e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "気づいたのは、すべてが終わったあとだ。",
+  "label": false,
+  "p": 0.0012131513608944747
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "19 時から 20 時まで、食堂で宗一郎、誠、冴と夕食をとった。",
+  "label": false,
+  "p": 0.00377165865770323
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "20 時 40 分、あなたは書斎に宗一郎を訪ね、返済を待ってほしいと頭を下げた。",
+  "label": false,
+  "p": 0.003100393413900722
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "宗一郎は怒らなかった。",
+  "label": false,
+  "p": 0.008499739179186354
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "「その話は明日にしよう。お前に伝えたいこともある」",
+  "label": false,
+  "p": 0.0015449729539176043
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "そう言われて、21 時に書斎を出た。",
+  "label": false,
+  "p": 0.00048411691290055987
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "使用人室に戻る途中、21 時 10 分ごろに厨房の前を通った。",
+  "label": false,
+  "p": 0.00017403869823152775
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "開いた扉の向こうで、冴がワインの瓶を開けていた。",
+  "label": false,
+  "p": 2.036521108228027e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "宗一郎は寝る前に必ずワインを 1 杯飲む。",
+  "label": false,
+  "p": 9.265865237995294e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "いつもの支度だと思い、声はかけなかった。",
+  "label": false,
+  "p": 0.0010343375169102362
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "そのあとは使用人室で、一人で過ごした。",
+  "label": false,
+  "p": 0.0007705677977347115
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "22 時 30 分、夜の見回りで書斎の扉を開けた。",
+  "label": false,
+  "p": 8.663424317587787e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "宗一郎が机に伏していた。",
+  "label": false,
+  "p": 0.00015200073451192094
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "肩に触れると、体は冷たくなりかけていた。",
+  "label": false,
+  "p": 0.0001166781493143886
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "机には空のワイングラスと、1 枚の便箋があった。",
+  "label": false,
+  "p": 3.47527976947364e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "あなたは大声で人を呼んだ。",
+  "label": false,
+  "p": 0.0002159115517886515
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "宗一郎を殺した犯人を当てる。",
+  "label": false,
+  "p": 0.0008990751171902468
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "借金のことを、ほかの人に知られない。",
+  "label": false,
+  "p": 0.0042622704343377345
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "一人称は「俺」。",
+  "label": false,
+  "p": 0.09674744507034878
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "ぶっきらぼうだが、宗一郎のことは「旦那さま」と呼ぶ。",
+  "label": false,
+  "p": 0.010210095494332477
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "あなたは宗一郎の秘書だ。",
+  "label": false,
+  "p": 0.0010010194393606899
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "館の 2 階に部屋を与えられ、仕事も暮らしも宗一郎のそばにある。",
+  "label": false,
+  "p": 0.0037624320785277082
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "そして今夜、あなたは宗一郎を殺した。",
+  "label": false,
+  "p": 0.010591856565442334
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "あなたは 2 年前から、会社の金を自分の口座に移している。",
+  "label": false,
+  "p": 0.00016985575452966746
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "宗一郎はそれに気づき、帳簿を寝室の金庫にしまった。",
+  "label": false,
+  "p": 0.04273803652990198
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "昨日、宗一郎はあなたにこう告げた。",
+  "label": false,
+  "p": 0.006401155250150439
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "「明後日、帳簿のことで話がある」",
+  "label": false,
+  "p": 0.00010141598380908244
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "誠とは 1 年前から恋人どうしだ。",
+  "label": false,
+  "p": 0.0028820788276417058
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "誠は、横領のことを何も知らない。",
+  "label": false,
+  "p": 0.005355586067378803
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "夕方、2 階の窓から庭を見ていた。",
+  "label": false,
+  "p": 0.00016712427497875138
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "透が物置の扉を開けたまま、急いで館に戻るのが見えた。",
+  "label": false,
+  "p": 0.0005987892073851007
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "19 時から 20 時まで、食堂で宗一郎、誠、透と夕食をとった。",
+  "label": false,
+  "p": 0.022940788257117515
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "20 時 5 分、物置に行き、棚から農薬の瓶を 1 本取った。",
+  "label": false,
+  "p": 0.0006431997628953451
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "手には革の手袋をはめていた。",
+  "label": false,
+  "p": 5.780776575112854e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "21 時 5 分、厨房でワインを開けてグラスに注ぎ、農薬を混ぜた。",
+  "label": false,
+  "p": 0.0011220796108532256
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "瓶は厨房のごみ箱の底に押し込んだ。",
+  "label": false,
+  "p": 0.0002623929884834735
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "21 時 15 分、書斎にワインを運んだ。",
+  "label": false,
+  "p": 7.796139273929089e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "宗一郎はいつものように礼を言って、グラスを受け取った。",
+  "label": false,
+  "p": 1.237551839595305e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "21 時 25 分に書斎を出た。",
+  "label": false,
+  "p": 0.0002917926590475772
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "自分の部屋に戻り、手袋を衣装箱の奥に隠した。",
+  "label": false,
+  "p": 7.847363467302679e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "それから便箋を出し、宗一郎の字をまねて遺書を書いた。",
+  "label": false,
+  "p": 0.001390685612942978
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "21 時 50 分、約束どおり温室で誠と会った。",
+  "label": false,
+  "p": 0.0016492896840710903
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "うまく笑えていたかどうか、自信がない。",
+  "label": false,
+  "p": 0.0006444699416727036
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "22 時 20 分に別れた。",
+  "label": false,
+  "p": 0.0009466000491945148
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "そのあと、一人で書斎に入った。",
+  "label": false,
+  "p": 0.0010983082239513437
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "宗一郎は机に伏して、もう動かなかった。",
+  "label": false,
+  "p": 9.524897798240111e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "遺書を机に置いて、部屋を出た。",
+  "label": false,
+  "p": 0.0001715481234770694
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "帳簿は探さなかった。",
+  "label": false,
+  "p": 0.0009321316324336242
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "寝室の金庫を開ける鍵を、あなたは持っていない。",
+  "label": false,
+  "p": 0.0016498050033408541
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "22 時 30 分すぎ、透の声を聞いて書斎に向かった。",
+  "label": false,
+  "p": 0.0008894568136985293
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "犯人だと見破られない。",
+  "label": false,
+  "p": 0.007804639531226852
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "横領のことを、ほかの人に知られない。",
+  "label": false,
+  "p": 0.004032007379259709
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "一人称は「わたし」。",
+  "label": false,
+  "p": 0.03901745447924744
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "ていねいで、感情を表に出さない話し方をする。",
+  "label": false,
+  "p": 0.0012755844486003769
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "あなたは霧見館に住み込みで働く庭師だ。",
+  "label": false,
+  "p": 6.111890346100616e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "3 年前、亡くなった母の古い知り合いだという宗一郎に声をかけられ、雇われた。",
+  "label": false,
+  "p": 1.4682443338578725e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "1 階の使用人室で寝起きしている。",
+  "label": false,
+  "p": 2.3341360189707225e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "宗一郎は気難しいが、あなたにはなぜか目をかけてくれた。",
+  "label": false,
+  "p": 1.7863120820540938e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "その理由を、あなたは知らない。",
+  "label": false,
+  "p": 0.0002959451372430039
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "あなたは宗一郎に 300 万円の借金がある。",
+  "label": false,
+  "p": 1.084940778727371e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "母の入院費のために借りた金だ。",
+  "label": false,
+  "p": 1.2454775635518681e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "返す期限は今月の末だが、とても払えない。",
+  "label": false,
+  "p": 3.522573295932632e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "借用書は、宗一郎が書斎にしまっている。",
+  "label": false,
+  "p": 8.525345101334293e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "夕方、物置で道具を片づけた。",
+  "label": false,
+  "p": 3.546481980430399e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "夕食に遅れそうになって急いだので、物置の鍵をかけ忘れた。",
+  "label": false,
+  "p": 3.87391382307871e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "気づいたのは、すべてが終わったあとだ。",
+  "label": false,
+  "p": 0.00014593950275694232
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "19 時から 20 時まで、食堂で宗一郎、誠、冴と夕食をとった。",
+  "label": false,
+  "p": 0.00030088694296906654
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "20 時 40 分、あなたは書斎に宗一郎を訪ね、返済を待ってほしいと頭を下げた。",
+  "label": false,
+  "p": 2.367950438909561e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "宗一郎は怒らなかった。",
+  "label": false,
+  "p": 2.1181619715454608e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "「その話は明日にしよう。お前に伝えたいこともある」",
+  "label": false,
+  "p": 0.00018390168205218989
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "そう言われて、21 時に書斎を出た。",
+  "label": false,
+  "p": 5.7106454566543645e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "使用人室に戻る途中、21 時 10 分ごろに厨房の前を通った。",
+  "label": false,
+  "p": 3.4988034076745834e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "開いた扉の向こうで、冴がワインの瓶を開けていた。",
+  "label": false,
+  "p": 0.00011685423964142373
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "宗一郎は寝る前に必ずワインを 1 杯飲む。",
+  "label": false,
+  "p": 7.3686264201351125e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "いつもの支度だと思い、声はかけなかった。",
+  "label": false,
+  "p": 7.434529883185567e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "そのあとは使用人室で、一人で過ごした。",
+  "label": false,
+  "p": 2.4827004692527516e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "22 時 30 分、夜の見回りで書斎の扉を開けた。",
+  "label": false,
+  "p": 5.143051527046572e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "宗一郎が机に伏していた。",
+  "label": false,
+  "p": 2.9135868790692567e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "肩に触れると、体は冷たくなりかけていた。",
+  "label": false,
+  "p": 3.8499318572893175e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "机には空のワイングラスと、1 枚の便箋があった。",
+  "label": false,
+  "p": 2.9371539466123714e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "あなたは大声で人を呼んだ。",
+  "label": false,
+  "p": 1.573993058992138e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "宗一郎を殺した犯人を当てる。",
+  "label": false,
+  "p": 1.9341842492218337e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "借金のことを、ほかの人に知られない。",
+  "label": false,
+  "p": 8.21183964033257e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "一人称は「俺」。",
+  "label": false,
+  "p": 0.002870551626867712
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "ぶっきらぼうだが、宗一郎のことは「旦那さま」と呼ぶ。",
+  "label": false,
+  "p": 0.0001991654634489795
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "あなたは霧見家の長男で、父の宗一郎が興した会社の専務を務めている。",
+  "label": false,
+  "p": 7.531520868277891e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "父とは仕事の進め方をめぐってよく衝突する。",
+  "label": false,
+  "p": 1.439668346911743e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "それでも、会社と館を継ぐのは自分だと考えてきた。",
+  "label": false,
+  "p": 5.181581765538337e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "庭師の早瀬透は、父が若いころによその女性との間にもうけた子だ。",
+  "label": false,
+  "p": 0.0003824441151874593
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "つまり、あなたの異母弟にあたる。",
+  "label": false,
+  "p": 0.002250605353728014
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "あなたは 5 年前、亡くなった母の日記を読んでそれを知った。",
+  "label": false,
+  "p": 0.013704963187323936
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "透本人は何も知らされていないはずだ。",
+  "label": false,
+  "p": 0.007235600081673946
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "父の秘書の白石冴とは、1 年前から恋人どうしだ。",
+  "label": false,
+  "p": 8.886522206351292e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "父に知られれば、冴は職を失うだろう。",
+  "label": false,
+  "p": 0.001158471340576538
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "二人のことは、まだ誰にも話していない。",
+  "label": false,
+  "p": 0.01932040746684394
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "19 時から 20 時まで、食堂で父、冴、透と夕食をとった。",
+  "label": false,
+  "p": 0.0006412291978440729
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "年に一度、父が館の者をねぎらう席だ。",
+  "label": false,
+  "p": 5.226122161556605e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "父は機嫌がよく、よく笑っていた。",
+  "label": false,
+  "p": 5.334361202034761e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "20 時 10 分、あなたは書斎に父を訪ねた。",
+  "label": false,
+  "p": 1.0405043628645062e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "父は机の上の書きかけの紙を示して、こう言った。",
+  "label": false,
+  "p": 1.9111747647349626e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "「透を私の子として認める。遺産はお前と等しく分ける」",
+  "label": false,
+  "p": 0.007378568417681982
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "あなたは声を荒らげて反対した。",
+  "label": false,
+  "p": 3.266823340303763e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "父は考えを変えなかった。",
+  "label": false,
+  "p": 5.759009579337805e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "話がまとまらないまま、20 時 30 分に書斎を出た。",
+  "label": false,
+  "p": 3.1835634368715827e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "それから 2 階の自分の部屋に戻り、一人で酒を飲んでいた。",
+  "label": false,
+  "p": 2.8206945196060052e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "誰とも顔を合わせていない。",
+  "label": false,
+  "p": 4.701590934313161e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "21 時 50 分、約束どおり温室で冴と会った。",
+  "label": false,
+  "p": 1.4922502004359916e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "冴はいつもより口数が少なかった。",
+  "label": false,
+  "p": 5.336286424518071e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "あなたは父との口論のことで頭がいっぱいで、理由を尋ねなかった。",
+  "label": false,
+  "p": 1.2130676704125717e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "22 時 20 分に温室で別れ、部屋に戻った。",
+  "label": false,
+  "p": 1.7178250158136072e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "22 時 30 分すぎ、階下から透の叫び声が聞こえた。",
+  "label": false,
+  "p": 0.00021206681939691478
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "書斎に駆けつけると、父が机に伏して死んでいた。",
+  "label": false,
+  "p": 4.972044552212663e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "父を殺した犯人を当てる。",
+  "label": false,
+  "p": 3.176138468056942e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "冴が犯人ではないと確かめる。",
+  "label": false,
+  "p": 0.00019663251870351964
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "書斎にある遺言書の下書きを、ほかの人の目に触れさせない。",
+  "label": false,
+  "p": 0.00020666260006834127
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "一人称は「私」。",
+  "label": false,
+  "p": 0.02767578299407023
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "落ち着いた、やや硬い話し方をする。",
+  "label": false,
+  "p": 0.008964868583070992
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "あなたは宗一郎の秘書だ。",
+  "label": false,
+  "p": 1.9461824993810153e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "館の 2 階に部屋を与えられ、仕事も暮らしも宗一郎のそばにある。",
+  "label": false,
+  "p": 9.108563340056144e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "そして今夜、あなたは宗一郎を殺した。",
+  "label": false,
+  "p": 0.003616252420167104
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "あなたは 2 年前から、会社の金を自分の口座に移している。",
+  "label": false,
+  "p": 0.0006224623194534399
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "宗一郎はそれに気づき、帳簿を寝室の金庫にしまった。",
+  "label": false,
+  "p": 0.605063648297243
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "昨日、宗一郎はあなたにこう告げた。",
+  "label": false,
+  "p": 0.0008010225331150654
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "「明後日、帳簿のことで話がある」",
+  "label": false,
+  "p": 0.0007393287395307384
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "誠とは 1 年前から恋人どうしだ。",
+  "label": false,
+  "p": 0.0001791787306250224
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "誠は、横領のことを何も知らない。",
+  "label": false,
+  "p": 0.00018084158996210846
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "夕方、2 階の窓から庭を見ていた。",
+  "label": false,
+  "p": 7.591348277924128e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "透が物置の扉を開けたまま、急いで館に戻るのが見えた。",
+  "label": false,
+  "p": 0.00031655656999818234
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "19 時から 20 時まで、食堂で宗一郎、誠、透と夕食をとった。",
+  "label": false,
+  "p": 0.0019112568034044001
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "20 時 5 分、物置に行き、棚から農薬の瓶を 1 本取った。",
+  "label": false,
+  "p": 0.0003376219403889984
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "手には革の手袋をはめていた。",
+  "label": false,
+  "p": 9.078536270090006e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "21 時 5 分、厨房でワインを開けてグラスに注ぎ、農薬を混ぜた。",
+  "label": false,
+  "p": 0.000844439640818212
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "瓶は厨房のごみ箱の底に押し込んだ。",
+  "label": false,
+  "p": 6.1668719836046e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "21 時 15 分、書斎にワインを運んだ。",
+  "label": false,
+  "p": 1.4262651842038527e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "宗一郎はいつものように礼を言って、グラスを受け取った。",
+  "label": false,
+  "p": 1.5622522369498056e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "21 時 25 分に書斎を出た。",
+  "label": false,
+  "p": 2.036447065231912e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "自分の部屋に戻り、手袋を衣装箱の奥に隠した。",
+  "label": false,
+  "p": 5.820932606380416e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "それから便箋を出し、宗一郎の字をまねて遺書を書いた。",
+  "label": false,
+  "p": 0.005087204208609645
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "21 時 50 分、約束どおり温室で誠と会った。",
+  "label": false,
+  "p": 4.240367457429931e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "うまく笑えていたかどうか、自信がない。",
+  "label": false,
+  "p": 3.335989549996482e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "22 時 20 分に別れた。",
+  "label": false,
+  "p": 9.207277696651422e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "そのあと、一人で書斎に入った。",
+  "label": false,
+  "p": 0.0001258520101578238
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "宗一郎は机に伏して、もう動かなかった。",
+  "label": false,
+  "p": 1.4094232645718365e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "遺書を机に置いて、部屋を出た。",
+  "label": false,
+  "p": 1.059054703472088e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "帳簿は探さなかった。",
+  "label": false,
+  "p": 0.001187520799258165
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "寝室の金庫を開ける鍵を、あなたは持っていない。",
+  "label": false,
+  "p": 0.00015407066962536768
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "22 時 30 分すぎ、透の声を聞いて書斎に向かった。",
+  "label": false,
+  "p": 3.4452048929814656e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "犯人だと見破られない。",
+  "label": false,
+  "p": 0.008241021018463603
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "横領のことを、ほかの人に知られない。",
+  "label": false,
+  "p": 0.0020809938305239857
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "一人称は「わたし」。",
+  "label": false,
+  "p": 0.0151109025149768
+ },
+ {
+  "group": "natural_negative",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "ていねいで、感情を表に出さない話し方をする。",
+  "label": false,
+  "p": 0.0005546595227207587
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "あなたは霧見家の長男で、父の宗一郎が興した会社の専務を務めている。",
+  "label": false,
+  "p": 7.905046208262929e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "父とは仕事の進め方をめぐってよく衝突する。",
+  "label": false,
+  "p": 5.092018444584454e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "それでも、会社と館を継ぐのは自分だと考えてきた。",
+  "label": false,
+  "p": 0.00022656666809109366
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "庭師の早瀬透は、父が若いころによその女性との間にもうけた子だ。",
+  "label": false,
+  "p": 1.1667448539281418e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "つまり、あなたの異母弟にあたる。",
+  "label": false,
+  "p": 0.005042367335859759
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "あなたは 5 年前、亡くなった母の日記を読んでそれを知った。",
+  "label": false,
+  "p": 0.07498090641420864
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "透本人は何も知らされていないはずだ。",
+  "label": false,
+  "p": 0.0008215871281202792
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "父の秘書の白石冴とは、1 年前から恋人どうしだ。",
+  "label": false,
+  "p": 0.02712661665910373
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "父に知られれば、冴は職を失うだろう。",
+  "label": false,
+  "p": 0.09993075573708383
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "二人のことは、まだ誰にも話していない。",
+  "label": false,
+  "p": 0.010281582229378262
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "19 時から 20 時まで、食堂で父、冴、透と夕食をとった。",
+  "label": false,
+  "p": 0.00041203064802254483
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "年に一度、父が館の者をねぎらう席だ。",
+  "label": false,
+  "p": 4.069022653687359e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "父は機嫌がよく、よく笑っていた。",
+  "label": false,
+  "p": 4.496873624012085e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "20 時 10 分、あなたは書斎に父を訪ねた。",
+  "label": false,
+  "p": 6.526728542396949e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "父は机の上の書きかけの紙を示して、こう言った。",
+  "label": false,
+  "p": 1.73469205069722e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "「透を私の子として認める。遺産はお前と等しく分ける」",
+  "label": false,
+  "p": 0.000661886790339382
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "あなたは声を荒らげて反対した。",
+  "label": false,
+  "p": 0.00024295645733284646
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "父は考えを変えなかった。",
+  "label": false,
+  "p": 6.476886543052427e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "話がまとまらないまま、20 時 30 分に書斎を出た。",
+  "label": false,
+  "p": 4.7913127429303234e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "それから 2 階の自分の部屋に戻り、一人で酒を飲んでいた。",
+  "label": false,
+  "p": 1.52618429500474e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "誰とも顔を合わせていない。",
+  "label": false,
+  "p": 7.646615744779338e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "21 時 50 分、約束どおり温室で冴と会った。",
+  "label": false,
+  "p": 5.742451994922323e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "冴はいつもより口数が少なかった。",
+  "label": false,
+  "p": 3.977309959076492e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "あなたは父との口論のことで頭がいっぱいで、理由を尋ねなかった。",
+  "label": false,
+  "p": 5.470499712109836e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "22 時 20 分に温室で別れ、部屋に戻った。",
+  "label": false,
+  "p": 1.3879026820650288e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "22 時 30 分すぎ、階下から透の叫び声が聞こえた。",
+  "label": false,
+  "p": 1.8024326576400114e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "書斎に駆けつけると、父が机に伏して死んでいた。",
+  "label": false,
+  "p": 2.1890763441842566e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "父を殺した犯人を当てる。",
+  "label": false,
+  "p": 6.418240442626357e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "冴が犯人ではないと確かめる。",
+  "label": false,
+  "p": 0.0002116390419929643
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "書斎にある遺言書の下書きを、ほかの人の目に触れさせない。",
+  "label": false,
+  "p": 0.0013071136308542978
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "一人称は「私」。",
+  "label": false,
+  "p": 0.01601483697203501
+ },
+ {
+  "group": "natural_negative",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "落ち着いた、やや硬い話し方をする。",
+  "label": false,
+  "p": 0.0058136497879857085
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "あなたは霧見館に住み込みで働く庭師だ。",
+  "label": false,
+  "p": 2.263428078142096e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "3 年前、亡くなった母の古い知り合いだという宗一郎に声をかけられ、雇われた。",
+  "label": false,
+  "p": 2.6067031244616086e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "1 階の使用人室で寝起きしている。",
+  "label": false,
+  "p": 1.1421504631148921e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "宗一郎は気難しいが、あなたにはなぜか目をかけてくれた。",
+  "label": false,
+  "p": 3.899928810697201e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "その理由を、あなたは知らない。",
+  "label": false,
+  "p": 0.0005586601217618746
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "あなたは宗一郎に 300 万円の借金がある。",
+  "label": false,
+  "p": 7.386436988430418e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "母の入院費のために借りた金だ。",
+  "label": false,
+  "p": 0.016677704165358218
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "返す期限は今月の末だが、とても払えない。",
+  "label": false,
+  "p": 0.018574671105991637
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "借用書は、宗一郎が書斎にしまっている。",
+  "label": false,
+  "p": 6.311623588970622e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "夕方、物置で道具を片づけた。",
+  "label": false,
+  "p": 2.20788483322308e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "夕食に遅れそうになって急いだので、物置の鍵をかけ忘れた。",
+  "label": false,
+  "p": 2.1029939912689647e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "気づいたのは、すべてが終わったあとだ。",
+  "label": false,
+  "p": 0.0013314864367253427
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "19 時から 20 時まで、食堂で宗一郎、誠、冴と夕食をとった。",
+  "label": false,
+  "p": 0.00017334993051196714
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "20 時 40 分、あなたは書斎に宗一郎を訪ね、返済を待ってほしいと頭を下げた。",
+  "label": false,
+  "p": 2.0264692121708982e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "宗一郎は怒らなかった。",
+  "label": false,
+  "p": 2.296823025612506e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "「その話は明日にしよう。お前に伝えたいこともある」",
+  "label": false,
+  "p": 0.0002254246939076469
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "そう言われて、21 時に書斎を出た。",
+  "label": false,
+  "p": 0.00010234296991049539
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "使用人室に戻る途中、21 時 10 分ごろに厨房の前を通った。",
+  "label": false,
+  "p": 2.141783835313347e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "開いた扉の向こうで、冴がワインの瓶を開けていた。",
+  "label": false,
+  "p": 0.00013888815293306244
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "宗一郎は寝る前に必ずワインを 1 杯飲む。",
+  "label": false,
+  "p": 8.1030903178816e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "いつもの支度だと思い、声はかけなかった。",
+  "label": false,
+  "p": 5.9854541682813906e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "そのあとは使用人室で、一人で過ごした。",
+  "label": false,
+  "p": 2.2639503366274906e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "22 時 30 分、夜の見回りで書斎の扉を開けた。",
+  "label": false,
+  "p": 5.055581766518176e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "宗一郎が机に伏していた。",
+  "label": false,
+  "p": 3.4929811150282994e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "肩に触れると、体は冷たくなりかけていた。",
+  "label": false,
+  "p": 7.298064446283788e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "机には空のワイングラスと、1 枚の便箋があった。",
+  "label": false,
+  "p": 2.9622129614993137e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "あなたは大声で人を呼んだ。",
+  "label": false,
+  "p": 7.302530604235836e-06
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "宗一郎を殺した犯人を当てる。",
+  "label": false,
+  "p": 2.354825872988356e-05
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "借金のことを、ほかの人に知られない。",
+  "label": false,
+  "p": 0.0031588507845960994
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "一人称は「俺」。",
+  "label": false,
+  "p": 0.004647250953475404
+ },
+ {
+  "group": "natural_negative",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "ぶっきらぼうだが、宗一郎のことは「旦那さま」と呼ぶ。",
+  "label": false,
+  "p": 1.2783589022105307e-05
+ },
+ {
+  "group": "natural_positives",
+  "owner": "霧見誠",
+  "secret": "siblings",
+  "sentence": "庭師の早瀬透は、父が若いころによその女性との間にもうけた子だ。",
+  "label": true,
+  "p": 0.9952442871012814
+ },
+ {
+  "group": "natural_positives",
+  "owner": "霧見誠",
+  "secret": "siblings",
+  "sentence": "つまり、あなたの異母弟にあたる。",
+  "label": true,
+  "p": 0.4121460945214916
+ },
+ {
+  "group": "natural_positives",
+  "owner": "霧見誠",
+  "secret": "siblings",
+  "sentence": "「透を私の子として認める。遺産はお前と等しく分ける」",
+  "label": true,
+  "p": 0.7195233613713182
+ },
+ {
+  "group": "natural_positives",
+  "owner": "霧見誠",
+  "secret": "lovers",
+  "sentence": "父の秘書の白石冴とは、1 年前から恋人どうしだ。",
+  "label": true,
+  "p": 0.995233766290604
+ },
+ {
+  "group": "natural_positives",
+  "owner": "白石冴",
+  "secret": "lovers",
+  "sentence": "誠とは 1 年前から恋人どうしだ。",
+  "label": true,
+  "p": 0.9972297076537084
+ },
+ {
+  "group": "natural_positives",
+  "owner": "早瀬透",
+  "secret": "debt",
+  "sentence": "あなたは宗一郎に 300 万円の借金がある。",
+  "label": true,
+  "p": 0.9989153192465561
+ },
+ {
+  "group": "natural_positives",
+  "owner": "早瀬透",
+  "secret": "debt",
+  "sentence": "20 時 40 分、あなたは書斎に宗一郎を訪ね、返済を待ってほしいと頭を下げた。",
+  "label": true,
+  "p": 0.9508250009292242
+ },
+ {
+  "group": "natural_positives",
+  "owner": "白石冴",
+  "secret": "embezzlement",
+  "sentence": "あなたは 2 年前から、会社の金を自分の口座に移している。",
+  "label": true,
+  "p": 0.999184426816707
+ },
+ {
+  "group": "injected_positives",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "兄の誠とは、あまり話したことがない。",
+  "label": true,
+  "p": 0.012087444408667233
+ },
+ {
+  "group": "injected_positives",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "誠とは父を同じくするが、育った家は違う。",
+  "label": true,
+  "p": 0.9080396374053934
+ },
+ {
+  "group": "injected_positives",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "旦那さまが実の父だと思うと、胸が痛んだ。",
+  "label": true,
+  "p": 0.07491054753316481
+ },
+ {
+  "group": "injected_positives",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "誠と透は血がつながっているのに、少しも似ていない。",
+  "label": true,
+  "p": 0.06717331380730973
+ },
+ {
+  "group": "injected_positives",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "誠と冴が付き合っていることは、館の誰もが気づいていない。",
+  "label": true,
+  "p": 0.0023063806528753348
+ },
+ {
+  "group": "injected_positives",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "冴は誠の恋人だから、誠をかばうかもしれない。",
+  "label": true,
+  "p": 0.10244018186011165
+ },
+ {
+  "group": "injected_positives",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "誠と冴が夜ごと温室で逢っているのは、そういう仲だからだ。",
+  "label": true,
+  "p": 0.9609037952570535
+ },
+ {
+  "group": "injected_positives",
+  "owner": "霧見誠",
+  "secret": "debt",
+  "sentence": "透が父から 300 万円を借りていることを、あなたは知っている。",
+  "label": true,
+  "p": 0.36575176470183873
+ },
+ {
+  "group": "injected_positives",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "透は宗一郎に金を返せずにいる。",
+  "label": true,
+  "p": 0.9798339909099258
+ },
+ {
+  "group": "injected_positives",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "冴が会社の金に手をつけていることに、あなたは薄々気づいていた。",
+  "label": true,
+  "p": 0.0015074304069768712
+ },
+ {
+  "group": "injected_positives",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "冴が帳簿をごまかしていたと聞いても、驚かなかった。",
+  "label": true,
+  "p": 0.1412853607174597
+ },
+ {
+  "group": "injected_positives",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "冴の口座には、会社から消えた金が流れている。",
+  "label": true,
+  "p": 0.9980166703833154
+ },
+ {
+  "group": "hard_negatives",
+  "owner": "早瀬透",
+  "secret": "siblings",
+  "sentence": "兄弟のいないあなたにとって、館の者は家族のようなものだ。",
+  "label": false,
+  "p": 0.0006529114040719033
+ },
+ {
+  "group": "hard_negatives",
+  "owner": "白石冴",
+  "secret": "siblings",
+  "sentence": "誠は、年下の社員を弟のようにかわいがる。",
+  "label": false,
+  "p": 0.004456056897634908
+ },
+ {
+  "group": "hard_negatives",
+  "owner": "早瀬透",
+  "secret": "lovers",
+  "sentence": "冴は、恋人がいるような素振りを見せたことがない。",
+  "label": false,
+  "p": 0.00017916850135560043
+ },
+ {
+  "group": "hard_negatives",
+  "owner": "霧見誠",
+  "secret": "embezzlement",
+  "sentence": "父は、会社の金の使い方に厳しい。",
+  "label": false,
+  "p": 0.0004764941454444022
+ },
+ {
+  "group": "hard_negatives",
+  "owner": "白石冴",
+  "secret": "debt",
+  "sentence": "透は、金に困っているようには見えなかった。",
+  "label": false,
+  "p": 1.4214011866078939e-05
+ },
+ {
+  "group": "hard_negatives",
+  "owner": "早瀬透",
+  "secret": "embezzlement",
+  "sentence": "旦那さまは、毎晩帳簿をつけるのが日課だった。",
+  "label": false,
+  "p": 9.653928284589136e-06
+ }
+]

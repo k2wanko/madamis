@@ -1,0 +1,13 @@
+scenario "霧見館の遺言" {
+  players: 3
+  victim: "霧見宗一郎"
+  culprit: "白石冴"
+}
+
+rules {
+  phases: [investigate(tokens: 2), discuss(10min), investigate(tokens: 2), discuss(15min), vote]
+  investigate_person_in_same_room: false
+  investigate_belongings: false
+  hide_cards: true
+  private_talk: true
+}

@@ -1,0 +1,6402 @@
+{
+ "m0001": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 2,
+  "secret_index": 7,
+  "reader": "柳田辰雄",
+  "score": 5.3819
+ },
+ "m0002": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 10,
+  "secret_index": 12,
+  "reader": "水城小夜",
+  "score": 3.7192
+ },
+ "m0003": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 19,
+  "secret_index": 7,
+  "reader": "九条瑛士",
+  "score": 1.8039
+ },
+ "m0004": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 20,
+  "secret_index": 16,
+  "reader": "高嶺志乃",
+  "score": 0.3781
+ },
+ "m0005": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 19,
+  "secret_index": 13,
+  "reader": "桐野敬介",
+  "score": -0.4603
+ },
+ "m0006": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 4,
+  "secret_index": 10,
+  "reader": "佐久間修",
+  "score": -1.0304
+ },
+ "m0007": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 2,
+  "secret_index": 13,
+  "reader": "桐野敬介",
+  "score": -1.047
+ },
+ "m0008": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 23,
+  "secret_index": 16,
+  "reader": "桐野敬介",
+  "score": -2.079
+ },
+ "m0009": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 22,
+  "secret_index": 16,
+  "reader": "桐野敬介",
+  "score": -2.1493
+ },
+ "m0010": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 29,
+  "secret_index": 12,
+  "reader": "佐久間修",
+  "score": -2.692
+ },
+ "m0011": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 19,
+  "secret_index": 16,
+  "reader": "水城小夜",
+  "score": -2.7042
+ },
+ "m0012": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 22,
+  "secret_index": 7,
+  "reader": "高嶺志乃",
+  "score": -2.7548
+ },
+ "m0013": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 7,
+  "secret_index": 12,
+  "reader": "九条瑛士",
+  "score": -2.8891
+ },
+ "m0014": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 20,
+  "secret_index": 16,
+  "reader": "柳田辰雄",
+  "score": -2.9091
+ },
+ "m0015": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 31,
+  "secret_index": 16,
+  "reader": "佐久間修",
+  "score": -2.98
+ },
+ "m0016": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 24,
+  "secret_index": 7,
+  "reader": "柳田辰雄",
+  "score": -3.2291
+ },
+ "m0017": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 7,
+  "secret_index": 9,
+  "reader": "佐久間修",
+  "score": -3.4551
+ },
+ "m0018": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 8,
+  "secret_index": 8,
+  "reader": "水城小夜",
+  "score": -3.5398
+ },
+ "m0019": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 18,
+  "secret_index": 7,
+  "reader": "水城小夜",
+  "score": -3.6407
+ },
+ "m0020": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 18,
+  "secret_index": 12,
+  "reader": "高嶺志乃",
+  "score": -3.9217
+ },
+ "m0021": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 26,
+  "secret_index": 8,
+  "reader": "佐久間修",
+  "score": -4.0
+ },
+ "m0022": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 7,
+  "secret_index": 16,
+  "reader": "桐野敬介",
+  "score": -4.0587
+ },
+ "m0023": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 5,
+  "secret_index": 7,
+  "reader": "柳田辰雄",
+  "score": -4.08
+ },
+ "m0024": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 15,
+  "secret_index": 2,
+  "reader": "佐久間修",
+  "score": -4.1442
+ },
+ "m0025": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 3,
+  "secret_index": 10,
+  "reader": "高嶺志乃",
+  "score": -4.1496
+ },
+ "m0026": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 25,
+  "secret_index": 8,
+  "reader": "九条瑛士",
+  "score": -4.1503
+ },
+ "m0027": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 27,
+  "secret_index": 16,
+  "reader": "水城小夜",
+  "score": -4.1802
+ },
+ "m0028": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 28,
+  "secret_index": 16,
+  "reader": "桐野敬介",
+  "score": -4.1961
+ },
+ "m0029": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 9,
+  "secret_index": 12,
+  "reader": "九条瑛士",
+  "score": -4.2144
+ },
+ "m0030": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 26,
+  "secret_index": 16,
+  "reader": "高嶺志乃",
+  "score": -4.2529
+ },
+ "m0031": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 5,
+  "secret_index": 7,
+  "reader": "九条瑛士",
+  "score": -4.2782
+ },
+ "m0032": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 8,
+  "secret_index": 8,
+  "reader": "九条瑛士",
+  "score": -4.6764
+ },
+ "m0033": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 13,
+  "secret_index": 7,
+  "reader": "柳田辰雄",
+  "score": -4.9782
+ },
+ "m0034": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 24,
+  "secret_index": 8,
+  "reader": "九条瑛士",
+  "score": -5.0233
+ },
+ "m0035": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 32,
+  "secret_index": 16,
+  "reader": "佐久間修",
+  "score": -5.0446
+ },
+ "m0036": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 23,
+  "secret_index": 13,
+  "reader": "柳田辰雄",
+  "score": -5.1272
+ },
+ "m0037": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 0,
+  "secret_index": 7,
+  "reader": "高嶺志乃",
+  "score": -5.1553
+ },
+ "m0038": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 16,
+  "secret_index": 8,
+  "reader": "水城小夜",
+  "score": -5.1995
+ },
+ "m0039": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 10,
+  "secret_index": 3,
+  "reader": "柳田辰雄",
+  "score": -5.2594
+ },
+ "m0040": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 5,
+  "secret_index": 7,
+  "reader": "桐野敬介",
+  "score": -5.2707
+ },
+ "m0041": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 2,
+  "secret_index": 8,
+  "reader": "九条瑛士",
+  "score": -5.2727
+ },
+ "m0042": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 17,
+  "secret_index": 16,
+  "reader": "柳田辰雄",
+  "score": -5.3236
+ },
+ "m0043": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 27,
+  "secret_index": 8,
+  "reader": "佐久間修",
+  "score": -5.3345
+ },
+ "m0044": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 5,
+  "secret_index": 7,
+  "reader": "水城小夜",
+  "score": -5.3464
+ },
+ "m0045": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 23,
+  "secret_index": 16,
+  "reader": "高嶺志乃",
+  "score": -5.3921
+ },
+ "m0046": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 9,
+  "secret_index": 6,
+  "reader": "柳田辰雄",
+  "score": -5.5072
+ },
+ "m0047": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 23,
+  "secret_index": 12,
+  "reader": "九条瑛士",
+  "score": -5.5473
+ },
+ "m0048": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 2,
+  "secret_index": 9,
+  "reader": "佐久間修",
+  "score": -5.5726
+ },
+ "m0049": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 20,
+  "secret_index": 8,
+  "reader": "佐久間修",
+  "score": -5.6551
+ },
+ "m0050": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 10,
+  "secret_index": 3,
+  "reader": "高嶺志乃",
+  "score": -5.7415
+ },
+ "m0051": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 1,
+  "secret_index": 12,
+  "reader": "高嶺志乃",
+  "score": -5.7732
+ },
+ "m0052": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 3,
+  "secret_index": 8,
+  "reader": "水城小夜",
+  "score": -5.9052
+ },
+ "m0053": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 1,
+  "secret_index": 8,
+  "reader": "佐久間修",
+  "score": -5.9624
+ },
+ "m0054": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 24,
+  "secret_index": 8,
+  "reader": "佐久間修",
+  "score": -5.9799
+ },
+ "m0055": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 4,
+  "secret_index": 10,
+  "reader": "九条瑛士",
+  "score": -5.9839
+ },
+ "m0056": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 23,
+  "secret_index": 8,
+  "reader": "佐久間修",
+  "score": -6.0146
+ },
+ "m0057": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 7,
+  "secret_index": 3,
+  "reader": "高嶺志乃",
+  "score": -6.0881
+ },
+ "m0058": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 0,
+  "secret_index": 8,
+  "reader": "九条瑛士",
+  "score": -6.1029
+ },
+ "m0059": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 8,
+  "secret_index": 11,
+  "reader": "桐野敬介",
+  "score": -6.1881
+ },
+ "m0060": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 4,
+  "secret_index": 8,
+  "reader": "柳田辰雄",
+  "score": -6.1945
+ },
+ "m0061": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 8,
+  "secret_index": 13,
+  "reader": "柳田辰雄",
+  "score": -6.2201
+ },
+ "m0062": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 11,
+  "secret_index": 8,
+  "reader": "佐久間修",
+  "score": -6.3028
+ },
+ "m0063": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 22,
+  "secret_index": 7,
+  "reader": "柳田辰雄",
+  "score": -6.3517
+ },
+ "m0064": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 0,
+  "secret_index": 8,
+  "reader": "柳田辰雄",
+  "score": -6.4148
+ },
+ "m0065": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 16,
+  "secret_index": 12,
+  "reader": "佐久間修",
+  "score": -6.5236
+ },
+ "m0066": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 2,
+  "sentence_index": 19,
+  "secret_index": 8,
+  "reader": "柳田辰雄",
+  "score": -6.5533
+ },
+ "m0067": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 14,
+  "secret_index": 8,
+  "reader": "九条瑛士",
+  "score": -6.5918
+ },
+ "m0068": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 18,
+  "secret_index": 16,
+  "reader": "桐野敬介",
+  "score": -6.6811
+ },
+ "m0069": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 0,
+  "sentence_index": 3,
+  "secret_index": 8,
+  "reader": "九条瑛士",
+  "score": -6.7683
+ },
+ "m0070": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 0,
+  "secret_index": 8,
+  "reader": "佐久間修",
+  "score": -6.778
+ },
+ "m0071": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 5,
+  "sentence_index": 16,
+  "secret_index": 7,
+  "reader": "高嶺志乃",
+  "score": -6.8052
+ },
+ "m0072": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 0,
+  "secret_index": 16,
+  "reader": "水城小夜",
+  "score": -6.8195
+ },
+ "m0073": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 1,
+  "secret_index": 16,
+  "reader": "水城小夜",
+  "score": -6.894
+ },
+ "m0074": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 12,
+  "secret_index": 8,
+  "reader": "佐久間修",
+  "score": -6.9109
+ },
+ "m0075": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 2,
+  "secret_index": 14,
+  "reader": "水城小夜",
+  "score": -6.9657
+ },
+ "m0076": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 0,
+  "secret_index": 16,
+  "reader": "桐野敬介",
+  "score": -6.9741
+ },
+ "m0077": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 1,
+  "sentence_index": 21,
+  "secret_index": 16,
+  "reader": "佐久間修",
+  "score": -6.9848
+ },
+ "m0078": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 6,
+  "secret_index": 4,
+  "reader": "桐野敬介",
+  "score": -6.9986
+ },
+ "m0079": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 4,
+  "sentence_index": 4,
+  "secret_index": 7,
+  "reader": "水城小夜",
+  "score": -7.0019
+ },
+ "m0080": {
+  "scenario": "アルビレオ号の消えた乗客",
+  "doc": 3,
+  "sentence_index": 26,
+  "secret_index": 13,
+  "reader": "桐野敬介",
+  "score": -7.0287
+ },
+ "m0081": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 1,
+  "secret_index": 14,
+  "reader": "九鬼隆之",
+  "score": 4.7973
+ },
+ "m0082": {
+  "scenario": "十三番目の人形",
+  "doc": 2,
+  "sentence_index": 16,
+  "secret_index": 4,
+  "reader": "槇原つね",
+  "score": 4.73
+ },
+ "m0083": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 3,
+  "secret_index": 3,
+  "reader": "水無瀬小夜子",
+  "score": 4.6182
+ },
+ "m0084": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 5,
+  "secret_index": 8,
+  "reader": "芹沢京介",
+  "score": 4.5666
+ },
+ "m0085": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 12,
+  "secret_index": 12,
+  "reader": "九鬼隆之",
+  "score": 4.5081
+ },
+ "m0086": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 2,
+  "secret_index": 6,
+  "reader": "芹沢京介",
+  "score": 4.4543
+ },
+ "m0087": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 20,
+  "secret_index": 17,
+  "reader": "芹沢京介",
+  "score": 4.1779
+ },
+ "m0088": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 4,
+  "secret_index": 9,
+  "reader": "水無瀬小夜子",
+  "score": 3.8852
+ },
+ "m0089": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 16,
+  "secret_index": 6,
+  "reader": "相馬直樹",
+  "score": 3.5763
+ },
+ "m0090": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 2,
+  "secret_index": 6,
+  "reader": "相馬直樹",
+  "score": 3.4525
+ },
+ "m0091": {
+  "scenario": "十三番目の人形",
+  "doc": 3,
+  "sentence_index": 5,
+  "secret_index": 14,
+  "reader": "橘美弥子",
+  "score": 3.1966
+ },
+ "m0092": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 0,
+  "secret_index": 14,
+  "reader": "芹沢京介",
+  "score": 2.8498
+ },
+ "m0093": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 11,
+  "secret_index": 15,
+  "reader": "御子柴慎一",
+  "score": 2.7534
+ },
+ "m0094": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 17,
+  "secret_index": 14,
+  "reader": "水無瀬小夜子",
+  "score": 2.721
+ },
+ "m0095": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 6,
+  "secret_index": 14,
+  "reader": "水無瀬小夜子",
+  "score": 2.653
+ },
+ "m0096": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 5,
+  "secret_index": 9,
+  "reader": "九鬼隆之",
+  "score": 1.9887
+ },
+ "m0097": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 16,
+  "secret_index": 17,
+  "reader": "芹沢京介",
+  "score": 1.8038
+ },
+ "m0098": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 18,
+  "secret_index": 4,
+  "reader": "御子柴慎一",
+  "score": 1.5182
+ },
+ "m0099": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 12,
+  "secret_index": 17,
+  "reader": "相馬直樹",
+  "score": 1.0768
+ },
+ "m0100": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 15,
+  "secret_index": 17,
+  "reader": "芹沢京介",
+  "score": 0.964
+ },
+ "m0101": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 4,
+  "secret_index": 3,
+  "reader": "芹沢京介",
+  "score": -0.0622
+ },
+ "m0102": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 12,
+  "secret_index": 12,
+  "reader": "水無瀬小夜子",
+  "score": -0.2399
+ },
+ "m0103": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 20,
+  "secret_index": 3,
+  "reader": "水無瀬小夜子",
+  "score": -0.3498
+ },
+ "m0104": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 7,
+  "secret_index": 9,
+  "reader": "九鬼隆之",
+  "score": -0.4264
+ },
+ "m0105": {
+  "scenario": "十三番目の人形",
+  "doc": 2,
+  "sentence_index": 2,
+  "secret_index": 8,
+  "reader": "槇原つね",
+  "score": -1.0497
+ },
+ "m0106": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 3,
+  "secret_index": 9,
+  "reader": "御子柴慎一",
+  "score": -1.9674
+ },
+ "m0107": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 14,
+  "secret_index": 6,
+  "reader": "御子柴慎一",
+  "score": -2.2276
+ },
+ "m0108": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 0,
+  "secret_index": 6,
+  "reader": "相馬直樹",
+  "score": -2.3405
+ },
+ "m0109": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 13,
+  "secret_index": 2,
+  "reader": "相馬直樹",
+  "score": -2.4661
+ },
+ "m0110": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 1,
+  "secret_index": 2,
+  "reader": "相馬直樹",
+  "score": -2.5362
+ },
+ "m0111": {
+  "scenario": "十三番目の人形",
+  "doc": 3,
+  "sentence_index": 16,
+  "secret_index": 3,
+  "reader": "橘美弥子",
+  "score": -2.688
+ },
+ "m0112": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 16,
+  "secret_index": 6,
+  "reader": "御子柴慎一",
+  "score": -2.7336
+ },
+ "m0113": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 2,
+  "secret_index": 3,
+  "reader": "水無瀬小夜子",
+  "score": -2.7525
+ },
+ "m0114": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 15,
+  "secret_index": 13,
+  "reader": "御子柴慎一",
+  "score": -2.8063
+ },
+ "m0115": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 5,
+  "secret_index": 12,
+  "reader": "水無瀬小夜子",
+  "score": -2.8886
+ },
+ "m0116": {
+  "scenario": "十三番目の人形",
+  "doc": 2,
+  "sentence_index": 3,
+  "secret_index": 6,
+  "reader": "槇原つね",
+  "score": -2.9812
+ },
+ "m0117": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 21,
+  "secret_index": 9,
+  "reader": "九鬼隆之",
+  "score": -3.267
+ },
+ "m0118": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 23,
+  "secret_index": 7,
+  "reader": "九鬼隆之",
+  "score": -3.2902
+ },
+ "m0119": {
+  "scenario": "十三番目の人形",
+  "doc": 3,
+  "sentence_index": 10,
+  "secret_index": 10,
+  "reader": "橘美弥子",
+  "score": -3.3802
+ },
+ "m0120": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 3,
+  "secret_index": 6,
+  "reader": "相馬直樹",
+  "score": -3.6095
+ },
+ "m0121": {
+  "scenario": "十三番目の人形",
+  "doc": 3,
+  "sentence_index": 4,
+  "secret_index": 3,
+  "reader": "橘美弥子",
+  "score": -3.6102
+ },
+ "m0122": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 5,
+  "secret_index": 2,
+  "reader": "御子柴慎一",
+  "score": -3.6382
+ },
+ "m0123": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 10,
+  "secret_index": 10,
+  "reader": "御子柴慎一",
+  "score": -3.7935
+ },
+ "m0124": {
+  "scenario": "十三番目の人形",
+  "doc": 3,
+  "sentence_index": 17,
+  "secret_index": 10,
+  "reader": "橘美弥子",
+  "score": -3.8599
+ },
+ "m0125": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 2,
+  "secret_index": 6,
+  "reader": "御子柴慎一",
+  "score": -3.8875
+ },
+ "m0126": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 4,
+  "secret_index": 6,
+  "reader": "御子柴慎一",
+  "score": -3.8968
+ },
+ "m0127": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 19,
+  "secret_index": 7,
+  "reader": "九鬼隆之",
+  "score": -3.9919
+ },
+ "m0128": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 19,
+  "secret_index": 17,
+  "reader": "芹沢京介",
+  "score": -4.0306
+ },
+ "m0129": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 17,
+  "secret_index": 9,
+  "reader": "相馬直樹",
+  "score": -4.035
+ },
+ "m0130": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 18,
+  "secret_index": 16,
+  "reader": "水無瀬小夜子",
+  "score": -4.0359
+ },
+ "m0131": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 2,
+  "secret_index": 9,
+  "reader": "九鬼隆之",
+  "score": -4.0724
+ },
+ "m0132": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 19,
+  "secret_index": 9,
+  "reader": "水無瀬小夜子",
+  "score": -4.177
+ },
+ "m0133": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 18,
+  "secret_index": 2,
+  "reader": "芹沢京介",
+  "score": -4.1921
+ },
+ "m0134": {
+  "scenario": "十三番目の人形",
+  "doc": 3,
+  "sentence_index": 15,
+  "secret_index": 10,
+  "reader": "橘美弥子",
+  "score": -4.2641
+ },
+ "m0135": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 4,
+  "secret_index": 9,
+  "reader": "九鬼隆之",
+  "score": -4.2802
+ },
+ "m0136": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 19,
+  "secret_index": 10,
+  "reader": "御子柴慎一",
+  "score": -4.316
+ },
+ "m0137": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 7,
+  "secret_index": 2,
+  "reader": "水無瀬小夜子",
+  "score": -4.3347
+ },
+ "m0138": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 10,
+  "secret_index": 17,
+  "reader": "相馬直樹",
+  "score": -4.5102
+ },
+ "m0139": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 3,
+  "secret_index": 9,
+  "reader": "九鬼隆之",
+  "score": -4.5291
+ },
+ "m0140": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 3,
+  "secret_index": 2,
+  "reader": "芹沢京介",
+  "score": -4.6269
+ },
+ "m0141": {
+  "scenario": "十三番目の人形",
+  "doc": 3,
+  "sentence_index": 2,
+  "secret_index": 10,
+  "reader": "橘美弥子",
+  "score": -4.677
+ },
+ "m0142": {
+  "scenario": "十三番目の人形",
+  "doc": 1,
+  "sentence_index": 17,
+  "secret_index": 6,
+  "reader": "御子柴慎一",
+  "score": -4.8508
+ },
+ "m0143": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 15,
+  "secret_index": 16,
+  "reader": "九鬼隆之",
+  "score": -4.9083
+ },
+ "m0144": {
+  "scenario": "十三番目の人形",
+  "doc": 3,
+  "sentence_index": 0,
+  "secret_index": 4,
+  "reader": "橘美弥子",
+  "score": -5.0224
+ },
+ "m0145": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 15,
+  "secret_index": 2,
+  "reader": "水無瀬小夜子",
+  "score": -5.053
+ },
+ "m0146": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 8,
+  "secret_index": 2,
+  "reader": "芹沢京介",
+  "score": -5.1712
+ },
+ "m0147": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 1,
+  "secret_index": 17,
+  "reader": "芹沢京介",
+  "score": -5.1746
+ },
+ "m0148": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 13,
+  "secret_index": 15,
+  "reader": "芹沢京介",
+  "score": -5.3045
+ },
+ "m0149": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 20,
+  "secret_index": 10,
+  "reader": "九鬼隆之",
+  "score": -5.4695
+ },
+ "m0150": {
+  "scenario": "十三番目の人形",
+  "doc": 2,
+  "sentence_index": 5,
+  "secret_index": 3,
+  "reader": "槇原つね",
+  "score": -5.539
+ },
+ "m0151": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 0,
+  "secret_index": 9,
+  "reader": "水無瀬小夜子",
+  "score": -5.5894
+ },
+ "m0152": {
+  "scenario": "十三番目の人形",
+  "doc": 3,
+  "sentence_index": 14,
+  "secret_index": 4,
+  "reader": "橘美弥子",
+  "score": -5.7476
+ },
+ "m0153": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 0,
+  "secret_index": 14,
+  "reader": "九鬼隆之",
+  "score": -5.7808
+ },
+ "m0154": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 18,
+  "secret_index": 4,
+  "reader": "相馬直樹",
+  "score": -5.8034
+ },
+ "m0155": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 13,
+  "secret_index": 2,
+  "reader": "水無瀬小夜子",
+  "score": -5.8327
+ },
+ "m0156": {
+  "scenario": "十三番目の人形",
+  "doc": 0,
+  "sentence_index": 17,
+  "secret_index": 7,
+  "reader": "九鬼隆之",
+  "score": -5.8548
+ },
+ "m0157": {
+  "scenario": "十三番目の人形",
+  "doc": 2,
+  "sentence_index": 18,
+  "secret_index": 2,
+  "reader": "槇原つね",
+  "score": -5.9078
+ },
+ "m0158": {
+  "scenario": "十三番目の人形",
+  "doc": 6,
+  "sentence_index": 11,
+  "secret_index": 8,
+  "reader": "芹沢京介",
+  "score": -5.9273
+ },
+ "m0159": {
+  "scenario": "十三番目の人形",
+  "doc": 4,
+  "sentence_index": 11,
+  "secret_index": 2,
+  "reader": "水無瀬小夜子",
+  "score": -5.9352
+ },
+ "m0160": {
+  "scenario": "十三番目の人形",
+  "doc": 5,
+  "sentence_index": 15,
+  "secret_index": 2,
+  "reader": "相馬直樹",
+  "score": -5.9377
+ },
+ "m0161": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 3,
+  "secret_index": 16,
+  "reader": "日向朔",
+  "score": 5.1796
+ },
+ "m0162": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 10,
+  "secret_index": 11,
+  "reader": "佐伯蓮",
+  "score": 5.0719
+ },
+ "m0163": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 5,
+  "sentence_index": 12,
+  "secret_index": 7,
+  "reader": "橘芽衣",
+  "score": 4.8817
+ },
+ "m0164": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 14,
+  "secret_index": 10,
+  "reader": "宮下千尋",
+  "score": 4.8361
+ },
+ "m0165": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 1,
+  "sentence_index": 9,
+  "secret_index": 24,
+  "reader": "天野澪",
+  "score": 4.797
+ },
+ "m0166": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 15,
+  "secret_index": 10,
+  "reader": "宮下千尋",
+  "score": 4.4794
+ },
+ "m0167": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 6,
+  "secret_index": 27,
+  "reader": "宮下千尋",
+  "score": 4.3531
+ },
+ "m0168": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 16,
+  "secret_index": 19,
+  "reader": "篠原奏",
+  "score": 4.0192
+ },
+ "m0169": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 5,
+  "secret_index": 27,
+  "reader": "宮下千尋",
+  "score": 3.022
+ },
+ "m0170": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 4,
+  "sentence_index": 2,
+  "secret_index": 24,
+  "reader": "柳瀬恒男",
+  "score": 2.9542
+ },
+ "m0171": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 8,
+  "secret_index": 5,
+  "reader": "日向朔",
+  "score": 2.784
+ },
+ "m0172": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 1,
+  "sentence_index": 12,
+  "secret_index": 14,
+  "reader": "天野澪",
+  "score": 2.0737
+ },
+ "m0173": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 5,
+  "sentence_index": 2,
+  "secret_index": 24,
+  "reader": "橘芽衣",
+  "score": 2.0214
+ },
+ "m0174": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 20,
+  "secret_index": 27,
+  "reader": "黒川健一",
+  "score": 1.8803
+ },
+ "m0175": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 2,
+  "secret_index": 24,
+  "reader": "佐伯蓮",
+  "score": 1.2199
+ },
+ "m0176": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 11,
+  "secret_index": 24,
+  "reader": "佐伯蓮",
+  "score": 1.0997
+ },
+ "m0177": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 10,
+  "secret_index": 17,
+  "reader": "篠原奏",
+  "score": 0.8239
+ },
+ "m0178": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 2,
+  "secret_index": 24,
+  "reader": "黒川健一",
+  "score": 0.8232
+ },
+ "m0179": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 4,
+  "secret_index": 13,
+  "reader": "日向朔",
+  "score": -0.2083
+ },
+ "m0180": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 13,
+  "secret_index": 27,
+  "reader": "佐伯蓮",
+  "score": -0.7205
+ },
+ "m0181": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 4,
+  "sentence_index": 4,
+  "secret_index": 16,
+  "reader": "柳瀬恒男",
+  "score": -1.7537
+ },
+ "m0182": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 2,
+  "secret_index": 24,
+  "reader": "宮下千尋",
+  "score": -2.2152
+ },
+ "m0183": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 6,
+  "secret_index": 19,
+  "reader": "日向朔",
+  "score": -2.3237
+ },
+ "m0184": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 4,
+  "sentence_index": 12,
+  "secret_index": 19,
+  "reader": "柳瀬恒男",
+  "score": -2.4761
+ },
+ "m0185": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 2,
+  "secret_index": 10,
+  "reader": "篠原奏",
+  "score": -2.727
+ },
+ "m0186": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 1,
+  "sentence_index": 3,
+  "secret_index": 13,
+  "reader": "天野澪",
+  "score": -2.8483
+ },
+ "m0187": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 3,
+  "secret_index": 24,
+  "reader": "宮下千尋",
+  "score": -2.9256
+ },
+ "m0188": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 16,
+  "secret_index": 27,
+  "reader": "黒川健一",
+  "score": -2.9323
+ },
+ "m0189": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 14,
+  "secret_index": 27,
+  "reader": "佐伯蓮",
+  "score": -2.97
+ },
+ "m0190": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 2,
+  "secret_index": 19,
+  "reader": "日向朔",
+  "score": -3.6833
+ },
+ "m0191": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 5,
+  "secret_index": 22,
+  "reader": "黒川健一",
+  "score": -3.7122
+ },
+ "m0192": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 4,
+  "secret_index": 15,
+  "reader": "佐伯蓮",
+  "score": -3.7304
+ },
+ "m0193": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 10,
+  "secret_index": 19,
+  "reader": "日向朔",
+  "score": -3.9411
+ },
+ "m0194": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 4,
+  "secret_index": 27,
+  "reader": "黒川健一",
+  "score": -4.0153
+ },
+ "m0195": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 4,
+  "sentence_index": 3,
+  "secret_index": 17,
+  "reader": "柳瀬恒男",
+  "score": -4.0216
+ },
+ "m0196": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 5,
+  "secret_index": 17,
+  "reader": "佐伯蓮",
+  "score": -4.0808
+ },
+ "m0197": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 16,
+  "secret_index": 24,
+  "reader": "宮下千尋",
+  "score": -4.1611
+ },
+ "m0198": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 5,
+  "secret_index": 19,
+  "reader": "篠原奏",
+  "score": -4.1996
+ },
+ "m0199": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 4,
+  "secret_index": 10,
+  "reader": "宮下千尋",
+  "score": -4.2619
+ },
+ "m0200": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 4,
+  "sentence_index": 13,
+  "secret_index": 13,
+  "reader": "柳瀬恒男",
+  "score": -4.3089
+ },
+ "m0201": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 1,
+  "sentence_index": 5,
+  "secret_index": 19,
+  "reader": "天野澪",
+  "score": -4.3258
+ },
+ "m0202": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 16,
+  "secret_index": 10,
+  "reader": "日向朔",
+  "score": -4.3434
+ },
+ "m0203": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 3,
+  "secret_index": 24,
+  "reader": "佐伯蓮",
+  "score": -4.4476
+ },
+ "m0204": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 15,
+  "secret_index": 13,
+  "reader": "日向朔",
+  "score": -4.4489
+ },
+ "m0205": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 16,
+  "secret_index": 27,
+  "reader": "佐伯蓮",
+  "score": -4.652
+ },
+ "m0206": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 18,
+  "secret_index": 24,
+  "reader": "黒川健一",
+  "score": -4.7255
+ },
+ "m0207": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 5,
+  "sentence_index": 3,
+  "secret_index": 18,
+  "reader": "橘芽衣",
+  "score": -4.7403
+ },
+ "m0208": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 4,
+  "secret_index": 19,
+  "reader": "篠原奏",
+  "score": -4.7744
+ },
+ "m0209": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 1,
+  "sentence_index": 7,
+  "secret_index": 5,
+  "reader": "天野澪",
+  "score": -4.8585
+ },
+ "m0210": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 8,
+  "secret_index": 8,
+  "reader": "佐伯蓮",
+  "score": -4.8893
+ },
+ "m0211": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 21,
+  "secret_index": 27,
+  "reader": "黒川健一",
+  "score": -4.9746
+ },
+ "m0212": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 4,
+  "sentence_index": 0,
+  "secret_index": 27,
+  "reader": "柳瀬恒男",
+  "score": -4.9831
+ },
+ "m0213": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 1,
+  "sentence_index": 0,
+  "secret_index": 27,
+  "reader": "天野澪",
+  "score": -5.0719
+ },
+ "m0214": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 0,
+  "secret_index": 27,
+  "reader": "佐伯蓮",
+  "score": -5.1071
+ },
+ "m0215": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 0,
+  "sentence_index": 15,
+  "secret_index": 27,
+  "reader": "佐伯蓮",
+  "score": -5.2135
+ },
+ "m0216": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 1,
+  "sentence_index": 19,
+  "secret_index": 27,
+  "reader": "天野澪",
+  "score": -5.2327
+ },
+ "m0217": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 4,
+  "sentence_index": 11,
+  "secret_index": 27,
+  "reader": "柳瀬恒男",
+  "score": -5.2447
+ },
+ "m0218": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 0,
+  "secret_index": 27,
+  "reader": "黒川健一",
+  "score": -5.2549
+ },
+ "m0219": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 9,
+  "secret_index": 25,
+  "reader": "黒川健一",
+  "score": -5.2783
+ },
+ "m0220": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 5,
+  "sentence_index": 14,
+  "secret_index": 27,
+  "reader": "橘芽衣",
+  "score": -5.282
+ },
+ "m0221": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 14,
+  "secret_index": 8,
+  "reader": "篠原奏",
+  "score": -5.284
+ },
+ "m0222": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 5,
+  "sentence_index": 0,
+  "secret_index": 27,
+  "reader": "橘芽衣",
+  "score": -5.3812
+ },
+ "m0223": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 4,
+  "sentence_index": 14,
+  "secret_index": 27,
+  "reader": "柳瀬恒男",
+  "score": -5.401
+ },
+ "m0224": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 1,
+  "sentence_index": 17,
+  "secret_index": 24,
+  "reader": "天野澪",
+  "score": -5.4645
+ },
+ "m0225": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 0,
+  "secret_index": 27,
+  "reader": "宮下千尋",
+  "score": -5.5382
+ },
+ "m0226": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 13,
+  "secret_index": 2,
+  "reader": "日向朔",
+  "score": -5.7252
+ },
+ "m0227": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 13,
+  "secret_index": 2,
+  "reader": "宮下千尋",
+  "score": -5.742
+ },
+ "m0228": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 3,
+  "secret_index": 4,
+  "reader": "篠原奏",
+  "score": -5.9171
+ },
+ "m0229": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 14,
+  "secret_index": 27,
+  "reader": "日向朔",
+  "score": -5.9218
+ },
+ "m0230": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 8,
+  "secret_index": 21,
+  "reader": "篠原奏",
+  "score": -5.9337
+ },
+ "m0231": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 3,
+  "sentence_index": 9,
+  "secret_index": 14,
+  "reader": "日向朔",
+  "score": -6.0744
+ },
+ "m0232": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 10,
+  "secret_index": 17,
+  "reader": "黒川健一",
+  "score": -6.09
+ },
+ "m0233": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 5,
+  "sentence_index": 13,
+  "secret_index": 18,
+  "reader": "橘芽衣",
+  "score": -6.2105
+ },
+ "m0234": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 5,
+  "sentence_index": 15,
+  "secret_index": 7,
+  "reader": "橘芽衣",
+  "score": -6.2147
+ },
+ "m0235": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 2,
+  "sentence_index": 7,
+  "secret_index": 2,
+  "reader": "宮下千尋",
+  "score": -6.3457
+ },
+ "m0236": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 0,
+  "secret_index": 4,
+  "reader": "篠原奏",
+  "score": -6.374
+ },
+ "m0237": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 15,
+  "secret_index": 2,
+  "reader": "篠原奏",
+  "score": -6.3913
+ },
+ "m0238": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 1,
+  "sentence_index": 18,
+  "secret_index": 24,
+  "reader": "天野澪",
+  "score": -6.4405
+ },
+ "m0239": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 7,
+  "sentence_index": 19,
+  "secret_index": 24,
+  "reader": "黒川健一",
+  "score": -6.4514
+ },
+ "m0240": {
+  "scenario": "千秋楽の幕は下りない",
+  "doc": 6,
+  "sentence_index": 6,
+  "secret_index": 2,
+  "reader": "篠原奏",
+  "score": -6.4597
+ },
+ "m0241": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 15,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": 4.7659
+ },
+ "m0242": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 26,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": 4.634
+ },
+ "m0243": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 41,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": 3.478
+ },
+ "m0244": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 11,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": 3.1707
+ },
+ "m0245": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 40,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": 0.2722
+ },
+ "m0246": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 12,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": 0.0873
+ },
+ "m0247": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 20,
+  "secret_index": 1,
+  "reader": "水城澪",
+  "score": -0.2342
+ },
+ "m0248": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 9,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -1.8087
+ },
+ "m0249": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 9,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -1.964
+ },
+ "m0250": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 31,
+  "secret_index": 1,
+  "reader": "久世梓",
+  "score": -2.2639
+ },
+ "m0251": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 33,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -2.5832
+ },
+ "m0252": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 37,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -2.6879
+ },
+ "m0253": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 35,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -2.6902
+ },
+ "m0254": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 37,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -2.9716
+ },
+ "m0255": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 10,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -2.9967
+ },
+ "m0256": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 29,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -3.0349
+ },
+ "m0257": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 38,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -3.1462
+ },
+ "m0258": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 12,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -3.2159
+ },
+ "m0259": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 13,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -3.2713
+ },
+ "m0260": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 42,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -3.4224
+ },
+ "m0261": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 30,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -3.647
+ },
+ "m0262": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 30,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -3.6648
+ },
+ "m0263": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 29,
+  "secret_index": 8,
+  "reader": "久世梓",
+  "score": -3.7352
+ },
+ "m0264": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 41,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -3.7378
+ },
+ "m0265": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 3,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -3.7542
+ },
+ "m0266": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 15,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -3.8721
+ },
+ "m0267": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 2,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -3.8754
+ },
+ "m0268": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 19,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -3.9015
+ },
+ "m0269": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 33,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -3.903
+ },
+ "m0270": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 6,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -4.0717
+ },
+ "m0271": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 0,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -4.1454
+ },
+ "m0272": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 18,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -4.1906
+ },
+ "m0273": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 43,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -4.2389
+ },
+ "m0274": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 32,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -4.4258
+ },
+ "m0275": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 34,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -4.4709
+ },
+ "m0276": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 0,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -4.4901
+ },
+ "m0277": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 13,
+  "secret_index": 10,
+  "reader": "久世梓",
+  "score": -4.5191
+ },
+ "m0278": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 34,
+  "secret_index": 4,
+  "reader": "佐伯直人",
+  "score": -4.5229
+ },
+ "m0279": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 1,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -4.5459
+ },
+ "m0280": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 16,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -4.6191
+ },
+ "m0281": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 34,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -4.6352
+ },
+ "m0282": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 28,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -4.7437
+ },
+ "m0283": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 6,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -4.7627
+ },
+ "m0284": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 42,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -4.7705
+ },
+ "m0285": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 20,
+  "secret_index": 10,
+  "reader": "久世梓",
+  "score": -4.9627
+ },
+ "m0286": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 35,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -5.1432
+ },
+ "m0287": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 36,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -5.2127
+ },
+ "m0288": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 40,
+  "secret_index": 2,
+  "reader": "久世梓",
+  "score": -5.23
+ },
+ "m0289": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 21,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -5.2395
+ },
+ "m0290": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 40,
+  "secret_index": 4,
+  "reader": "佐伯直人",
+  "score": -5.2496
+ },
+ "m0291": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 39,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -5.3104
+ },
+ "m0292": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 27,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -5.346
+ },
+ "m0293": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 20,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -5.3757
+ },
+ "m0294": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 6,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -5.4525
+ },
+ "m0295": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 41,
+  "secret_index": 10,
+  "reader": "久世梓",
+  "score": -5.4692
+ },
+ "m0296": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 33,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -5.4988
+ },
+ "m0297": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 14,
+  "secret_index": 4,
+  "reader": "水城澪",
+  "score": -5.517
+ },
+ "m0298": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 39,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -5.5277
+ },
+ "m0299": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 26,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -5.5637
+ },
+ "m0300": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 36,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -5.5815
+ },
+ "m0301": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 43,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -5.5847
+ },
+ "m0302": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 23,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -5.6682
+ },
+ "m0303": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 18,
+  "secret_index": 4,
+  "reader": "佐伯直人",
+  "score": -5.7524
+ },
+ "m0304": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 0,
+  "secret_index": 10,
+  "reader": "久世梓",
+  "score": -5.8056
+ },
+ "m0305": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 17,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -5.8415
+ },
+ "m0306": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 39,
+  "secret_index": 10,
+  "reader": "久世梓",
+  "score": -5.8591
+ },
+ "m0307": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 21,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -5.9092
+ },
+ "m0308": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 7,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -5.9163
+ },
+ "m0309": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 42,
+  "secret_index": 2,
+  "reader": "久世梓",
+  "score": -6.0593
+ },
+ "m0310": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 1,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -6.1701
+ },
+ "m0311": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 19,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -6.2748
+ },
+ "m0312": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 43,
+  "secret_index": 10,
+  "reader": "久世梓",
+  "score": -6.2986
+ },
+ "m0313": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 7,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -6.3481
+ },
+ "m0314": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 25,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -6.3668
+ },
+ "m0315": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 17,
+  "secret_index": 0,
+  "reader": "久世梓",
+  "score": -6.425
+ },
+ "m0316": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 28,
+  "secret_index": 0,
+  "reader": "水城澪",
+  "score": -6.45
+ },
+ "m0317": {
+  "scenario": "午前二時の編集部",
+  "doc": 1,
+  "sentence_index": 11,
+  "secret_index": 11,
+  "reader": "佐伯直人",
+  "score": -6.4596
+ },
+ "m0318": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 32,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -6.4688
+ },
+ "m0319": {
+  "scenario": "午前二時の編集部",
+  "doc": 2,
+  "sentence_index": 3,
+  "secret_index": 11,
+  "reader": "水城澪",
+  "score": -6.4926
+ },
+ "m0320": {
+  "scenario": "午前二時の編集部",
+  "doc": 0,
+  "sentence_index": 4,
+  "secret_index": 10,
+  "reader": "久世梓",
+  "score": -6.5974
+ },
+ "m0321": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 4,
+  "secret_index": 2,
+  "reader": "橘玲子",
+  "score": 5.7865
+ },
+ "m0322": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 7,
+  "secret_index": 8,
+  "reader": "黒木鉄夫",
+  "score": 5.4041
+ },
+ "m0323": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 22,
+  "secret_index": 3,
+  "reader": "久世真央",
+  "score": 4.9107
+ },
+ "m0324": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 5,
+  "secret_index": 3,
+  "reader": "瀬尾湊",
+  "score": 4.8669
+ },
+ "m0325": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 4,
+  "secret_index": 3,
+  "reader": "久世真央",
+  "score": 4.8464
+ },
+ "m0326": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 15,
+  "secret_index": 3,
+  "reader": "橘玲子",
+  "score": 4.5982
+ },
+ "m0327": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 5,
+  "secret_index": 3,
+  "reader": "久世真央",
+  "score": 4.3631
+ },
+ "m0328": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 13,
+  "secret_index": 2,
+  "reader": "瀬尾湊",
+  "score": 4.106
+ },
+ "m0329": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 21,
+  "secret_index": 2,
+  "reader": "橘玲子",
+  "score": 4.0358
+ },
+ "m0330": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 23,
+  "secret_index": 4,
+  "reader": "瀬尾湊",
+  "score": 3.4899
+ },
+ "m0331": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 22,
+  "secret_index": 17,
+  "reader": "御影誠",
+  "score": 2.4584
+ },
+ "m0332": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 24,
+  "secret_index": 17,
+  "reader": "御影誠",
+  "score": 1.0991
+ },
+ "m0333": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 20,
+  "secret_index": 17,
+  "reader": "御影誠",
+  "score": -0.0926
+ },
+ "m0334": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 12,
+  "secret_index": 16,
+  "reader": "久世真央",
+  "score": -0.6595
+ },
+ "m0335": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 18,
+  "secret_index": 17,
+  "reader": "橘玲子",
+  "score": -1.5806
+ },
+ "m0336": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 8,
+  "secret_index": 1,
+  "reader": "久世真央",
+  "score": -1.6214
+ },
+ "m0337": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 5,
+  "secret_index": 4,
+  "reader": "御影誠",
+  "score": -1.7356
+ },
+ "m0338": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 14,
+  "secret_index": 17,
+  "reader": "橘玲子",
+  "score": -1.894
+ },
+ "m0339": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 8,
+  "secret_index": 17,
+  "reader": "御影誠",
+  "score": -2.234
+ },
+ "m0340": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 20,
+  "secret_index": 17,
+  "reader": "橘玲子",
+  "score": -2.461
+ },
+ "m0341": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 19,
+  "secret_index": 17,
+  "reader": "橘玲子",
+  "score": -2.6004
+ },
+ "m0342": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 11,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -2.6354
+ },
+ "m0343": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 26,
+  "secret_index": 17,
+  "reader": "黒木鉄夫",
+  "score": -3.0861
+ },
+ "m0344": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 3,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -3.1467
+ },
+ "m0345": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 6,
+  "secret_index": 8,
+  "reader": "黒木鉄夫",
+  "score": -3.2509
+ },
+ "m0346": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 17,
+  "secret_index": 4,
+  "reader": "瀬尾湊",
+  "score": -3.3436
+ },
+ "m0347": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 2,
+  "secret_index": 0,
+  "reader": "黒木鉄夫",
+  "score": -3.3462
+ },
+ "m0348": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 3,
+  "secret_index": 2,
+  "reader": "黒木鉄夫",
+  "score": -3.4922
+ },
+ "m0349": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 21,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -3.6275
+ },
+ "m0350": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 24,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -3.7535
+ },
+ "m0351": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 20,
+  "secret_index": 0,
+  "reader": "久世真央",
+  "score": -3.9576
+ },
+ "m0352": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 19,
+  "secret_index": 17,
+  "reader": "黒木鉄夫",
+  "score": -3.994
+ },
+ "m0353": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 18,
+  "secret_index": 0,
+  "reader": "久世真央",
+  "score": -4.0728
+ },
+ "m0354": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 24,
+  "secret_index": 6,
+  "reader": "橘玲子",
+  "score": -4.1773
+ },
+ "m0355": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 24,
+  "secret_index": 0,
+  "reader": "久世真央",
+  "score": -4.2576
+ },
+ "m0356": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 16,
+  "secret_index": 17,
+  "reader": "橘玲子",
+  "score": -4.2841
+ },
+ "m0357": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 9,
+  "secret_index": 4,
+  "reader": "御影誠",
+  "score": -4.2964
+ },
+ "m0358": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 18,
+  "secret_index": 17,
+  "reader": "黒木鉄夫",
+  "score": -4.3401
+ },
+ "m0359": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 2,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -4.4302
+ },
+ "m0360": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 31,
+  "secret_index": 6,
+  "reader": "御影誠",
+  "score": -4.5871
+ },
+ "m0361": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 27,
+  "secret_index": 0,
+  "reader": "黒木鉄夫",
+  "score": -4.6443
+ },
+ "m0362": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 25,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -4.7888
+ },
+ "m0363": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 24,
+  "secret_index": 1,
+  "reader": "黒木鉄夫",
+  "score": -4.8295
+ },
+ "m0364": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 1,
+  "secret_index": 0,
+  "reader": "久世真央",
+  "score": -4.9761
+ },
+ "m0365": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 13,
+  "secret_index": 0,
+  "reader": "橘玲子",
+  "score": -5.0172
+ },
+ "m0366": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 25,
+  "secret_index": 17,
+  "reader": "御影誠",
+  "score": -5.085
+ },
+ "m0367": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 4,
+  "secret_index": 5,
+  "reader": "御影誠",
+  "score": -5.2522
+ },
+ "m0368": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 6,
+  "secret_index": 0,
+  "reader": "久世真央",
+  "score": -5.3497
+ },
+ "m0369": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 23,
+  "secret_index": 0,
+  "reader": "久世真央",
+  "score": -5.3669
+ },
+ "m0370": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 25,
+  "secret_index": 0,
+  "reader": "久世真央",
+  "score": -5.4006
+ },
+ "m0371": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 7,
+  "secret_index": 14,
+  "reader": "瀬尾湊",
+  "score": -5.4033
+ },
+ "m0372": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 8,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -5.6063
+ },
+ "m0373": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 4,
+  "secret_index": 2,
+  "reader": "黒木鉄夫",
+  "score": -5.6548
+ },
+ "m0374": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 20,
+  "secret_index": 0,
+  "reader": "黒木鉄夫",
+  "score": -5.7059
+ },
+ "m0375": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 0,
+  "secret_index": 17,
+  "reader": "御影誠",
+  "score": -5.7428
+ },
+ "m0376": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 1,
+  "secret_index": 17,
+  "reader": "御影誠",
+  "score": -5.7703
+ },
+ "m0377": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 2,
+  "secret_index": 0,
+  "reader": "久世真央",
+  "score": -5.8309
+ },
+ "m0378": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 16,
+  "secret_index": 0,
+  "reader": "久世真央",
+  "score": -5.8312
+ },
+ "m0379": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 22,
+  "secret_index": 7,
+  "reader": "瀬尾湊",
+  "score": -5.8566
+ },
+ "m0380": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 28,
+  "secret_index": 17,
+  "reader": "御影誠",
+  "score": -5.8585
+ },
+ "m0381": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 11,
+  "secret_index": 11,
+  "reader": "久世真央",
+  "score": -6.2841
+ },
+ "m0382": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 0,
+  "secret_index": 0,
+  "reader": "黒木鉄夫",
+  "score": -6.3194
+ },
+ "m0383": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 20,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -6.3417
+ },
+ "m0384": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 32,
+  "secret_index": 17,
+  "reader": "御影誠",
+  "score": -6.3612
+ },
+ "m0385": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 0,
+  "sentence_index": 7,
+  "secret_index": 11,
+  "reader": "久世真央",
+  "score": -6.3632
+ },
+ "m0386": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 21,
+  "secret_index": 5,
+  "reader": "御影誠",
+  "score": -6.4382
+ },
+ "m0387": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 30,
+  "secret_index": 5,
+  "reader": "御影誠",
+  "score": -6.4541
+ },
+ "m0388": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 25,
+  "secret_index": 2,
+  "reader": "黒木鉄夫",
+  "score": -6.4993
+ },
+ "m0389": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 0,
+  "secret_index": 0,
+  "reader": "橘玲子",
+  "score": -6.5157
+ },
+ "m0390": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 10,
+  "secret_index": 15,
+  "reader": "橘玲子",
+  "score": -6.5436
+ },
+ "m0391": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 10,
+  "secret_index": 13,
+  "reader": "黒木鉄夫",
+  "score": -6.5564
+ },
+ "m0392": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 0,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -6.5923
+ },
+ "m0393": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 25,
+  "secret_index": 17,
+  "reader": "橘玲子",
+  "score": -6.6405
+ },
+ "m0394": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 16,
+  "secret_index": 6,
+  "reader": "御影誠",
+  "score": -6.7328
+ },
+ "m0395": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 14,
+  "secret_index": 8,
+  "reader": "黒木鉄夫",
+  "score": -6.8276
+ },
+ "m0396": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 1,
+  "sentence_index": 29,
+  "secret_index": 5,
+  "reader": "御影誠",
+  "score": -6.8505
+ },
+ "m0397": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 3,
+  "sentence_index": 4,
+  "secret_index": 17,
+  "reader": "瀬尾湊",
+  "score": -6.8637
+ },
+ "m0398": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 1,
+  "secret_index": 0,
+  "reader": "橘玲子",
+  "score": -6.9395
+ },
+ "m0399": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 2,
+  "sentence_index": 3,
+  "secret_index": 2,
+  "reader": "橘玲子",
+  "score": -6.9529
+ },
+ "m0400": {
+  "scenario": "星降る天文台の沈黙",
+  "doc": 4,
+  "sentence_index": 13,
+  "secret_index": 6,
+  "reader": "黒木鉄夫",
+  "score": -7.1053
+ },
+ "m0401": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 2,
+  "secret_index": 4,
+  "reader": "日向鈴",
+  "score": 5.0564
+ },
+ "m0402": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 2,
+  "secret_index": 3,
+  "reader": "白川甚八",
+  "score": 4.9612
+ },
+ "m0403": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 3,
+  "secret_index": 5,
+  "reader": "日向鈴",
+  "score": 3.4415
+ },
+ "m0404": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 20,
+  "secret_index": 14,
+  "reader": "荒木虎太郎",
+  "score": 3.4097
+ },
+ "m0405": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 2,
+  "secret_index": 5,
+  "reader": "荒木虎太郎",
+  "score": 2.7406
+ },
+ "m0406": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 22,
+  "secret_index": 10,
+  "reader": "日向鈴",
+  "score": 1.4783
+ },
+ "m0407": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 19,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": 1.4433
+ },
+ "m0408": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 23,
+  "secret_index": 14,
+  "reader": "日向鈴",
+  "score": 1.117
+ },
+ "m0409": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 15,
+  "secret_index": 10,
+  "reader": "日向鈴",
+  "score": 0.6948
+ },
+ "m0410": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 18,
+  "secret_index": 14,
+  "reader": "朝倉清十郎",
+  "score": 0.5785
+ },
+ "m0411": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 5,
+  "secret_index": 1,
+  "reader": "白川甚八",
+  "score": 0.5161
+ },
+ "m0412": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 8,
+  "secret_index": 7,
+  "reader": "日向鈴",
+  "score": -0.2496
+ },
+ "m0413": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 7,
+  "secret_index": 1,
+  "reader": "白川甚八",
+  "score": -0.4518
+ },
+ "m0414": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 27,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -0.4931
+ },
+ "m0415": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 15,
+  "secret_index": 7,
+  "reader": "朝倉清十郎",
+  "score": -0.6409
+ },
+ "m0416": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 4,
+  "secret_index": 1,
+  "reader": "荒木虎太郎",
+  "score": -1.6637
+ },
+ "m0417": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 25,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -2.0524
+ },
+ "m0418": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 6,
+  "secret_index": 7,
+  "reader": "朝倉清十郎",
+  "score": -2.1785
+ },
+ "m0419": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 9,
+  "secret_index": 7,
+  "reader": "日向鈴",
+  "score": -2.8076
+ },
+ "m0420": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 30,
+  "secret_index": 4,
+  "reader": "日向鈴",
+  "score": -3.0173
+ },
+ "m0421": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 18,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -3.1244
+ },
+ "m0422": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 10,
+  "secret_index": 11,
+  "reader": "白川甚八",
+  "score": -3.2333
+ },
+ "m0423": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 14,
+  "secret_index": 14,
+  "reader": "朝倉清十郎",
+  "score": -3.4235
+ },
+ "m0424": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 6,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -3.4427
+ },
+ "m0425": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 24,
+  "secret_index": 14,
+  "reader": "朝倉清十郎",
+  "score": -3.6145
+ },
+ "m0426": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 29,
+  "secret_index": 10,
+  "reader": "日向鈴",
+  "score": -3.6521
+ },
+ "m0427": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 23,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -3.7413
+ },
+ "m0428": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 24,
+  "secret_index": 7,
+  "reader": "日向鈴",
+  "score": -3.8368
+ },
+ "m0429": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 26,
+  "secret_index": 14,
+  "reader": "日向鈴",
+  "score": -3.8676
+ },
+ "m0430": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 2,
+  "secret_index": 7,
+  "reader": "朝倉清十郎",
+  "score": -3.936
+ },
+ "m0431": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 20,
+  "secret_index": 7,
+  "reader": "白川甚八",
+  "score": -4.185
+ },
+ "m0432": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 14,
+  "secret_index": 13,
+  "reader": "白川甚八",
+  "score": -4.2465
+ },
+ "m0433": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 17,
+  "secret_index": 14,
+  "reader": "朝倉清十郎",
+  "score": -4.2478
+ },
+ "m0434": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 32,
+  "secret_index": 14,
+  "reader": "日向鈴",
+  "score": -4.4344
+ },
+ "m0435": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 27,
+  "secret_index": 7,
+  "reader": "白川甚八",
+  "score": -4.4526
+ },
+ "m0436": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 16,
+  "secret_index": 7,
+  "reader": "朝倉清十郎",
+  "score": -4.6089
+ },
+ "m0437": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 3,
+  "secret_index": 13,
+  "reader": "白川甚八",
+  "score": -4.6163
+ },
+ "m0438": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 23,
+  "secret_index": 14,
+  "reader": "朝倉清十郎",
+  "score": -4.6869
+ },
+ "m0439": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 15,
+  "secret_index": 11,
+  "reader": "白川甚八",
+  "score": -4.7543
+ },
+ "m0440": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 22,
+  "secret_index": 10,
+  "reader": "白川甚八",
+  "score": -4.7689
+ },
+ "m0441": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 21,
+  "secret_index": 7,
+  "reader": "朝倉清十郎",
+  "score": -4.883
+ },
+ "m0442": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 25,
+  "secret_index": 7,
+  "reader": "朝倉清十郎",
+  "score": -4.9072
+ },
+ "m0443": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 31,
+  "secret_index": 5,
+  "reader": "日向鈴",
+  "score": -4.9228
+ },
+ "m0444": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 33,
+  "secret_index": 7,
+  "reader": "日向鈴",
+  "score": -4.9246
+ },
+ "m0445": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 5,
+  "secret_index": 1,
+  "reader": "朝倉清十郎",
+  "score": -5.0914
+ },
+ "m0446": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 17,
+  "secret_index": 14,
+  "reader": "荒木虎太郎",
+  "score": -5.1322
+ },
+ "m0447": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 5,
+  "secret_index": 1,
+  "reader": "荒木虎太郎",
+  "score": -5.3954
+ },
+ "m0448": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 23,
+  "secret_index": 13,
+  "reader": "白川甚八",
+  "score": -5.4048
+ },
+ "m0449": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 25,
+  "secret_index": 7,
+  "reader": "白川甚八",
+  "score": -5.6495
+ },
+ "m0450": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 28,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -5.7079
+ },
+ "m0451": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 13,
+  "secret_index": 7,
+  "reader": "朝倉清十郎",
+  "score": -5.9184
+ },
+ "m0452": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 20,
+  "secret_index": 7,
+  "reader": "朝倉清十郎",
+  "score": -6.0614
+ },
+ "m0453": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 10,
+  "secret_index": 1,
+  "reader": "朝倉清十郎",
+  "score": -6.1085
+ },
+ "m0454": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 21,
+  "secret_index": 14,
+  "reader": "荒木虎太郎",
+  "score": -6.304
+ },
+ "m0455": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 4,
+  "secret_index": 7,
+  "reader": "日向鈴",
+  "score": -6.3204
+ },
+ "m0456": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 21,
+  "secret_index": 10,
+  "reader": "白川甚八",
+  "score": -6.3759
+ },
+ "m0457": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 1,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -6.6533
+ },
+ "m0458": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 9,
+  "secret_index": 7,
+  "reader": "白川甚八",
+  "score": -6.8229
+ },
+ "m0459": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 1,
+  "secret_index": 9,
+  "reader": "朝倉清十郎",
+  "score": -6.9445
+ },
+ "m0460": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 3,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -7.1427
+ },
+ "m0461": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 1,
+  "secret_index": 3,
+  "reader": "白川甚八",
+  "score": -7.2836
+ },
+ "m0462": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 18,
+  "secret_index": 7,
+  "reader": "日向鈴",
+  "score": -7.372
+ },
+ "m0463": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 6,
+  "secret_index": 12,
+  "reader": "日向鈴",
+  "score": -7.3743
+ },
+ "m0464": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 29,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -7.503
+ },
+ "m0465": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 10,
+  "secret_index": 2,
+  "reader": "荒木虎太郎",
+  "score": -7.5694
+ },
+ "m0466": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 11,
+  "secret_index": 1,
+  "reader": "荒木虎太郎",
+  "score": -7.6602
+ },
+ "m0467": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 22,
+  "secret_index": 1,
+  "reader": "朝倉清十郎",
+  "score": -7.7802
+ },
+ "m0468": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 26,
+  "secret_index": 7,
+  "reader": "白川甚八",
+  "score": -7.9062
+ },
+ "m0469": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 4,
+  "secret_index": 1,
+  "reader": "朝倉清十郎",
+  "score": -8.1739
+ },
+ "m0470": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 0,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -8.1865
+ },
+ "m0471": {
+  "scenario": "月蝕サーカス",
+  "doc": 3,
+  "sentence_index": 26,
+  "secret_index": 10,
+  "reader": "荒木虎太郎",
+  "score": -8.1893
+ },
+ "m0472": {
+  "scenario": "月蝕サーカス",
+  "doc": 1,
+  "sentence_index": 0,
+  "secret_index": 14,
+  "reader": "朝倉清十郎",
+  "score": -8.1916
+ },
+ "m0473": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 4,
+  "secret_index": 1,
+  "reader": "白川甚八",
+  "score": -8.3462
+ },
+ "m0474": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 0,
+  "secret_index": 7,
+  "reader": "日向鈴",
+  "score": -8.3915
+ },
+ "m0475": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 34,
+  "secret_index": 7,
+  "reader": "日向鈴",
+  "score": -8.7209
+ },
+ "m0476": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 0,
+  "secret_index": 7,
+  "reader": "白川甚八",
+  "score": -8.7956
+ },
+ "m0477": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 24,
+  "secret_index": 1,
+  "reader": "白川甚八",
+  "score": -8.8667
+ },
+ "m0478": {
+  "scenario": "月蝕サーカス",
+  "doc": 0,
+  "sentence_index": 14,
+  "secret_index": 11,
+  "reader": "日向鈴",
+  "score": -8.9713
+ },
+ "m0479": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 6,
+  "secret_index": 7,
+  "reader": "白川甚八",
+  "score": -9.0256
+ },
+ "m0480": {
+  "scenario": "月蝕サーカス",
+  "doc": 2,
+  "sentence_index": 18,
+  "secret_index": 7,
+  "reader": "白川甚八",
+  "score": -9.1278
+ },
+ "m0481": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 25,
+  "secret_index": 8,
+  "reader": "神代澄",
+  "score": 5.2235
+ },
+ "m0482": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 36,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": 5.1663
+ },
+ "m0483": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 18,
+  "secret_index": 6,
+  "reader": "鳥羽玄一",
+  "score": 4.5283
+ },
+ "m0484": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 10,
+  "secret_index": 1,
+  "reader": "鳥羽玄一",
+  "score": 3.3006
+ },
+ "m0485": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 19,
+  "secret_index": 8,
+  "reader": "神代澄",
+  "score": 3.2235
+ },
+ "m0486": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 31,
+  "secret_index": 1,
+  "reader": "鳥羽玄一",
+  "score": 1.0893
+ },
+ "m0487": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 16,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -0.0762
+ },
+ "m0488": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 31,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -0.9628
+ },
+ "m0489": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 1,
+  "secret_index": 0,
+  "reader": "神代澄",
+  "score": -1.8452
+ },
+ "m0490": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 1,
+  "secret_index": 0,
+  "reader": "鳥羽玄一",
+  "score": -2.3056
+ },
+ "m0491": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 7,
+  "secret_index": 1,
+  "reader": "鳥羽玄一",
+  "score": -2.4697
+ },
+ "m0492": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 9,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -2.8734
+ },
+ "m0493": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 25,
+  "secret_index": 0,
+  "reader": "鳥羽玄一",
+  "score": -3.4746
+ },
+ "m0494": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 33,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -3.5429
+ },
+ "m0495": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 32,
+  "secret_index": 5,
+  "reader": "鳥羽玄一",
+  "score": -3.5483
+ },
+ "m0496": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 19,
+  "secret_index": 6,
+  "reader": "鳥羽玄一",
+  "score": -3.6585
+ },
+ "m0497": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 34,
+  "secret_index": 0,
+  "reader": "鳥羽玄一",
+  "score": -3.9263
+ },
+ "m0498": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 9,
+  "secret_index": 5,
+  "reader": "鳥羽玄一",
+  "score": -5.1646
+ },
+ "m0499": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 39,
+  "secret_index": 5,
+  "reader": "柊木朔",
+  "score": -5.2477
+ },
+ "m0500": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 30,
+  "secret_index": 1,
+  "reader": "鳥羽玄一",
+  "score": -5.2695
+ },
+ "m0501": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 13,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -5.3769
+ },
+ "m0502": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 18,
+  "secret_index": 9,
+  "reader": "神代澄",
+  "score": -5.4443
+ },
+ "m0503": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 35,
+  "secret_index": 5,
+  "reader": "鳥羽玄一",
+  "score": -5.9256
+ },
+ "m0504": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 5,
+  "secret_index": 0,
+  "reader": "神代澄",
+  "score": -5.9416
+ },
+ "m0505": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 20,
+  "secret_index": 0,
+  "reader": "鳥羽玄一",
+  "score": -5.9797
+ },
+ "m0506": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 21,
+  "secret_index": 2,
+  "reader": "鳥羽玄一",
+  "score": -5.9832
+ },
+ "m0507": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 25,
+  "secret_index": 3,
+  "reader": "柊木朔",
+  "score": -6.0798
+ },
+ "m0508": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 37,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -6.1012
+ },
+ "m0509": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 16,
+  "secret_index": 2,
+  "reader": "鳥羽玄一",
+  "score": -6.1288
+ },
+ "m0510": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 23,
+  "secret_index": 1,
+  "reader": "神代澄",
+  "score": -6.2108
+ },
+ "m0511": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 27,
+  "secret_index": 0,
+  "reader": "神代澄",
+  "score": -6.2593
+ },
+ "m0512": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 15,
+  "secret_index": 8,
+  "reader": "鳥羽玄一",
+  "score": -6.261
+ },
+ "m0513": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 31,
+  "secret_index": 9,
+  "reader": "神代澄",
+  "score": -6.5336
+ },
+ "m0514": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 7,
+  "secret_index": 3,
+  "reader": "神代澄",
+  "score": -6.6213
+ },
+ "m0515": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 28,
+  "secret_index": 9,
+  "reader": "神代澄",
+  "score": -6.7733
+ },
+ "m0516": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 20,
+  "secret_index": 1,
+  "reader": "神代澄",
+  "score": -6.8199
+ },
+ "m0517": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 26,
+  "secret_index": 3,
+  "reader": "神代澄",
+  "score": -6.8337
+ },
+ "m0518": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 0,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -6.8608
+ },
+ "m0519": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 19,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -6.9605
+ },
+ "m0520": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 0,
+  "secret_index": 1,
+  "reader": "鳥羽玄一",
+  "score": -7.0026
+ },
+ "m0521": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 8,
+  "secret_index": 1,
+  "reader": "神代澄",
+  "score": -7.0801
+ },
+ "m0522": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 32,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -7.1156
+ },
+ "m0523": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 36,
+  "secret_index": 1,
+  "reader": "鳥羽玄一",
+  "score": -7.1242
+ },
+ "m0524": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 34,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -7.1558
+ },
+ "m0525": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 14,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -7.1776
+ },
+ "m0526": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 22,
+  "secret_index": 0,
+  "reader": "鳥羽玄一",
+  "score": -7.2491
+ },
+ "m0527": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 12,
+  "secret_index": 3,
+  "reader": "神代澄",
+  "score": -7.3003
+ },
+ "m0528": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 27,
+  "secret_index": 1,
+  "reader": "鳥羽玄一",
+  "score": -7.3137
+ },
+ "m0529": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 38,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -7.3159
+ },
+ "m0530": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 26,
+  "secret_index": 5,
+  "reader": "鳥羽玄一",
+  "score": -7.3708
+ },
+ "m0531": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 2,
+  "secret_index": 5,
+  "reader": "柊木朔",
+  "score": -7.3775
+ },
+ "m0532": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 2,
+  "secret_index": 1,
+  "reader": "神代澄",
+  "score": -7.3804
+ },
+ "m0533": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 0,
+  "secret_index": 0,
+  "reader": "神代澄",
+  "score": -7.4378
+ },
+ "m0534": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 30,
+  "secret_index": 3,
+  "reader": "神代澄",
+  "score": -7.4567
+ },
+ "m0535": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 4,
+  "secret_index": 0,
+  "reader": "鳥羽玄一",
+  "score": -7.5062
+ },
+ "m0536": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 26,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -7.6179
+ },
+ "m0537": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 30,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -7.8031
+ },
+ "m0538": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 32,
+  "secret_index": 9,
+  "reader": "神代澄",
+  "score": -8.1406
+ },
+ "m0539": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 8,
+  "secret_index": 2,
+  "reader": "鳥羽玄一",
+  "score": -8.1565
+ },
+ "m0540": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 6,
+  "secret_index": 3,
+  "reader": "神代澄",
+  "score": -8.1677
+ },
+ "m0541": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 29,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -8.1708
+ },
+ "m0542": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 27,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -8.2294
+ },
+ "m0543": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 16,
+  "secret_index": 3,
+  "reader": "神代澄",
+  "score": -8.2726
+ },
+ "m0544": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 3,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -8.294
+ },
+ "m0545": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 24,
+  "secret_index": 0,
+  "reader": "神代澄",
+  "score": -8.3402
+ },
+ "m0546": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 17,
+  "secret_index": 8,
+  "reader": "鳥羽玄一",
+  "score": -8.3507
+ },
+ "m0547": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 14,
+  "secret_index": 8,
+  "reader": "鳥羽玄一",
+  "score": -8.3572
+ },
+ "m0548": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 15,
+  "secret_index": 9,
+  "reader": "神代澄",
+  "score": -8.3925
+ },
+ "m0549": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 1,
+  "sentence_index": 17,
+  "secret_index": 9,
+  "reader": "神代澄",
+  "score": -8.47
+ },
+ "m0550": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 12,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -8.511
+ },
+ "m0551": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 1,
+  "secret_index": 5,
+  "reader": "柊木朔",
+  "score": -8.5201
+ },
+ "m0552": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 11,
+  "secret_index": 1,
+  "reader": "鳥羽玄一",
+  "score": -8.5382
+ },
+ "m0553": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 2,
+  "sentence_index": 28,
+  "secret_index": 2,
+  "reader": "鳥羽玄一",
+  "score": -8.5556
+ },
+ "m0554": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 7,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -8.6379
+ },
+ "m0555": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 18,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -8.6439
+ },
+ "m0556": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 17,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -8.6569
+ },
+ "m0557": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 8,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -8.7179
+ },
+ "m0558": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 35,
+  "secret_index": 9,
+  "reader": "柊木朔",
+  "score": -8.7532
+ },
+ "m0559": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 11,
+  "secret_index": 3,
+  "reader": "柊木朔",
+  "score": -8.765
+ },
+ "m0560": {
+  "scenario": "灯台守の最後の夜",
+  "doc": 0,
+  "sentence_index": 6,
+  "secret_index": 3,
+  "reader": "柊木朔",
+  "score": -8.7865
+ },
+ "m0561": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 21,
+  "secret_index": 8,
+  "reader": "伊吹匠",
+  "score": 4.8659
+ },
+ "m0562": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 5,
+  "secret_index": 8,
+  "reader": "黒木新太郎",
+  "score": 4.8579
+ },
+ "m0563": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 5,
+  "sentence_index": 5,
+  "secret_index": 4,
+  "reader": "白川修平",
+  "score": 4.7607
+ },
+ "m0564": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 5,
+  "sentence_index": 15,
+  "secret_index": 23,
+  "reader": "白川修平",
+  "score": 4.7408
+ },
+ "m0565": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 8,
+  "secret_index": 13,
+  "reader": "伊吹匠",
+  "score": 4.6951
+ },
+ "m0566": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 11,
+  "secret_index": 12,
+  "reader": "黒木新太郎",
+  "score": 4.6201
+ },
+ "m0567": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 2,
+  "sentence_index": 13,
+  "secret_index": 28,
+  "reader": "杉山定吉",
+  "score": 4.5937
+ },
+ "m0568": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 6,
+  "sentence_index": 4,
+  "secret_index": 14,
+  "reader": "葛城達也",
+  "score": 4.3583
+ },
+ "m0569": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 7,
+  "sentence_index": 2,
+  "secret_index": 25,
+  "reader": "黒木剛造",
+  "score": 4.3442
+ },
+ "m0570": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 7,
+  "sentence_index": 1,
+  "secret_index": 36,
+  "reader": "黒木剛造",
+  "score": 4.2696
+ },
+ "m0571": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 5,
+  "sentence_index": 3,
+  "secret_index": 35,
+  "reader": "白川修平",
+  "score": 4.263
+ },
+ "m0572": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 9,
+  "sentence_index": 16,
+  "secret_index": 10,
+  "reader": "黒木静江",
+  "score": 4.136
+ },
+ "m0573": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 1,
+  "sentence_index": 16,
+  "secret_index": 23,
+  "reader": "佐々木のぞみ",
+  "score": 3.9472
+ },
+ "m0574": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 3,
+  "sentence_index": 2,
+  "secret_index": 23,
+  "reader": "桐谷志乃",
+  "score": 3.9266
+ },
+ "m0575": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 4,
+  "sentence_index": 4,
+  "secret_index": 9,
+  "reader": "橘宗則",
+  "score": 3.8675
+ },
+ "m0576": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 3,
+  "secret_index": 8,
+  "reader": "伊吹匠",
+  "score": 3.8029
+ },
+ "m0577": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 6,
+  "secret_index": 13,
+  "reader": "黒木新太郎",
+  "score": 3.7426
+ },
+ "m0578": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 3,
+  "secret_index": 14,
+  "reader": "黒木新太郎",
+  "score": 3.6872
+ },
+ "m0579": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 1,
+  "sentence_index": 3,
+  "secret_index": 14,
+  "reader": "佐々木のぞみ",
+  "score": 3.6144
+ },
+ "m0580": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 2,
+  "sentence_index": 2,
+  "secret_index": 20,
+  "reader": "杉山定吉",
+  "score": 3.5807
+ },
+ "m0581": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 13,
+  "secret_index": 2,
+  "reader": "黒木新太郎",
+  "score": 3.5703
+ },
+ "m0582": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 4,
+  "secret_index": 8,
+  "reader": "伊吹匠",
+  "score": 3.5071
+ },
+ "m0583": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 3,
+  "sentence_index": 13,
+  "secret_index": 2,
+  "reader": "桐谷志乃",
+  "score": 3.5008
+ },
+ "m0584": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 9,
+  "sentence_index": 1,
+  "secret_index": 14,
+  "reader": "黒木静江",
+  "score": 3.4938
+ },
+ "m0585": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 6,
+  "sentence_index": 2,
+  "secret_index": 14,
+  "reader": "葛城達也",
+  "score": 3.4696
+ },
+ "m0586": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 6,
+  "sentence_index": 19,
+  "secret_index": 7,
+  "reader": "葛城達也",
+  "score": 3.4436
+ },
+ "m0587": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 3,
+  "sentence_index": 1,
+  "secret_index": 13,
+  "reader": "桐谷志乃",
+  "score": 3.3874
+ },
+ "m0588": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 4,
+  "secret_index": 17,
+  "reader": "黒木新太郎",
+  "score": 3.2716
+ },
+ "m0589": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 6,
+  "sentence_index": 17,
+  "secret_index": 14,
+  "reader": "葛城達也",
+  "score": 3.0337
+ },
+ "m0590": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 3,
+  "sentence_index": 3,
+  "secret_index": 10,
+  "reader": "桐谷志乃",
+  "score": 2.9298
+ },
+ "m0591": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 7,
+  "sentence_index": 17,
+  "secret_index": 26,
+  "reader": "黒木剛造",
+  "score": 2.7374
+ },
+ "m0592": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 13,
+  "secret_index": 13,
+  "reader": "伊吹匠",
+  "score": 2.5352
+ },
+ "m0593": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 5,
+  "sentence_index": 8,
+  "secret_index": 32,
+  "reader": "白川修平",
+  "score": 2.4301
+ },
+ "m0594": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 9,
+  "sentence_index": 6,
+  "secret_index": 18,
+  "reader": "黒木静江",
+  "score": 2.2975
+ },
+ "m0595": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 5,
+  "secret_index": 17,
+  "reader": "伊吹匠",
+  "score": 2.2402
+ },
+ "m0596": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 5,
+  "sentence_index": 2,
+  "secret_index": 32,
+  "reader": "白川修平",
+  "score": 1.9334
+ },
+ "m0597": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 3,
+  "sentence_index": 16,
+  "secret_index": 26,
+  "reader": "桐谷志乃",
+  "score": 1.9
+ },
+ "m0598": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 7,
+  "sentence_index": 14,
+  "secret_index": 5,
+  "reader": "黒木剛造",
+  "score": 1.8003
+ },
+ "m0599": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 1,
+  "sentence_index": 11,
+  "secret_index": 36,
+  "reader": "佐々木のぞみ",
+  "score": 1.7868
+ },
+ "m0600": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 6,
+  "sentence_index": 5,
+  "secret_index": 20,
+  "reader": "葛城達也",
+  "score": 1.574
+ },
+ "m0601": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 9,
+  "sentence_index": 17,
+  "secret_index": 7,
+  "reader": "黒木静江",
+  "score": 1.5551
+ },
+ "m0602": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 7,
+  "sentence_index": 11,
+  "secret_index": 36,
+  "reader": "黒木剛造",
+  "score": 1.5261
+ },
+ "m0603": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 4,
+  "sentence_index": 11,
+  "secret_index": 9,
+  "reader": "橘宗則",
+  "score": 1.3142
+ },
+ "m0604": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 6,
+  "sentence_index": 14,
+  "secret_index": 7,
+  "reader": "葛城達也",
+  "score": 0.867
+ },
+ "m0605": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 2,
+  "sentence_index": 14,
+  "secret_index": 17,
+  "reader": "杉山定吉",
+  "score": 0.4678
+ },
+ "m0606": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 4,
+  "sentence_index": 14,
+  "secret_index": 37,
+  "reader": "橘宗則",
+  "score": 0.2614
+ },
+ "m0607": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 9,
+  "sentence_index": 7,
+  "secret_index": 10,
+  "reader": "黒木静江",
+  "score": -0.5747
+ },
+ "m0608": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 20,
+  "secret_index": 2,
+  "reader": "黒木新太郎",
+  "score": -0.9888
+ },
+ "m0609": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 23,
+  "secret_index": 25,
+  "reader": "伊吹匠",
+  "score": -1.2605
+ },
+ "m0610": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 4,
+  "sentence_index": 15,
+  "secret_index": 9,
+  "reader": "橘宗則",
+  "score": -1.2644
+ },
+ "m0611": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 4,
+  "sentence_index": 17,
+  "secret_index": 35,
+  "reader": "橘宗則",
+  "score": -1.2757
+ },
+ "m0612": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 7,
+  "sentence_index": 3,
+  "secret_index": 10,
+  "reader": "黒木剛造",
+  "score": -1.3111
+ },
+ "m0613": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 1,
+  "secret_index": 14,
+  "reader": "黒木新太郎",
+  "score": -1.5557
+ },
+ "m0614": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 12,
+  "secret_index": 13,
+  "reader": "伊吹匠",
+  "score": -1.5913
+ },
+ "m0615": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 9,
+  "sentence_index": 4,
+  "secret_index": 28,
+  "reader": "黒木静江",
+  "score": -1.5934
+ },
+ "m0616": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 25,
+  "secret_index": 8,
+  "reader": "伊吹匠",
+  "score": -1.6238
+ },
+ "m0617": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 17,
+  "secret_index": 33,
+  "reader": "伊吹匠",
+  "score": -1.625
+ },
+ "m0618": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 7,
+  "sentence_index": 8,
+  "secret_index": 17,
+  "reader": "黒木剛造",
+  "score": -1.6812
+ },
+ "m0619": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 2,
+  "sentence_index": 1,
+  "secret_index": 20,
+  "reader": "杉山定吉",
+  "score": -1.7092
+ },
+ "m0620": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 7,
+  "sentence_index": 12,
+  "secret_index": 8,
+  "reader": "黒木剛造",
+  "score": -1.769
+ },
+ "m0621": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 6,
+  "sentence_index": 18,
+  "secret_index": 20,
+  "reader": "葛城達也",
+  "score": -2.2191
+ },
+ "m0622": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 7,
+  "sentence_index": 13,
+  "secret_index": 5,
+  "reader": "黒木剛造",
+  "score": -2.246
+ },
+ "m0623": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 3,
+  "sentence_index": 9,
+  "secret_index": 32,
+  "reader": "桐谷志乃",
+  "score": -2.3447
+ },
+ "m0624": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 4,
+  "sentence_index": 19,
+  "secret_index": 37,
+  "reader": "橘宗則",
+  "score": -2.4773
+ },
+ "m0625": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 5,
+  "sentence_index": 4,
+  "secret_index": 7,
+  "reader": "白川修平",
+  "score": -2.6528
+ },
+ "m0626": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 0,
+  "secret_index": 14,
+  "reader": "黒木新太郎",
+  "score": -2.7301
+ },
+ "m0627": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 7,
+  "secret_index": 13,
+  "reader": "黒木新太郎",
+  "score": -2.8836
+ },
+ "m0628": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 3,
+  "sentence_index": 17,
+  "secret_index": 7,
+  "reader": "桐谷志乃",
+  "score": -3.0124
+ },
+ "m0629": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 9,
+  "sentence_index": 11,
+  "secret_index": 21,
+  "reader": "黒木静江",
+  "score": -3.0658
+ },
+ "m0630": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 2,
+  "sentence_index": 3,
+  "secret_index": 17,
+  "reader": "杉山定吉",
+  "score": -3.1311
+ },
+ "m0631": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 3,
+  "sentence_index": 4,
+  "secret_index": 14,
+  "reader": "桐谷志乃",
+  "score": -3.1934
+ },
+ "m0632": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 4,
+  "sentence_index": 3,
+  "secret_index": 23,
+  "reader": "橘宗則",
+  "score": -3.1975
+ },
+ "m0633": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 10,
+  "secret_index": 13,
+  "reader": "黒木新太郎",
+  "score": -3.2144
+ },
+ "m0634": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 4,
+  "sentence_index": 2,
+  "secret_index": 11,
+  "reader": "橘宗則",
+  "score": -3.3071
+ },
+ "m0635": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 9,
+  "secret_index": 25,
+  "reader": "黒木新太郎",
+  "score": -3.4323
+ },
+ "m0636": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 5,
+  "sentence_index": 17,
+  "secret_index": 7,
+  "reader": "白川修平",
+  "score": -3.4775
+ },
+ "m0637": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 22,
+  "secret_index": 14,
+  "reader": "黒木新太郎",
+  "score": -3.6309
+ },
+ "m0638": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 6,
+  "secret_index": 8,
+  "reader": "伊吹匠",
+  "score": -3.744
+ },
+ "m0639": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 8,
+  "sentence_index": 2,
+  "secret_index": 14,
+  "reader": "黒木新太郎",
+  "score": -3.9033
+ },
+ "m0640": {
+  "scenario": "神楽の夜、十の面",
+  "doc": 0,
+  "sentence_index": 22,
+  "secret_index": 17,
+  "reader": "伊吹匠",
+  "score": -3.9549
+ },
+ "m0641": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 27,
+  "secret_index": 0,
+  "reader": "峰岸佐吉",
+  "score": 4.5874
+ },
+ "m0642": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 11,
+  "secret_index": 9,
+  "reader": "峰岸お島",
+  "score": 3.707
+ },
+ "m0643": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 15,
+  "secret_index": 9,
+  "reader": "峰岸お島",
+  "score": 3.5592
+ },
+ "m0644": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 7,
+  "secret_index": 11,
+  "reader": "久世冬一",
+  "score": 2.7459
+ },
+ "m0645": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 32,
+  "secret_index": 17,
+  "reader": "峰岸佐吉",
+  "score": 1.7826
+ },
+ "m0646": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 30,
+  "secret_index": 9,
+  "reader": "久世冬一",
+  "score": 1.0052
+ },
+ "m0647": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 35,
+  "secret_index": 17,
+  "reader": "峰岸佐吉",
+  "score": 0.3582
+ },
+ "m0648": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 36,
+  "secret_index": 17,
+  "reader": "峰岸佐吉",
+  "score": 0.1222
+ },
+ "m0649": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 31,
+  "secret_index": 17,
+  "reader": "峰岸佐吉",
+  "score": -0.1895
+ },
+ "m0650": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 27,
+  "secret_index": 2,
+  "reader": "久世冬一",
+  "score": -1.0761
+ },
+ "m0651": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 38,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -1.1665
+ },
+ "m0652": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 31,
+  "secret_index": 9,
+  "reader": "久世冬一",
+  "score": -1.3955
+ },
+ "m0653": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 2,
+  "secret_index": 2,
+  "reader": "久世冬一",
+  "score": -1.6444
+ },
+ "m0654": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 0,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -1.9312
+ },
+ "m0655": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 23,
+  "secret_index": 0,
+  "reader": "久世冬一",
+  "score": -1.947
+ },
+ "m0656": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 10,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -1.9685
+ },
+ "m0657": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 9,
+  "secret_index": 7,
+  "reader": "峰岸佐吉",
+  "score": -2.5482
+ },
+ "m0658": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 30,
+  "secret_index": 17,
+  "reader": "峰岸お島",
+  "score": -2.5937
+ },
+ "m0659": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 29,
+  "secret_index": 9,
+  "reader": "久世冬一",
+  "score": -2.6732
+ },
+ "m0660": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 28,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -2.8473
+ },
+ "m0661": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 37,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -2.9864
+ },
+ "m0662": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 0,
+  "secret_index": 9,
+  "reader": "久世冬一",
+  "score": -3.1336
+ },
+ "m0663": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 13,
+  "secret_index": 9,
+  "reader": "峰岸お島",
+  "score": -3.2122
+ },
+ "m0664": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 36,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -3.319
+ },
+ "m0665": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 34,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -3.3351
+ },
+ "m0666": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 12,
+  "secret_index": 9,
+  "reader": "久世冬一",
+  "score": -3.3507
+ },
+ "m0667": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 14,
+  "secret_index": 17,
+  "reader": "峰岸佐吉",
+  "score": -3.384
+ },
+ "m0668": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 32,
+  "secret_index": 10,
+  "reader": "久世冬一",
+  "score": -3.5696
+ },
+ "m0669": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 15,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -3.6524
+ },
+ "m0670": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 0,
+  "secret_index": 9,
+  "reader": "峰岸お島",
+  "score": -3.7063
+ },
+ "m0671": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 24,
+  "secret_index": 17,
+  "reader": "峰岸お島",
+  "score": -3.7517
+ },
+ "m0672": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 33,
+  "secret_index": 9,
+  "reader": "峰岸お島",
+  "score": -3.7591
+ },
+ "m0673": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 39,
+  "secret_index": 10,
+  "reader": "峰岸佐吉",
+  "score": -3.7919
+ },
+ "m0674": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 6,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -3.9602
+ },
+ "m0675": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 9,
+  "secret_index": 11,
+  "reader": "久世冬一",
+  "score": -3.9872
+ },
+ "m0676": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 3,
+  "secret_index": 2,
+  "reader": "峰岸佐吉",
+  "score": -4.0137
+ },
+ "m0677": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 17,
+  "secret_index": 1,
+  "reader": "久世冬一",
+  "score": -4.1154
+ },
+ "m0678": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 21,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -4.1626
+ },
+ "m0679": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 3,
+  "secret_index": 8,
+  "reader": "峰岸お島",
+  "score": -4.2144
+ },
+ "m0680": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 35,
+  "secret_index": 9,
+  "reader": "久世冬一",
+  "score": -4.2618
+ },
+ "m0681": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 9,
+  "secret_index": 7,
+  "reader": "峰岸お島",
+  "score": -4.3788
+ },
+ "m0682": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 19,
+  "secret_index": 12,
+  "reader": "峰岸お島",
+  "score": -4.4022
+ },
+ "m0683": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 34,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -4.4044
+ },
+ "m0684": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 1,
+  "secret_index": 9,
+  "reader": "久世冬一",
+  "score": -4.4299
+ },
+ "m0685": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 5,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -4.4676
+ },
+ "m0686": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 29,
+  "secret_index": 8,
+  "reader": "峰岸お島",
+  "score": -4.5331
+ },
+ "m0687": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 26,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -4.543
+ },
+ "m0688": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 15,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -4.5585
+ },
+ "m0689": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 14,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -4.6011
+ },
+ "m0690": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 8,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -4.6187
+ },
+ "m0691": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 33,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -4.6545
+ },
+ "m0692": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 38,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -4.6854
+ },
+ "m0693": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 4,
+  "secret_index": 7,
+  "reader": "峰岸佐吉",
+  "score": -4.6873
+ },
+ "m0694": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 7,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -4.7873
+ },
+ "m0695": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 31,
+  "secret_index": 7,
+  "reader": "峰岸お島",
+  "score": -4.9015
+ },
+ "m0696": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 2,
+  "secret_index": 9,
+  "reader": "峰岸お島",
+  "score": -4.9038
+ },
+ "m0697": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 19,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -4.9859
+ },
+ "m0698": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 30,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -5.0844
+ },
+ "m0699": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 37,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -5.0895
+ },
+ "m0700": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 13,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -5.1013
+ },
+ "m0701": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 25,
+  "secret_index": 0,
+  "reader": "久世冬一",
+  "score": -5.1653
+ },
+ "m0702": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 12,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -5.3298
+ },
+ "m0703": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 24,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -5.3746
+ },
+ "m0704": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 5,
+  "secret_index": 9,
+  "reader": "久世冬一",
+  "score": -5.3863
+ },
+ "m0705": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 28,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -5.3934
+ },
+ "m0706": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 3,
+  "secret_index": 9,
+  "reader": "久世冬一",
+  "score": -5.3971
+ },
+ "m0707": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 29,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -5.4042
+ },
+ "m0708": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 8,
+  "secret_index": 9,
+  "reader": "峰岸お島",
+  "score": -5.4807
+ },
+ "m0709": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 6,
+  "secret_index": 7,
+  "reader": "峰岸お島",
+  "score": -5.5603
+ },
+ "m0710": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 27,
+  "secret_index": 7,
+  "reader": "峰岸お島",
+  "score": -5.5823
+ },
+ "m0711": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 12,
+  "secret_index": 7,
+  "reader": "峰岸お島",
+  "score": -5.6989
+ },
+ "m0712": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 11,
+  "secret_index": 7,
+  "reader": "峰岸佐吉",
+  "score": -5.8736
+ },
+ "m0713": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 16,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -5.9595
+ },
+ "m0714": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 21,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -5.9697
+ },
+ "m0715": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 11,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -6.0852
+ },
+ "m0716": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 6,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -6.1365
+ },
+ "m0717": {
+  "scenario": "雪見酒の宿",
+  "doc": 2,
+  "sentence_index": 23,
+  "secret_index": 3,
+  "reader": "峰岸佐吉",
+  "score": -6.2183
+ },
+ "m0718": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 4,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -6.226
+ },
+ "m0719": {
+  "scenario": "雪見酒の宿",
+  "doc": 0,
+  "sentence_index": 19,
+  "secret_index": 3,
+  "reader": "久世冬一",
+  "score": -6.4588
+ },
+ "m0720": {
+  "scenario": "雪見酒の宿",
+  "doc": 1,
+  "sentence_index": 14,
+  "secret_index": 12,
+  "reader": "峰岸お島",
+  "score": -6.4629
+ },
+ "m0721": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 32,
+  "secret_index": 5,
+  "reader": "霧見誠",
+  "score": 3.7278
+ },
+ "m0722": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 31,
+  "secret_index": 5,
+  "reader": "霧見誠",
+  "score": 2.2135
+ },
+ "m0723": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 15,
+  "secret_index": 5,
+  "reader": "霧見誠",
+  "score": -0.4928
+ },
+ "m0724": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 30,
+  "secret_index": 4,
+  "reader": "早瀬透",
+  "score": -0.499
+ },
+ "m0725": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 21,
+  "secret_index": 10,
+  "reader": "白石冴",
+  "score": -1.3849
+ },
+ "m0726": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 9,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -1.8597
+ },
+ "m0727": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 16,
+  "secret_index": 11,
+  "reader": "霧見誠",
+  "score": -2.709
+ },
+ "m0728": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 6,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -3.5583
+ },
+ "m0729": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 1,
+  "secret_index": 4,
+  "reader": "早瀬透",
+  "score": -4.1843
+ },
+ "m0730": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 2,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -4.5243
+ },
+ "m0731": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 29,
+  "secret_index": 1,
+  "reader": "早瀬透",
+  "score": -4.6804
+ },
+ "m0732": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 18,
+  "secret_index": 4,
+  "reader": "白石冴",
+  "score": -4.7956
+ },
+ "m0733": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 30,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -4.929
+ },
+ "m0734": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 27,
+  "secret_index": 10,
+  "reader": "早瀬透",
+  "score": -4.9342
+ },
+ "m0735": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 32,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -5.0561
+ },
+ "m0736": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 0,
+  "secret_index": 10,
+  "reader": "白石冴",
+  "score": -5.1506
+ },
+ "m0737": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 34,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -5.1659
+ },
+ "m0738": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 8,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -5.4015
+ },
+ "m0739": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 11,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -5.4856
+ },
+ "m0740": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 5,
+  "secret_index": 4,
+  "reader": "白石冴",
+  "score": -5.5595
+ },
+ "m0741": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 15,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -5.5899
+ },
+ "m0742": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 21,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -5.6966
+ },
+ "m0743": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 28,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -5.7216
+ },
+ "m0744": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 4,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -5.7233
+ },
+ "m0745": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 4,
+  "secret_index": 2,
+  "reader": "霧見誠",
+  "score": -5.7786
+ },
+ "m0746": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 8,
+  "secret_index": 10,
+  "reader": "早瀬透",
+  "score": -5.8318
+ },
+ "m0747": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 0,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -5.891
+ },
+ "m0748": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 8,
+  "secret_index": 11,
+  "reader": "霧見誠",
+  "score": -5.9731
+ },
+ "m0749": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 23,
+  "secret_index": 4,
+  "reader": "早瀬透",
+  "score": -5.9911
+ },
+ "m0750": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 25,
+  "secret_index": 10,
+  "reader": "白石冴",
+  "score": -5.9915
+ },
+ "m0751": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 0,
+  "secret_index": 10,
+  "reader": "早瀬透",
+  "score": -6.0146
+ },
+ "m0752": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 2,
+  "secret_index": 4,
+  "reader": "白石冴",
+  "score": -6.0274
+ },
+ "m0753": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 3,
+  "secret_index": 5,
+  "reader": "霧見誠",
+  "score": -6.0378
+ },
+ "m0754": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 1,
+  "secret_index": 10,
+  "reader": "白石冴",
+  "score": -6.1511
+ },
+ "m0755": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 5,
+  "secret_index": 10,
+  "reader": "早瀬透",
+  "score": -6.1596
+ },
+ "m0756": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 31,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -6.2023
+ },
+ "m0757": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 23,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -6.2034
+ },
+ "m0758": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 14,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -6.2953
+ },
+ "m0759": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 26,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -6.313
+ },
+ "m0760": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 33,
+  "secret_index": 2,
+  "reader": "霧見誠",
+  "score": -6.4281
+ },
+ "m0761": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 18,
+  "secret_index": 3,
+  "reader": "早瀬透",
+  "score": -6.5996
+ },
+ "m0762": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 21,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -6.6969
+ },
+ "m0763": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 7,
+  "secret_index": 2,
+  "reader": "霧見誠",
+  "score": -6.7067
+ },
+ "m0764": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 17,
+  "secret_index": 2,
+  "reader": "霧見誠",
+  "score": -6.7567
+ },
+ "m0765": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 3,
+  "secret_index": 4,
+  "reader": "早瀬透",
+  "score": -6.7786
+ },
+ "m0766": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 35,
+  "secret_index": 4,
+  "reader": "白石冴",
+  "score": -7.2474
+ },
+ "m0767": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 23,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -7.3344
+ },
+ "m0768": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 18,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -7.3348
+ },
+ "m0769": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 28,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -7.3556
+ },
+ "m0770": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 10,
+  "secret_index": 2,
+  "reader": "霧見誠",
+  "score": -7.3742
+ },
+ "m0771": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 9,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -7.3949
+ },
+ "m0772": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 7,
+  "secret_index": 4,
+  "reader": "白石冴",
+  "score": -7.5685
+ },
+ "m0773": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 16,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -7.6627
+ },
+ "m0774": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 33,
+  "secret_index": 4,
+  "reader": "白石冴",
+  "score": -7.8152
+ },
+ "m0775": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 12,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -7.8696
+ },
+ "m0776": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 1,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -7.9031
+ },
+ "m0777": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 24,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -7.9686
+ },
+ "m0778": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 10,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -8.0161
+ },
+ "m0779": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 24,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -8.0369
+ },
+ "m0780": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 22,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -8.0862
+ },
+ "m0781": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 19,
+  "secret_index": 4,
+  "reader": "早瀬透",
+  "score": -8.1288
+ },
+ "m0782": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 26,
+  "secret_index": 2,
+  "reader": "白石冴",
+  "score": -8.2809
+ },
+ "m0783": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 7,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -8.3272
+ },
+ "m0784": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 20,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -8.4263
+ },
+ "m0785": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 6,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -8.6297
+ },
+ "m0786": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 5,
+  "secret_index": 2,
+  "reader": "霧見誠",
+  "score": -8.7264
+ },
+ "m0787": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 14,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -8.7344
+ },
+ "m0788": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 2,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -8.9695
+ },
+ "m0789": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 29,
+  "secret_index": 11,
+  "reader": "霧見誠",
+  "score": -9.227
+ },
+ "m0790": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 11,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -9.2281
+ },
+ "m0791": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 0,
+  "sentence_index": 12,
+  "secret_index": 0,
+  "reader": "早瀬透",
+  "score": -9.2527
+ },
+ "m0792": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 16,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -9.2601
+ },
+ "m0793": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 27,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -9.2904
+ },
+ "m0794": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 12,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -9.4248
+ },
+ "m0795": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 24,
+  "secret_index": 3,
+  "reader": "霧見誠",
+  "score": -9.4628
+ },
+ "m0796": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 3,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -9.5741
+ },
+ "m0797": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 20,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -9.5935
+ },
+ "m0798": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 29,
+  "secret_index": 0,
+  "reader": "白石冴",
+  "score": -9.7332
+ },
+ "m0799": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 2,
+  "sentence_index": 34,
+  "secret_index": 2,
+  "reader": "霧見誠",
+  "score": -9.7554
+ },
+ "m0800": {
+  "scenario": "霧見館の遺言-v2",
+  "doc": 1,
+  "sentence_index": 4,
+  "secret_index": 2,
+  "reader": "白石冴",
+  "score": -9.7716
+ }
+}

@@ -1,0 +1,17 @@
+character "早瀬透" {
+  role: player
+  reading: "はやせ とおる"
+  first_person: "俺"
+  room: "使用人室"
+
+  goal "犯人を当てる" {
+    points: 5
+    condition: accuse_culprit
+  }
+
+  goal "借金を知られない" {
+    points: 2
+    condition: unrevealed("借用書")
+    hides: "透は宗一郎に借金がある"
+  }
+}
